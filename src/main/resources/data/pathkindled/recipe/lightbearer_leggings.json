@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MDM",
+    "DLD",
+    "MDM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:glowstone"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "L": {
+      "item": "pathkindled:acolyte_leggings"
+    }
+  },
+  "result": {
+    "id": "pathkindled:lightbearer_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "P P",
+    "QPQ",
+    "PQP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Q": {
+      "item": "minecraft:leather"
+    }
+  },
+  "result": {
+    "id": "pathkindled:vanguard_tunic",
+    "count": 1
+  }
+}

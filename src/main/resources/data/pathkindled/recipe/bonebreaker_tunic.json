@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MDM",
+    "DLD",
+    "MDM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:bone_block"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "L": {
+      "item": "pathkindled:wildhide_tunic"
+    }
+  },
+  "result": {
+    "id": "pathkindled:bonebreaker_tunic",
+    "count": 1
+  }
+}

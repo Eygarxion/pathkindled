@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PQP",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:green_wool"
+    },
+    "Q": {
+      "item": "minecraft:bone"
+    }
+  },
+  "result": {
+    "id": "pathkindled:spiritcaller_hood",
+    "count": 1
+  }
+}

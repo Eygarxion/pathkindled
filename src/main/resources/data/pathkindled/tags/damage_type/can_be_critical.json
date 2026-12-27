@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:ability_steel",
+    "pathkindled:ability_earth",
+    "pathkindled:ability_blood",
+    "pathkindled:ability_hunt",
+    "pathkindled:ability_fire",
+    "pathkindled:ability_frost",
+    "pathkindled:ability_storm",
+    "pathkindled:ability_wind",
+    "pathkindled:ability_holy",
+    "pathkindled:ability_dark",
+    "pathkindled:ability_spirit",
+    "pathkindled:ability_bone",
+    "pathkindled:arcane_bolt"
+  ]
+}

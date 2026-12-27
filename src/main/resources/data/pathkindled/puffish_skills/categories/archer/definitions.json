@@ -1,0 +1,1793 @@
+{
+	"archer_trained_eye": {
+		"title": {
+			"translate": "skill.pathkindled.archer.trained_eye"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.trained_eye.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/trained_eye.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_chance",
+					"value": 0.01,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_light_step": {
+		"title": {
+			"translate": "skill.pathkindled.archer.light_step"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.light_step.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/light_step.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_base"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_strong_draw": {
+		"title": {
+			"translate": "skill.pathkindled.archer.strong_draw"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.strong_draw.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/strong_draw.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_sharpshooter_1": {
+		"title": {
+			"translate": "skill.pathkindled.archer.sharpshooter_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.sharpshooter_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/sharpshooter_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_damage",
+					"value": 0.04,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_long_shot": {
+		"title": {
+			"translate": "skill.pathkindled.archer.long_shot"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.long_shot.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/long_shot.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_sharpshooter_2": {
+		"title": {
+			"translate": "skill.pathkindled.archer.sharpshooter_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.sharpshooter_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/sharpshooter_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_steady_breath": {
+		"title": {
+			"translate": "skill.pathkindled.archer.steady_breath"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.steady_breath.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/steady_breath.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_sharpshooter_3": {
+		"title": {
+			"translate": "skill.pathkindled.archer.sharpshooter_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.sharpshooter_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/sharpshooter_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_chance",
+					"value": 0.01,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_weak_spot": {
+		"title": {
+			"translate": "skill.pathkindled.archer.weak_spot"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.weak_spot.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/weak_spot.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_sharpshooter_4": {
+		"title": {
+			"translate": "skill.pathkindled.archer.sharpshooter_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.sharpshooter_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/sharpshooter_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_piercing_shot": {
+		"title": {
+			"translate": "skill.pathkindled.archer.piercing_shot"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.piercing_shot.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/piercing_shot.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_run_through": {
+		"title": {
+			"translate": "skill.pathkindled.archer.run_through"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.run_through.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/run_through.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_bodkin_point": {
+		"title": {
+			"translate": "skill.pathkindled.archer.bodkin_point"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.bodkin_point.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/bodkin_point.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_merciful_end": {
+		"title": {
+			"translate": "skill.pathkindled.archer.merciful_end"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.merciful_end.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/merciful_end.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_hold_breath": {
+		"title": {
+			"translate": "skill.pathkindled.archer.hold_breath"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.hold_breath.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/hold_breath.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_absolute_calm": {
+		"title": {
+			"translate": "skill.pathkindled.archer.absolute_calm"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.absolute_calm.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/absolute_calm.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_new_position": {
+		"title": {
+			"translate": "skill.pathkindled.archer.new_position"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.new_position.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/new_position.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_deadeye": {
+		"title": {
+			"translate": "skill.pathkindled.archer.deadeye"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.deadeye.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/deadeye.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_heartseeker": {
+		"title": {
+			"translate": "skill.pathkindled.archer.heartseeker"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.heartseeker.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/heartseeker.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_ricochet": {
+		"title": {
+			"translate": "skill.pathkindled.archer.ricochet"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.ricochet.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/ricochet.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_patient_hunter": {
+		"title": {
+			"translate": "skill.pathkindled.archer.patient_hunter"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.patient_hunter.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/patient_hunter.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_flawless": {
+		"title": {
+			"translate": "skill.pathkindled.archer.flawless"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.flawless.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/flawless.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_opening_shot": {
+		"title": {
+			"translate": "skill.pathkindled.archer.opening_shot"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.opening_shot.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/opening_shot.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_reposition": {
+		"title": {
+			"translate": "skill.pathkindled.archer.reposition"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.reposition.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/reposition.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_rapid_judgment": {
+		"title": {
+			"translate": "skill.pathkindled.archer.rapid_judgment"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.rapid_judgment.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/rapid_judgment.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_last_arrow": {
+		"title": {
+			"translate": "skill.pathkindled.archer.last_arrow"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.last_arrow.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/last_arrow.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_hunter_1": {
+		"title": {
+			"translate": "skill.pathkindled.archer.hunter_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.hunter_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/hunter_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_cornered_prey": {
+		"title": {
+			"translate": "skill.pathkindled.archer.cornered_prey"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.cornered_prey.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/cornered_prey.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_hunter_2": {
+		"title": {
+			"translate": "skill.pathkindled.archer.hunter_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.hunter_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/hunter_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_barbed_arrows": {
+		"title": {
+			"translate": "skill.pathkindled.archer.barbed_arrows"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.barbed_arrows.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/barbed_arrows.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_hunter_3": {
+		"title": {
+			"translate": "skill.pathkindled.archer.hunter_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.hunter_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/hunter_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_base"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_crippling_shot": {
+		"title": {
+			"translate": "skill.pathkindled.archer.crippling_shot"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.crippling_shot.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/crippling_shot.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_hunter_4": {
+		"title": {
+			"translate": "skill.pathkindled.archer.hunter_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.hunter_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/hunter_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_snare_trap": {
+		"title": {
+			"translate": "skill.pathkindled.archer.snare_trap"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.snare_trap.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/snare_trap.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_iron_jaws": {
+		"title": {
+			"translate": "skill.pathkindled.archer.iron_jaws"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.iron_jaws.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/iron_jaws.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_serrated_jaws": {
+		"title": {
+			"translate": "skill.pathkindled.archer.serrated_jaws"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.serrated_jaws.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/serrated_jaws.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_hunters_mark": {
+		"title": {
+			"translate": "skill.pathkindled.archer.hunters_mark"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.hunters_mark.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/hunters_mark.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_marked_for_death": {
+		"title": {
+			"translate": "skill.pathkindled.archer.marked_for_death"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.marked_for_death.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/marked_for_death.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_nowhere_to_run": {
+		"title": {
+			"translate": "skill.pathkindled.archer.nowhere_to_run"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.nowhere_to_run.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/nowhere_to_run.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_whole_herd": {
+		"title": {
+			"translate": "skill.pathkindled.archer.whole_herd"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.whole_herd.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/whole_herd.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_arrow_rain": {
+		"title": {
+			"translate": "skill.pathkindled.archer.arrow_rain"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.arrow_rain.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/arrow_rain.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_darkened_sky": {
+		"title": {
+			"translate": "skill.pathkindled.archer.darkened_sky"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.darkened_sky.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/darkened_sky.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_endless_quiver": {
+		"title": {
+			"translate": "skill.pathkindled.archer.endless_quiver"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.endless_quiver.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/endless_quiver.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_broadheads": {
+		"title": {
+			"translate": "skill.pathkindled.archer.broadheads"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.broadheads.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/broadheads.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_tracker": {
+		"title": {
+			"translate": "skill.pathkindled.archer.tracker"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.tracker.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/tracker.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_quarry": {
+		"title": {
+			"translate": "skill.pathkindled.archer.quarry"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.quarry.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/quarry.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_trophy": {
+		"title": {
+			"translate": "skill.pathkindled.archer.trophy"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.trophy.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/trophy.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_apex_hunter": {
+		"title": {
+			"translate": "skill.pathkindled.archer.apex_hunter"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.apex_hunter.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/apex_hunter.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_master_trapper": {
+		"title": {
+			"translate": "skill.pathkindled.archer.master_trapper"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.master_trapper.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/master_trapper.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_wind_archer_1": {
+		"title": {
+			"translate": "skill.pathkindled.archer.wind_archer_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.wind_archer_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/wind_archer_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_base"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_tailwind": {
+		"title": {
+			"translate": "skill.pathkindled.archer.tailwind"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.tailwind.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/tailwind.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_wind_archer_2": {
+		"title": {
+			"translate": "skill.pathkindled.archer.wind_archer_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.wind_archer_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/wind_archer_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_whistling_arrow": {
+		"title": {
+			"translate": "skill.pathkindled.archer.whistling_arrow"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.whistling_arrow.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/whistling_arrow.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_wind_archer_3": {
+		"title": {
+			"translate": "skill.pathkindled.archer.wind_archer_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.wind_archer_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/wind_archer_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_featherlight": {
+		"title": {
+			"translate": "skill.pathkindled.archer.featherlight"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.featherlight.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/featherlight.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_wind_archer_4": {
+		"title": {
+			"translate": "skill.pathkindled.archer.wind_archer_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.wind_archer_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/wind_archer_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_gale_arrows": {
+		"title": {
+			"translate": "skill.pathkindled.archer.gale_arrows"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.gale_arrows.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/gale_arrows.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_full_quiver": {
+		"title": {
+			"translate": "skill.pathkindled.archer.full_quiver"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.full_quiver.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/full_quiver.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_buffeting_wind": {
+		"title": {
+			"translate": "skill.pathkindled.archer.buffeting_wind"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.buffeting_wind.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/buffeting_wind.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_windstep": {
+		"title": {
+			"translate": "skill.pathkindled.archer.windstep"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.windstep.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/windstep.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_far_wind": {
+		"title": {
+			"translate": "skill.pathkindled.archer.far_wind"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.far_wind.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/far_wind.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_gathered_breath": {
+		"title": {
+			"translate": "skill.pathkindled.archer.gathered_breath"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.gathered_breath.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/gathered_breath.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_parting_air": {
+		"title": {
+			"translate": "skill.pathkindled.archer.parting_air"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.parting_air.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/parting_air.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_tempest": {
+		"title": {
+			"translate": "skill.pathkindled.archer.tempest"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.tempest.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/tempest.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_great_tempest": {
+		"title": {
+			"translate": "skill.pathkindled.archer.great_tempest"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.great_tempest.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/great_tempest.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_biting_wind": {
+		"title": {
+			"translate": "skill.pathkindled.archer.biting_wind"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.biting_wind.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/biting_wind.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_lasting_storm": {
+		"title": {
+			"translate": "skill.pathkindled.archer.lasting_storm"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.lasting_storm.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/lasting_storm.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_second_gust": {
+		"title": {
+			"translate": "skill.pathkindled.archer.second_gust"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.second_gust.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/second_gust.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_wind_wall": {
+		"title": {
+			"translate": "skill.pathkindled.archer.wind_wall"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.wind_wall.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/wind_wall.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_slipstream": {
+		"title": {
+			"translate": "skill.pathkindled.archer.slipstream"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.slipstream.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/slipstream.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_eye_of_the_storm": {
+		"title": {
+			"translate": "skill.pathkindled.archer.eye_of_the_storm"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.eye_of_the_storm.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/eye_of_the_storm.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"archer_skirmisher": {
+		"title": {
+			"translate": "skill.pathkindled.archer.skirmisher"
+		},
+		"description": {
+			"translate": "skill.pathkindled.archer.skirmisher.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/archer/skirmisher.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	}
+}

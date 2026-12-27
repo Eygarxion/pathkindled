@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "P P",
+    "Q Q"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:rabbit_hide"
+    },
+    "Q": {
+      "item": "minecraft:black_wool"
+    }
+  },
+  "result": {
+    "id": "pathkindled:nightstalker_boots",
+    "count": 1
+  }
+}

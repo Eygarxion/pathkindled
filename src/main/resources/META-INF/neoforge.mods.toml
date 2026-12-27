@@ -1,0 +1,69 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+issueTrackerURL = "https://github.com/Eygarxion/pathkindled/issues"
+
+[[mods]]
+modId = "pathkindled"
+version = "${version}"
+displayName = "Pathkindled"
+displayURL = "https://github.com/Eygarxion/pathkindled"
+authors = "Eygarxion"
+credits = "Made with support from Claude (Anthropic)"
+logoFile = "logo.png"
+logoBlur = false
+enumExtensions = "META-INF/enumextensions.json"
+description = '''
+A class-based RPG for Minecraft. Choose one of twelve races and seven classes, reach level 60 and shape your character in a skill tree with three branches per class.
+With 19 weapon families, class armor sets, accessories, summoned helpers and twenty ultimate weapons that grow with you.
+Its story is told in Pathkindled: The Undying Crown.
+'''
+
+[[dependencies.pathkindled]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.200,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pathkindled]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pathkindled]]
+modId = "undying_crown"
+type = "required"
+versionRange = "[1.0.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.pathkindled]]
+modId = "bettercombat"
+type = "required"
+versionRange = "[2.4,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.pathkindled]]
+modId = "playeranimator"
+type = "required"
+versionRange = "[2.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.pathkindled]]
+modId = "puffish_skills"
+type = "required"
+versionRange = "[0.19,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.pathkindled]]
+modId = "curios"
+type = "required"
+versionRange = "[9.3,10)"
+ordering = "AFTER"
+side = "BOTH"

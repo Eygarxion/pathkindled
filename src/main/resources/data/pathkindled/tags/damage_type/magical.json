@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:arcane_bolt",
+    "minecraft:magic",
+    "minecraft:indirect_magic",
+    "pathkindled:ability_fire",
+    "pathkindled:ability_frost",
+    "pathkindled:ability_storm",
+    "pathkindled:ability_wind",
+    "pathkindled:ability_holy",
+    "pathkindled:ability_dark",
+    "pathkindled:ability_spirit",
+    "pathkindled:ability_bone",
+    "pathkindled:burn",
+    "pathkindled:decay",
+    "pathkindled:helper"
+  ]
+}

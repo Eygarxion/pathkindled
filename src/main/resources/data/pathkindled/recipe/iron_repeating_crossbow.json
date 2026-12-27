@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MSM",
+    "TWT",
+    "RSR"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:iron_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "T": {
+      "item": "minecraft:string"
+    },
+    "W": {
+      "item": "minecraft:tripwire_hook"
+    }
+  },
+  "result": {
+    "id": "pathkindled:iron_repeating_crossbow",
+    "count": 1
+  }
+}

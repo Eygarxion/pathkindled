@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:meat",
+    "#minecraft:fishes",
+    "minecraft:rabbit_stew",
+    "minecraft:spider_eye",
+    "minecraft:pufferfish"
+  ]
+}

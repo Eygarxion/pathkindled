@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:wooden_short_bow",
+    "pathkindled:stone_short_bow",
+    "pathkindled:iron_short_bow",
+    "pathkindled:golden_short_bow",
+    "pathkindled:diamond_short_bow",
+    "pathkindled:netherite_short_bow",
+    "pathkindled:wooden_long_bow",
+    "pathkindled:stone_long_bow",
+    "pathkindled:iron_long_bow",
+    "pathkindled:golden_long_bow",
+    "pathkindled:diamond_long_bow",
+    "pathkindled:netherite_long_bow",
+    "pathkindled:thornsong",
+    "pathkindled:starfall"
+  ]
+}

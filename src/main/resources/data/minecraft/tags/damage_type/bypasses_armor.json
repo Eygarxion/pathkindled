@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:poison",
+    "pathkindled:bleed",
+    "#pathkindled:magical",
+    "#pathkindled:true_damage",
+    "pathkindled:searing_water"
+  ]
+}

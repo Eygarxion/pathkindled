@@ -1,0 +1,1793 @@
+{
+	"mage_first_lessons": {
+		"title": {
+			"translate": "skill.pathkindled.mage.first_lessons"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.first_lessons.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/first_lessons.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_wide_mind": {
+		"title": {
+			"translate": "skill.pathkindled.mage.wide_mind"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.wide_mind.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/wide_mind.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_flow_of_power": {
+		"title": {
+			"translate": "skill.pathkindled.mage.flow_of_power"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.flow_of_power.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/flow_of_power.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:resource_regeneration",
+					"value": 0.03,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_fire_1": {
+		"title": {
+			"translate": "skill.pathkindled.mage.fire_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.fire_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/fire_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_kindling": {
+		"title": {
+			"translate": "skill.pathkindled.mage.kindling"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.kindling.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/kindling.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_fire_2": {
+		"title": {
+			"translate": "skill.pathkindled.mage.fire_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.fire_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/fire_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_damage",
+					"value": 0.04,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_fan_the_flames": {
+		"title": {
+			"translate": "skill.pathkindled.mage.fan_the_flames"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.fan_the_flames.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/fan_the_flames.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_fire_3": {
+		"title": {
+			"translate": "skill.pathkindled.mage.fire_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.fire_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/fire_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_inner_fire": {
+		"title": {
+			"translate": "skill.pathkindled.mage.inner_fire"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.inner_fire.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/inner_fire.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_fire_4": {
+		"title": {
+			"translate": "skill.pathkindled.mage.fire_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.fire_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/fire_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_fireball": {
+		"title": {
+			"translate": "skill.pathkindled.mage.fireball"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.fireball.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/fireball.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_bigger_blast": {
+		"title": {
+			"translate": "skill.pathkindled.mage.bigger_blast"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.bigger_blast.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/bigger_blast.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_white_heat": {
+		"title": {
+			"translate": "skill.pathkindled.mage.white_heat"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.white_heat.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/white_heat.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_slow_burn": {
+		"title": {
+			"translate": "skill.pathkindled.mage.slow_burn"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.slow_burn.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/slow_burn.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_flame_wave": {
+		"title": {
+			"translate": "skill.pathkindled.mage.flame_wave"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.flame_wave.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/flame_wave.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_wildfire": {
+		"title": {
+			"translate": "skill.pathkindled.mage.wildfire"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.wildfire.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/wildfire.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_cloak_of_embers": {
+		"title": {
+			"translate": "skill.pathkindled.mage.cloak_of_embers"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.cloak_of_embers.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/cloak_of_embers.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_meteor": {
+		"title": {
+			"translate": "skill.pathkindled.mage.meteor"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.meteor.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/meteor.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_falling_star": {
+		"title": {
+			"translate": "skill.pathkindled.mage.falling_star"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.falling_star.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/falling_star.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_stunning_impact": {
+		"title": {
+			"translate": "skill.pathkindled.mage.stunning_impact"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.stunning_impact.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/stunning_impact.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_scorched_earth": {
+		"title": {
+			"translate": "skill.pathkindled.mage.scorched_earth"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.scorched_earth.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/scorched_earth.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_embers": {
+		"title": {
+			"translate": "skill.pathkindled.mage.embers"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.embers.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/embers.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_searing_glare": {
+		"title": {
+			"translate": "skill.pathkindled.mage.searing_glare"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.searing_glare.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/searing_glare.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_fire_shield": {
+		"title": {
+			"translate": "skill.pathkindled.mage.fire_shield"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.fire_shield.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/fire_shield.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_pyromancer": {
+		"title": {
+			"translate": "skill.pathkindled.mage.pyromancer"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.pyromancer.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/pyromancer.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_phoenix": {
+		"title": {
+			"translate": "skill.pathkindled.mage.phoenix"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.phoenix.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/phoenix.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_frost_1": {
+		"title": {
+			"translate": "skill.pathkindled.mage.frost_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.frost_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/frost_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_chill": {
+		"title": {
+			"translate": "skill.pathkindled.mage.chill"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.chill.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/chill.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_frost_2": {
+		"title": {
+			"translate": "skill.pathkindled.mage.frost_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.frost_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/frost_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_shatter": {
+		"title": {
+			"translate": "skill.pathkindled.mage.shatter"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.shatter.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/shatter.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_frost_3": {
+		"title": {
+			"translate": "skill.pathkindled.mage.frost_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.frost_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/frost_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:magic_resistance",
+					"value": 1,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_ice_barrier": {
+		"title": {
+			"translate": "skill.pathkindled.mage.ice_barrier"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.ice_barrier.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/ice_barrier.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_frost_4": {
+		"title": {
+			"translate": "skill.pathkindled.mage.frost_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.frost_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/frost_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:cooldown_reduction",
+					"value": 0.01,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_frost_lance": {
+		"title": {
+			"translate": "skill.pathkindled.mage.frost_lance"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.frost_lance.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/frost_lance.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_glacial_edge": {
+		"title": {
+			"translate": "skill.pathkindled.mage.glacial_edge"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.glacial_edge.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/glacial_edge.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_pinned": {
+		"title": {
+			"translate": "skill.pathkindled.mage.pinned"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.pinned.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/pinned.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_frost_nova": {
+		"title": {
+			"translate": "skill.pathkindled.mage.frost_nova"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.frost_nova.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/frost_nova.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_wide_winter": {
+		"title": {
+			"translate": "skill.pathkindled.mage.wide_winter"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.wide_winter.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/wide_winter.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_long_frost": {
+		"title": {
+			"translate": "skill.pathkindled.mage.long_frost"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.long_frost.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/long_frost.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_brittle": {
+		"title": {
+			"translate": "skill.pathkindled.mage.brittle"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.brittle.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/brittle.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_blizzard": {
+		"title": {
+			"translate": "skill.pathkindled.mage.blizzard"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.blizzard.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/blizzard.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_whiteout": {
+		"title": {
+			"translate": "skill.pathkindled.mage.whiteout"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.whiteout.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/whiteout.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_endless_winter": {
+		"title": {
+			"translate": "skill.pathkindled.mage.endless_winter"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.endless_winter.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/endless_winter.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_frozen_hands": {
+		"title": {
+			"translate": "skill.pathkindled.mage.frozen_hands"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.frozen_hands.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/frozen_hands.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_cold_focus": {
+		"title": {
+			"translate": "skill.pathkindled.mage.cold_focus"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.cold_focus.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/cold_focus.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_numbing_cold": {
+		"title": {
+			"translate": "skill.pathkindled.mage.numbing_cold"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.numbing_cold.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/numbing_cold.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_frozen_armor": {
+		"title": {
+			"translate": "skill.pathkindled.mage.frozen_armor"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.frozen_armor.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/frozen_armor.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_deep_freeze": {
+		"title": {
+			"translate": "skill.pathkindled.mage.deep_freeze"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.deep_freeze.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/deep_freeze.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_winters_grace": {
+		"title": {
+			"translate": "skill.pathkindled.mage.winters_grace"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.winters_grace.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/winters_grace.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_lightning_1": {
+		"title": {
+			"translate": "skill.pathkindled.mage.lightning_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.lightning_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/lightning_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_chance",
+					"value": 0.01,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_static_charge": {
+		"title": {
+			"translate": "skill.pathkindled.mage.static_charge"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.static_charge.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/static_charge.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_lightning_2": {
+		"title": {
+			"translate": "skill.pathkindled.mage.lightning_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.lightning_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/lightning_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_overload": {
+		"title": {
+			"translate": "skill.pathkindled.mage.overload"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.overload.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/overload.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_lightning_3": {
+		"title": {
+			"translate": "skill.pathkindled.mage.lightning_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.lightning_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/lightning_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_damage",
+					"value": 0.04,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_quick_mind": {
+		"title": {
+			"translate": "skill.pathkindled.mage.quick_mind"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.quick_mind.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/quick_mind.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_lightning_4": {
+		"title": {
+			"translate": "skill.pathkindled.mage.lightning_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.lightning_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/lightning_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:cooldown_reduction",
+					"value": 0.01,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_chain_lightning": {
+		"title": {
+			"translate": "skill.pathkindled.mage.chain_lightning"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.chain_lightning.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/chain_lightning.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_long_chain": {
+		"title": {
+			"translate": "skill.pathkindled.mage.long_chain"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.long_chain.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/long_chain.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_paralyzing_shock": {
+		"title": {
+			"translate": "skill.pathkindled.mage.paralyzing_shock"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.paralyzing_shock.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/paralyzing_shock.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_lightning_step": {
+		"title": {
+			"translate": "skill.pathkindled.mage.lightning_step"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.lightning_step.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/lightning_step.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_far_flash": {
+		"title": {
+			"translate": "skill.pathkindled.mage.far_flash"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.far_flash.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/far_flash.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_charged_arrival": {
+		"title": {
+			"translate": "skill.pathkindled.mage.charged_arrival"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.charged_arrival.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/charged_arrival.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_wrath_of_the_sky": {
+		"title": {
+			"translate": "skill.pathkindled.mage.wrath_of_the_sky"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.wrath_of_the_sky.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/wrath_of_the_sky.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_unbroken_storm": {
+		"title": {
+			"translate": "skill.pathkindled.mage.unbroken_storm"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.unbroken_storm.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/unbroken_storm.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_final_flash": {
+		"title": {
+			"translate": "skill.pathkindled.mage.final_flash"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.final_flash.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/final_flash.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_thick_air": {
+		"title": {
+			"translate": "skill.pathkindled.mage.thick_air"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.thick_air.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/thick_air.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_conductor": {
+		"title": {
+			"translate": "skill.pathkindled.mage.conductor"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.conductor.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/conductor.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_building_charge": {
+		"title": {
+			"translate": "skill.pathkindled.mage.building_charge"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.building_charge.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/building_charge.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_grounding": {
+		"title": {
+			"translate": "skill.pathkindled.mage.grounding"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.grounding.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/grounding.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_light_feet": {
+		"title": {
+			"translate": "skill.pathkindled.mage.light_feet"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.light_feet.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/light_feet.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_stormcaller": {
+		"title": {
+			"translate": "skill.pathkindled.mage.stormcaller"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.stormcaller.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/stormcaller.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"mage_power_surge": {
+		"title": {
+			"translate": "skill.pathkindled.mage.power_surge"
+		},
+		"description": {
+			"translate": "skill.pathkindled.mage.power_surge.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/mage/power_surge.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	}
+}

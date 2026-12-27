@@ -1,0 +1,434 @@
+{
+	"mage_first_lessons_r1": {
+		"x": 0,
+		"y": 144,
+		"definition": "mage_first_lessons",
+		"root": true
+	},
+	"mage_wide_mind_r1": {
+		"x": 0,
+		"y": 96,
+		"definition": "mage_wide_mind",
+		"root": true
+	},
+	"mage_flow_of_power_r1": {
+		"x": 0,
+		"y": 48,
+		"definition": "mage_flow_of_power",
+		"root": true
+	},
+	"mage_fire_1_r1": {
+		"x": -384,
+		"y": 0,
+		"definition": "mage_fire_1",
+		"root": true
+	},
+	"mage_kindling_r1": {
+		"x": -336,
+		"y": -48,
+		"definition": "mage_kindling",
+		"root": true
+	},
+	"mage_fire_2_r1": {
+		"x": -384,
+		"y": -96,
+		"definition": "mage_fire_2",
+		"root": true
+	},
+	"mage_fan_the_flames_r1": {
+		"x": -288,
+		"y": -192,
+		"definition": "mage_fan_the_flames",
+		"root": true
+	},
+	"mage_fire_3_r1": {
+		"x": -384,
+		"y": -192,
+		"definition": "mage_fire_3",
+		"root": true
+	},
+	"mage_inner_fire_r1": {
+		"x": -336,
+		"y": -240,
+		"definition": "mage_inner_fire",
+		"root": true
+	},
+	"mage_fire_4_r1": {
+		"x": -384,
+		"y": -288,
+		"definition": "mage_fire_4",
+		"root": true
+	},
+	"mage_fireball_r1": {
+		"x": -432,
+		"y": -48,
+		"definition": "mage_fireball",
+		"root": true
+	},
+	"mage_bigger_blast_r1": {
+		"x": -480,
+		"y": -48,
+		"definition": "mage_bigger_blast",
+		"root": true
+	},
+	"mage_white_heat_r1": {
+		"x": -528,
+		"y": -48,
+		"definition": "mage_white_heat",
+		"root": true
+	},
+	"mage_slow_burn_r1": {
+		"x": -480,
+		"y": 0,
+		"definition": "mage_slow_burn",
+		"root": true
+	},
+	"mage_flame_wave_r1": {
+		"x": -432,
+		"y": -144,
+		"definition": "mage_flame_wave",
+		"root": true
+	},
+	"mage_wildfire_r1": {
+		"x": -480,
+		"y": -144,
+		"definition": "mage_wildfire",
+		"root": true
+	},
+	"mage_cloak_of_embers_r1": {
+		"x": -528,
+		"y": -144,
+		"definition": "mage_cloak_of_embers",
+		"root": true
+	},
+	"mage_meteor_r1": {
+		"x": -432,
+		"y": -336,
+		"definition": "mage_meteor",
+		"root": true
+	},
+	"mage_falling_star_r1": {
+		"x": -480,
+		"y": -336,
+		"definition": "mage_falling_star",
+		"root": true
+	},
+	"mage_stunning_impact_r1": {
+		"x": -528,
+		"y": -336,
+		"definition": "mage_stunning_impact",
+		"root": true
+	},
+	"mage_scorched_earth_r1": {
+		"x": -480,
+		"y": -384,
+		"definition": "mage_scorched_earth",
+		"root": true
+	},
+	"mage_embers_r1": {
+		"x": -288,
+		"y": -96,
+		"definition": "mage_embers",
+		"root": true
+	},
+	"mage_searing_glare_r1": {
+		"x": -336,
+		"y": -144,
+		"definition": "mage_searing_glare",
+		"root": true
+	},
+	"mage_fire_shield_r1": {
+		"x": -288,
+		"y": -288,
+		"definition": "mage_fire_shield",
+		"root": true
+	},
+	"mage_pyromancer_r1": {
+		"x": -384,
+		"y": -336,
+		"definition": "mage_pyromancer",
+		"root": true
+	},
+	"mage_phoenix_r1": {
+		"x": -336,
+		"y": -336,
+		"definition": "mage_phoenix",
+		"root": true
+	},
+	"mage_frost_1_r1": {
+		"x": 0,
+		"y": 0,
+		"definition": "mage_frost_1",
+		"root": true
+	},
+	"mage_chill_r1": {
+		"x": 48,
+		"y": -48,
+		"definition": "mage_chill",
+		"root": true
+	},
+	"mage_frost_2_r1": {
+		"x": 0,
+		"y": -96,
+		"definition": "mage_frost_2",
+		"root": true
+	},
+	"mage_shatter_r1": {
+		"x": 48,
+		"y": -144,
+		"definition": "mage_shatter",
+		"root": true
+	},
+	"mage_frost_3_r1": {
+		"x": 0,
+		"y": -192,
+		"definition": "mage_frost_3",
+		"root": true
+	},
+	"mage_ice_barrier_r1": {
+		"x": 48,
+		"y": -240,
+		"definition": "mage_ice_barrier",
+		"root": true
+	},
+	"mage_frost_4_r1": {
+		"x": 0,
+		"y": -288,
+		"definition": "mage_frost_4",
+		"root": true
+	},
+	"mage_frost_lance_r1": {
+		"x": -48,
+		"y": -48,
+		"definition": "mage_frost_lance",
+		"root": true
+	},
+	"mage_glacial_edge_r1": {
+		"x": -96,
+		"y": -48,
+		"definition": "mage_glacial_edge",
+		"root": true
+	},
+	"mage_pinned_r1": {
+		"x": -144,
+		"y": -48,
+		"definition": "mage_pinned",
+		"root": true
+	},
+	"mage_frost_nova_r1": {
+		"x": -48,
+		"y": -144,
+		"definition": "mage_frost_nova",
+		"root": true
+	},
+	"mage_wide_winter_r1": {
+		"x": -96,
+		"y": -144,
+		"definition": "mage_wide_winter",
+		"root": true
+	},
+	"mage_long_frost_r1": {
+		"x": -144,
+		"y": -144,
+		"definition": "mage_long_frost",
+		"root": true
+	},
+	"mage_brittle_r1": {
+		"x": -96,
+		"y": -192,
+		"definition": "mage_brittle",
+		"root": true
+	},
+	"mage_blizzard_r1": {
+		"x": -48,
+		"y": -336,
+		"definition": "mage_blizzard",
+		"root": true
+	},
+	"mage_whiteout_r1": {
+		"x": -96,
+		"y": -336,
+		"definition": "mage_whiteout",
+		"root": true
+	},
+	"mage_endless_winter_r1": {
+		"x": -144,
+		"y": -336,
+		"definition": "mage_endless_winter",
+		"root": true
+	},
+	"mage_frozen_hands_r1": {
+		"x": -96,
+		"y": -384,
+		"definition": "mage_frozen_hands",
+		"root": true
+	},
+	"mage_cold_focus_r1": {
+		"x": 96,
+		"y": -96,
+		"definition": "mage_cold_focus",
+		"root": true
+	},
+	"mage_numbing_cold_r1": {
+		"x": 96,
+		"y": -192,
+		"definition": "mage_numbing_cold",
+		"root": true
+	},
+	"mage_frozen_armor_r1": {
+		"x": 96,
+		"y": -288,
+		"definition": "mage_frozen_armor",
+		"root": true
+	},
+	"mage_deep_freeze_r1": {
+		"x": 0,
+		"y": -336,
+		"definition": "mage_deep_freeze",
+		"root": true
+	},
+	"mage_winters_grace_r1": {
+		"x": 48,
+		"y": -336,
+		"definition": "mage_winters_grace",
+		"root": true
+	},
+	"mage_lightning_1_r1": {
+		"x": 384,
+		"y": 0,
+		"definition": "mage_lightning_1",
+		"root": true
+	},
+	"mage_static_charge_r1": {
+		"x": 336,
+		"y": -48,
+		"definition": "mage_static_charge",
+		"root": true
+	},
+	"mage_lightning_2_r1": {
+		"x": 384,
+		"y": -96,
+		"definition": "mage_lightning_2",
+		"root": true
+	},
+	"mage_overload_r1": {
+		"x": 336,
+		"y": -144,
+		"definition": "mage_overload",
+		"root": true
+	},
+	"mage_lightning_3_r1": {
+		"x": 384,
+		"y": -192,
+		"definition": "mage_lightning_3",
+		"root": true
+	},
+	"mage_quick_mind_r1": {
+		"x": 336,
+		"y": -240,
+		"definition": "mage_quick_mind",
+		"root": true
+	},
+	"mage_lightning_4_r1": {
+		"x": 384,
+		"y": -288,
+		"definition": "mage_lightning_4",
+		"root": true
+	},
+	"mage_chain_lightning_r1": {
+		"x": 432,
+		"y": -48,
+		"definition": "mage_chain_lightning",
+		"root": true
+	},
+	"mage_long_chain_r1": {
+		"x": 480,
+		"y": -48,
+		"definition": "mage_long_chain",
+		"root": true
+	},
+	"mage_paralyzing_shock_r1": {
+		"x": 528,
+		"y": -48,
+		"definition": "mage_paralyzing_shock",
+		"root": true
+	},
+	"mage_lightning_step_r1": {
+		"x": 432,
+		"y": -144,
+		"definition": "mage_lightning_step",
+		"root": true
+	},
+	"mage_far_flash_r1": {
+		"x": 480,
+		"y": -144,
+		"definition": "mage_far_flash",
+		"root": true
+	},
+	"mage_charged_arrival_r1": {
+		"x": 528,
+		"y": -144,
+		"definition": "mage_charged_arrival",
+		"root": true
+	},
+	"mage_wrath_of_the_sky_r1": {
+		"x": 432,
+		"y": -336,
+		"definition": "mage_wrath_of_the_sky",
+		"root": true
+	},
+	"mage_unbroken_storm_r1": {
+		"x": 480,
+		"y": -336,
+		"definition": "mage_unbroken_storm",
+		"root": true
+	},
+	"mage_final_flash_r1": {
+		"x": 528,
+		"y": -336,
+		"definition": "mage_final_flash",
+		"root": true
+	},
+	"mage_thick_air_r1": {
+		"x": 480,
+		"y": -384,
+		"definition": "mage_thick_air",
+		"root": true
+	},
+	"mage_conductor_r1": {
+		"x": 288,
+		"y": -96,
+		"definition": "mage_conductor",
+		"root": true
+	},
+	"mage_building_charge_r1": {
+		"x": 288,
+		"y": -192,
+		"definition": "mage_building_charge",
+		"root": true
+	},
+	"mage_grounding_r1": {
+		"x": 288,
+		"y": -288,
+		"definition": "mage_grounding",
+		"root": true
+	},
+	"mage_light_feet_r1": {
+		"x": 240,
+		"y": -144,
+		"definition": "mage_light_feet",
+		"root": true
+	},
+	"mage_stormcaller_r1": {
+		"x": 384,
+		"y": -336,
+		"definition": "mage_stormcaller",
+		"root": true
+	},
+	"mage_power_surge_r1": {
+		"x": 336,
+		"y": -336,
+		"definition": "mage_power_surge",
+		"root": true
+	}
+}

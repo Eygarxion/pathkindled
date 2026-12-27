@@ -1,0 +1,14 @@
+{
+	"title": {
+		"translate": "class.pathkindled.archer"
+	},
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "minecraft:book"
+		}
+	},
+	"background": "minecraft:textures/block/deepslate_tiles.png",
+	"unlocked_by_default": false,
+	"starting_points": 0
+}

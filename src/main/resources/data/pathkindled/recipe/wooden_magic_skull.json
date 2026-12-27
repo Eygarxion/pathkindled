@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MAM",
+    "NKN",
+    "ZMZ"
+  ],
+  "key": {
+    "M": {
+      "tag": "minecraft:planks"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "K": {
+      "item": "minecraft:bone_block"
+    },
+    "N": {
+      "item": "minecraft:bone"
+    },
+    "Z": {
+      "item": "minecraft:lapis_lazuli"
+    }
+  },
+  "result": {
+    "id": "pathkindled:wooden_magic_skull",
+    "count": 1
+  }
+}

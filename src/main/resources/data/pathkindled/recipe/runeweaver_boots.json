@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MDM",
+    "DLD",
+    "MDM"
+  ],
+  "key": {
+    "M": {
+      "item": "minecraft:amethyst_block"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "L": {
+      "item": "pathkindled:apprentice_boots"
+    }
+  },
+  "result": {
+    "id": "pathkindled:runeweaver_boots",
+    "count": 1
+  }
+}

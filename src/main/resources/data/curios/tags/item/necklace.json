@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:warrior_necklace",
+    "pathkindled:strong_warrior_necklace",
+    "pathkindled:barbarian_necklace",
+    "pathkindled:strong_barbarian_necklace",
+    "pathkindled:archer_necklace",
+    "pathkindled:strong_archer_necklace",
+    "pathkindled:mage_necklace",
+    "pathkindled:strong_mage_necklace",
+    "pathkindled:assassin_necklace",
+    "pathkindled:strong_assassin_necklace",
+    "pathkindled:healer_necklace",
+    "pathkindled:strong_healer_necklace",
+    "pathkindled:summoner_necklace",
+    "pathkindled:strong_summoner_necklace",
+    "pathkindled:ironmaws_collar",
+    "pathkindled:predators_fang"
+  ]
+}

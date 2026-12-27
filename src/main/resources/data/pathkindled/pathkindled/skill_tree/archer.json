@@ -1,0 +1,1104 @@
+{
+  "class": "archer",
+  "schema": 2,
+  "regions": [
+    {
+      "title": "skill.pathkindled.archer.region.sharpshooter",
+      "left": -552,
+      "right": -216,
+      "color": 15120460
+    },
+    {
+      "title": "skill.pathkindled.archer.region.hunter",
+      "left": -168,
+      "right": 168,
+      "color": 9288522
+    },
+    {
+      "title": "skill.pathkindled.archer.region.wind_archer",
+      "left": 216,
+      "right": 552,
+      "color": 7131312
+    }
+  ],
+  "skills": [
+    {
+      "id": "pathkindled:archer/trained_eye",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.trained_eye",
+      "description": "skill.pathkindled.archer.trained_eye.description",
+      "icon": "pathkindled:textures/gui/skills/archer/trained_eye.png",
+      "x": 0,
+      "y": 144,
+      "root": true,
+      "links": [
+        "pathkindled:archer/light_step"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_chance",
+            "value": 0.01,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/light_step",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.light_step",
+      "description": "skill.pathkindled.archer.light_step.description",
+      "icon": "pathkindled:textures/gui/skills/archer/light_step.png",
+      "x": 0,
+      "y": 96,
+      "links": [
+        "pathkindled:archer/strong_draw"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_base"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/strong_draw",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.strong_draw",
+      "description": "skill.pathkindled.archer.strong_draw.description",
+      "icon": "pathkindled:textures/gui/skills/archer/strong_draw.png",
+      "x": 0,
+      "y": 48,
+      "links": [
+        "pathkindled:archer/sharpshooter_1",
+        "pathkindled:archer/hunter_1",
+        "pathkindled:archer/wind_archer_1"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/sharpshooter_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.sharpshooter_1",
+      "description": "skill.pathkindled.archer.sharpshooter_1.description",
+      "icon": "pathkindled:textures/gui/skills/archer/sharpshooter_1.png",
+      "x": -384,
+      "y": 0,
+      "links": [
+        "pathkindled:archer/long_shot",
+        "pathkindled:archer/piercing_shot"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_damage",
+            "value": 0.04,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/long_shot",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.long_shot",
+      "description": "skill.pathkindled.archer.long_shot.description",
+      "icon": "pathkindled:textures/gui/skills/archer/long_shot.png",
+      "x": -336,
+      "y": -48,
+      "links": [
+        "pathkindled:archer/sharpshooter_2",
+        "pathkindled:archer/flawless"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/sharpshooter_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.sharpshooter_2",
+      "description": "skill.pathkindled.archer.sharpshooter_2.description",
+      "icon": "pathkindled:textures/gui/skills/archer/sharpshooter_2.png",
+      "x": -384,
+      "y": -96,
+      "links": [
+        "pathkindled:archer/steady_breath",
+        "pathkindled:archer/hold_breath"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/steady_breath",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.steady_breath",
+      "description": "skill.pathkindled.archer.steady_breath.description",
+      "icon": "pathkindled:textures/gui/skills/archer/steady_breath.png",
+      "x": -336,
+      "y": -144,
+      "links": [
+        "pathkindled:archer/sharpshooter_3",
+        "pathkindled:archer/opening_shot"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/sharpshooter_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.sharpshooter_3",
+      "description": "skill.pathkindled.archer.sharpshooter_3.description",
+      "icon": "pathkindled:textures/gui/skills/archer/sharpshooter_3.png",
+      "x": -384,
+      "y": -192,
+      "links": [
+        "pathkindled:archer/weak_spot",
+        "pathkindled:archer/sharpshooter_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_chance",
+            "value": 0.01,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/weak_spot",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.weak_spot",
+      "description": "skill.pathkindled.archer.weak_spot.description",
+      "icon": "pathkindled:textures/gui/skills/archer/weak_spot.png",
+      "x": -336,
+      "y": -240,
+      "links": [
+        "pathkindled:archer/sharpshooter_4",
+        "pathkindled:archer/reposition"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/sharpshooter_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.sharpshooter_4",
+      "description": "skill.pathkindled.archer.sharpshooter_4.description",
+      "icon": "pathkindled:textures/gui/skills/archer/sharpshooter_4.png",
+      "x": -384,
+      "y": -288,
+      "links": [
+        "pathkindled:archer/deadeye",
+        "pathkindled:archer/rapid_judgment",
+        "pathkindled:archer/last_arrow"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/piercing_shot",
+      "type": "active",
+      "title": "skill.pathkindled.archer.piercing_shot",
+      "description": "skill.pathkindled.archer.piercing_shot.description",
+      "icon": "pathkindled:textures/gui/skills/archer/piercing_shot.png",
+      "x": -432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:archer/sharpshooter_2",
+        "pathkindled:archer/run_through"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/run_through",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.run_through",
+      "description": "skill.pathkindled.archer.run_through.description",
+      "icon": "pathkindled:textures/gui/skills/archer/run_through.png",
+      "x": -480,
+      "y": -48,
+      "upgrade_of": "pathkindled:archer/piercing_shot",
+      "links": [
+        "pathkindled:archer/bodkin_point",
+        "pathkindled:archer/merciful_end"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/bodkin_point",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.bodkin_point",
+      "description": "skill.pathkindled.archer.bodkin_point.description",
+      "icon": "pathkindled:textures/gui/skills/archer/bodkin_point.png",
+      "x": -528,
+      "y": -48,
+      "exclusive_group": "bodkin_point_or_merciful_end",
+      "upgrade_of": "pathkindled:archer/piercing_shot"
+    },
+    {
+      "id": "pathkindled:archer/merciful_end",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.merciful_end",
+      "description": "skill.pathkindled.archer.merciful_end.description",
+      "icon": "pathkindled:textures/gui/skills/archer/merciful_end.png",
+      "x": -480,
+      "y": 0,
+      "exclusive_group": "bodkin_point_or_merciful_end",
+      "upgrade_of": "pathkindled:archer/piercing_shot"
+    },
+    {
+      "id": "pathkindled:archer/hold_breath",
+      "type": "active",
+      "title": "skill.pathkindled.archer.hold_breath",
+      "description": "skill.pathkindled.archer.hold_breath.description",
+      "icon": "pathkindled:textures/gui/skills/archer/hold_breath.png",
+      "x": -432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:archer/sharpshooter_3",
+        "pathkindled:archer/absolute_calm"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/absolute_calm",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.absolute_calm",
+      "description": "skill.pathkindled.archer.absolute_calm.description",
+      "icon": "pathkindled:textures/gui/skills/archer/absolute_calm.png",
+      "x": -480,
+      "y": -144,
+      "upgrade_of": "pathkindled:archer/hold_breath",
+      "links": [
+        "pathkindled:archer/new_position"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/new_position",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.new_position",
+      "description": "skill.pathkindled.archer.new_position.description",
+      "icon": "pathkindled:textures/gui/skills/archer/new_position.png",
+      "x": -528,
+      "y": -144,
+      "upgrade_of": "pathkindled:archer/hold_breath"
+    },
+    {
+      "id": "pathkindled:archer/deadeye",
+      "type": "ultimate",
+      "title": "skill.pathkindled.archer.deadeye",
+      "description": "skill.pathkindled.archer.deadeye.description",
+      "icon": "pathkindled:textures/gui/skills/archer/deadeye.png",
+      "x": -432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:archer/heartseeker"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/heartseeker",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.heartseeker",
+      "description": "skill.pathkindled.archer.heartseeker.description",
+      "icon": "pathkindled:textures/gui/skills/archer/heartseeker.png",
+      "x": -480,
+      "y": -336,
+      "upgrade_of": "pathkindled:archer/deadeye",
+      "links": [
+        "pathkindled:archer/ricochet",
+        "pathkindled:archer/patient_hunter"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/ricochet",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.ricochet",
+      "description": "skill.pathkindled.archer.ricochet.description",
+      "icon": "pathkindled:textures/gui/skills/archer/ricochet.png",
+      "x": -528,
+      "y": -336,
+      "exclusive_group": "ricochet_or_patient_hunter",
+      "upgrade_of": "pathkindled:archer/deadeye"
+    },
+    {
+      "id": "pathkindled:archer/patient_hunter",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.patient_hunter",
+      "description": "skill.pathkindled.archer.patient_hunter.description",
+      "icon": "pathkindled:textures/gui/skills/archer/patient_hunter.png",
+      "x": -480,
+      "y": -384,
+      "exclusive_group": "ricochet_or_patient_hunter",
+      "upgrade_of": "pathkindled:archer/deadeye"
+    },
+    {
+      "id": "pathkindled:archer/flawless",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.flawless",
+      "description": "skill.pathkindled.archer.flawless.description",
+      "icon": "pathkindled:textures/gui/skills/archer/flawless.png",
+      "x": -288,
+      "y": -96,
+      "links": [
+        "pathkindled:archer/steady_breath",
+        "pathkindled:archer/hunter_2"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/opening_shot",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.opening_shot",
+      "description": "skill.pathkindled.archer.opening_shot.description",
+      "icon": "pathkindled:textures/gui/skills/archer/opening_shot.png",
+      "x": -288,
+      "y": -192,
+      "links": [
+        "pathkindled:archer/weak_spot"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/reposition",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.reposition",
+      "description": "skill.pathkindled.archer.reposition.description",
+      "icon": "pathkindled:textures/gui/skills/archer/reposition.png",
+      "x": -288,
+      "y": -288,
+      "links": [
+        "pathkindled:archer/last_arrow",
+        "pathkindled:archer/hunter_4"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/rapid_judgment",
+      "type": "specialization",
+      "title": "skill.pathkindled.archer.rapid_judgment",
+      "description": "skill.pathkindled.archer.rapid_judgment.description",
+      "icon": "pathkindled:textures/gui/skills/archer/rapid_judgment.png",
+      "x": -384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "rapid_judgment_or_last_arrow"
+    },
+    {
+      "id": "pathkindled:archer/last_arrow",
+      "type": "specialization",
+      "title": "skill.pathkindled.archer.last_arrow",
+      "description": "skill.pathkindled.archer.last_arrow.description",
+      "icon": "pathkindled:textures/gui/skills/archer/last_arrow.png",
+      "x": -336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "rapid_judgment_or_last_arrow"
+    },
+    {
+      "id": "pathkindled:archer/hunter_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.hunter_1",
+      "description": "skill.pathkindled.archer.hunter_1.description",
+      "icon": "pathkindled:textures/gui/skills/archer/hunter_1.png",
+      "x": 0,
+      "y": 0,
+      "links": [
+        "pathkindled:archer/cornered_prey",
+        "pathkindled:archer/snare_trap"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/cornered_prey",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.cornered_prey",
+      "description": "skill.pathkindled.archer.cornered_prey.description",
+      "icon": "pathkindled:textures/gui/skills/archer/cornered_prey.png",
+      "x": 48,
+      "y": -48,
+      "links": [
+        "pathkindled:archer/hunter_2",
+        "pathkindled:archer/tracker"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/hunter_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.hunter_2",
+      "description": "skill.pathkindled.archer.hunter_2.description",
+      "icon": "pathkindled:textures/gui/skills/archer/hunter_2.png",
+      "x": 0,
+      "y": -96,
+      "links": [
+        "pathkindled:archer/barbed_arrows",
+        "pathkindled:archer/hunters_mark"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/barbed_arrows",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.barbed_arrows",
+      "description": "skill.pathkindled.archer.barbed_arrows.description",
+      "icon": "pathkindled:textures/gui/skills/archer/barbed_arrows.png",
+      "x": 48,
+      "y": -144,
+      "links": [
+        "pathkindled:archer/hunter_3",
+        "pathkindled:archer/quarry"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/hunter_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.hunter_3",
+      "description": "skill.pathkindled.archer.hunter_3.description",
+      "icon": "pathkindled:textures/gui/skills/archer/hunter_3.png",
+      "x": 0,
+      "y": -192,
+      "links": [
+        "pathkindled:archer/crippling_shot",
+        "pathkindled:archer/hunter_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_base"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/crippling_shot",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.crippling_shot",
+      "description": "skill.pathkindled.archer.crippling_shot.description",
+      "icon": "pathkindled:textures/gui/skills/archer/crippling_shot.png",
+      "x": 48,
+      "y": -240,
+      "links": [
+        "pathkindled:archer/hunter_4",
+        "pathkindled:archer/trophy"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/hunter_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.hunter_4",
+      "description": "skill.pathkindled.archer.hunter_4.description",
+      "icon": "pathkindled:textures/gui/skills/archer/hunter_4.png",
+      "x": 0,
+      "y": -288,
+      "links": [
+        "pathkindled:archer/arrow_rain",
+        "pathkindled:archer/apex_hunter",
+        "pathkindled:archer/master_trapper"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/snare_trap",
+      "type": "active",
+      "title": "skill.pathkindled.archer.snare_trap",
+      "description": "skill.pathkindled.archer.snare_trap.description",
+      "icon": "pathkindled:textures/gui/skills/archer/snare_trap.png",
+      "x": -48,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:archer/hunter_2",
+        "pathkindled:archer/iron_jaws"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/iron_jaws",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.iron_jaws",
+      "description": "skill.pathkindled.archer.iron_jaws.description",
+      "icon": "pathkindled:textures/gui/skills/archer/iron_jaws.png",
+      "x": -96,
+      "y": -48,
+      "upgrade_of": "pathkindled:archer/snare_trap",
+      "links": [
+        "pathkindled:archer/serrated_jaws"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/serrated_jaws",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.serrated_jaws",
+      "description": "skill.pathkindled.archer.serrated_jaws.description",
+      "icon": "pathkindled:textures/gui/skills/archer/serrated_jaws.png",
+      "x": -144,
+      "y": -48,
+      "upgrade_of": "pathkindled:archer/snare_trap"
+    },
+    {
+      "id": "pathkindled:archer/hunters_mark",
+      "type": "active",
+      "title": "skill.pathkindled.archer.hunters_mark",
+      "description": "skill.pathkindled.archer.hunters_mark.description",
+      "icon": "pathkindled:textures/gui/skills/archer/hunters_mark.png",
+      "x": -48,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:archer/hunter_3",
+        "pathkindled:archer/marked_for_death"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/marked_for_death",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.marked_for_death",
+      "description": "skill.pathkindled.archer.marked_for_death.description",
+      "icon": "pathkindled:textures/gui/skills/archer/marked_for_death.png",
+      "x": -96,
+      "y": -144,
+      "upgrade_of": "pathkindled:archer/hunters_mark",
+      "links": [
+        "pathkindled:archer/nowhere_to_run",
+        "pathkindled:archer/whole_herd"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/nowhere_to_run",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.nowhere_to_run",
+      "description": "skill.pathkindled.archer.nowhere_to_run.description",
+      "icon": "pathkindled:textures/gui/skills/archer/nowhere_to_run.png",
+      "x": -144,
+      "y": -144,
+      "exclusive_group": "nowhere_to_run_or_whole_herd",
+      "upgrade_of": "pathkindled:archer/hunters_mark"
+    },
+    {
+      "id": "pathkindled:archer/whole_herd",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.whole_herd",
+      "description": "skill.pathkindled.archer.whole_herd.description",
+      "icon": "pathkindled:textures/gui/skills/archer/whole_herd.png",
+      "x": -96,
+      "y": -192,
+      "exclusive_group": "nowhere_to_run_or_whole_herd",
+      "upgrade_of": "pathkindled:archer/hunters_mark"
+    },
+    {
+      "id": "pathkindled:archer/arrow_rain",
+      "type": "ultimate",
+      "title": "skill.pathkindled.archer.arrow_rain",
+      "description": "skill.pathkindled.archer.arrow_rain.description",
+      "icon": "pathkindled:textures/gui/skills/archer/arrow_rain.png",
+      "x": -48,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:archer/darkened_sky"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/darkened_sky",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.darkened_sky",
+      "description": "skill.pathkindled.archer.darkened_sky.description",
+      "icon": "pathkindled:textures/gui/skills/archer/darkened_sky.png",
+      "x": -96,
+      "y": -336,
+      "upgrade_of": "pathkindled:archer/arrow_rain",
+      "links": [
+        "pathkindled:archer/endless_quiver",
+        "pathkindled:archer/broadheads"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/endless_quiver",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.endless_quiver",
+      "description": "skill.pathkindled.archer.endless_quiver.description",
+      "icon": "pathkindled:textures/gui/skills/archer/endless_quiver.png",
+      "x": -144,
+      "y": -336,
+      "exclusive_group": "endless_quiver_or_broadheads",
+      "upgrade_of": "pathkindled:archer/arrow_rain"
+    },
+    {
+      "id": "pathkindled:archer/broadheads",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.broadheads",
+      "description": "skill.pathkindled.archer.broadheads.description",
+      "icon": "pathkindled:textures/gui/skills/archer/broadheads.png",
+      "x": -96,
+      "y": -384,
+      "exclusive_group": "endless_quiver_or_broadheads",
+      "upgrade_of": "pathkindled:archer/arrow_rain"
+    },
+    {
+      "id": "pathkindled:archer/tracker",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.tracker",
+      "description": "skill.pathkindled.archer.tracker.description",
+      "icon": "pathkindled:textures/gui/skills/archer/tracker.png",
+      "x": 96,
+      "y": -96,
+      "requires": {
+        "any": [
+          "pathkindled:archer/hunters_mark",
+          "pathkindled:archer/quarry"
+        ]
+      },
+      "links": [
+        "pathkindled:archer/barbed_arrows",
+        "pathkindled:archer/second_gust"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/quarry",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.quarry",
+      "description": "skill.pathkindled.archer.quarry.description",
+      "icon": "pathkindled:textures/gui/skills/archer/quarry.png",
+      "x": 96,
+      "y": -192,
+      "links": [
+        "pathkindled:archer/crippling_shot"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/trophy",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.trophy",
+      "description": "skill.pathkindled.archer.trophy.description",
+      "icon": "pathkindled:textures/gui/skills/archer/trophy.png",
+      "x": 96,
+      "y": -288,
+      "links": [
+        "pathkindled:archer/master_trapper",
+        "pathkindled:archer/slipstream"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/apex_hunter",
+      "type": "specialization",
+      "title": "skill.pathkindled.archer.apex_hunter",
+      "description": "skill.pathkindled.archer.apex_hunter.description",
+      "icon": "pathkindled:textures/gui/skills/archer/apex_hunter.png",
+      "x": 0,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "apex_hunter_or_master_trapper",
+      "requires": {
+        "any": [
+          "pathkindled:archer/hunters_mark",
+          "pathkindled:archer/quarry"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:archer/master_trapper",
+      "type": "specialization",
+      "title": "skill.pathkindled.archer.master_trapper",
+      "description": "skill.pathkindled.archer.master_trapper.description",
+      "icon": "pathkindled:textures/gui/skills/archer/master_trapper.png",
+      "x": 48,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "apex_hunter_or_master_trapper"
+    },
+    {
+      "id": "pathkindled:archer/wind_archer_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.wind_archer_1",
+      "description": "skill.pathkindled.archer.wind_archer_1.description",
+      "icon": "pathkindled:textures/gui/skills/archer/wind_archer_1.png",
+      "x": 384,
+      "y": 0,
+      "links": [
+        "pathkindled:archer/tailwind",
+        "pathkindled:archer/gale_arrows"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_base"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/tailwind",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.tailwind",
+      "description": "skill.pathkindled.archer.tailwind.description",
+      "icon": "pathkindled:textures/gui/skills/archer/tailwind.png",
+      "x": 336,
+      "y": -48,
+      "links": [
+        "pathkindled:archer/wind_archer_2",
+        "pathkindled:archer/second_gust"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/wind_archer_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.wind_archer_2",
+      "description": "skill.pathkindled.archer.wind_archer_2.description",
+      "icon": "pathkindled:textures/gui/skills/archer/wind_archer_2.png",
+      "x": 384,
+      "y": -96,
+      "links": [
+        "pathkindled:archer/whistling_arrow",
+        "pathkindled:archer/windstep"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/whistling_arrow",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.whistling_arrow",
+      "description": "skill.pathkindled.archer.whistling_arrow.description",
+      "icon": "pathkindled:textures/gui/skills/archer/whistling_arrow.png",
+      "x": 336,
+      "y": -144,
+      "links": [
+        "pathkindled:archer/wind_archer_3",
+        "pathkindled:archer/wind_wall"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/wind_archer_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.wind_archer_3",
+      "description": "skill.pathkindled.archer.wind_archer_3.description",
+      "icon": "pathkindled:textures/gui/skills/archer/wind_archer_3.png",
+      "x": 384,
+      "y": -192,
+      "links": [
+        "pathkindled:archer/featherlight",
+        "pathkindled:archer/wind_archer_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/featherlight",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.featherlight",
+      "description": "skill.pathkindled.archer.featherlight.description",
+      "icon": "pathkindled:textures/gui/skills/archer/featherlight.png",
+      "x": 336,
+      "y": -240,
+      "links": [
+        "pathkindled:archer/wind_archer_4",
+        "pathkindled:archer/slipstream"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/wind_archer_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.archer.wind_archer_4",
+      "description": "skill.pathkindled.archer.wind_archer_4.description",
+      "icon": "pathkindled:textures/gui/skills/archer/wind_archer_4.png",
+      "x": 384,
+      "y": -288,
+      "links": [
+        "pathkindled:archer/tempest",
+        "pathkindled:archer/eye_of_the_storm",
+        "pathkindled:archer/skirmisher"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:archer/gale_arrows",
+      "type": "active",
+      "title": "skill.pathkindled.archer.gale_arrows",
+      "description": "skill.pathkindled.archer.gale_arrows.description",
+      "icon": "pathkindled:textures/gui/skills/archer/gale_arrows.png",
+      "x": 432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:archer/wind_archer_2",
+        "pathkindled:archer/full_quiver"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/full_quiver",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.full_quiver",
+      "description": "skill.pathkindled.archer.full_quiver.description",
+      "icon": "pathkindled:textures/gui/skills/archer/full_quiver.png",
+      "x": 480,
+      "y": -48,
+      "upgrade_of": "pathkindled:archer/gale_arrows",
+      "links": [
+        "pathkindled:archer/buffeting_wind"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/buffeting_wind",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.buffeting_wind",
+      "description": "skill.pathkindled.archer.buffeting_wind.description",
+      "icon": "pathkindled:textures/gui/skills/archer/buffeting_wind.png",
+      "x": 528,
+      "y": -48,
+      "upgrade_of": "pathkindled:archer/gale_arrows"
+    },
+    {
+      "id": "pathkindled:archer/windstep",
+      "type": "active",
+      "title": "skill.pathkindled.archer.windstep",
+      "description": "skill.pathkindled.archer.windstep.description",
+      "icon": "pathkindled:textures/gui/skills/archer/windstep.png",
+      "x": 432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:archer/wind_archer_3",
+        "pathkindled:archer/far_wind"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/far_wind",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.far_wind",
+      "description": "skill.pathkindled.archer.far_wind.description",
+      "icon": "pathkindled:textures/gui/skills/archer/far_wind.png",
+      "x": 480,
+      "y": -144,
+      "upgrade_of": "pathkindled:archer/windstep",
+      "links": [
+        "pathkindled:archer/gathered_breath",
+        "pathkindled:archer/parting_air"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/gathered_breath",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.gathered_breath",
+      "description": "skill.pathkindled.archer.gathered_breath.description",
+      "icon": "pathkindled:textures/gui/skills/archer/gathered_breath.png",
+      "x": 528,
+      "y": -144,
+      "exclusive_group": "gathered_breath_or_parting_air",
+      "upgrade_of": "pathkindled:archer/windstep"
+    },
+    {
+      "id": "pathkindled:archer/parting_air",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.parting_air",
+      "description": "skill.pathkindled.archer.parting_air.description",
+      "icon": "pathkindled:textures/gui/skills/archer/parting_air.png",
+      "x": 480,
+      "y": -192,
+      "exclusive_group": "gathered_breath_or_parting_air",
+      "upgrade_of": "pathkindled:archer/windstep"
+    },
+    {
+      "id": "pathkindled:archer/tempest",
+      "type": "ultimate",
+      "title": "skill.pathkindled.archer.tempest",
+      "description": "skill.pathkindled.archer.tempest.description",
+      "icon": "pathkindled:textures/gui/skills/archer/tempest.png",
+      "x": 432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:archer/great_tempest"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/great_tempest",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.great_tempest",
+      "description": "skill.pathkindled.archer.great_tempest.description",
+      "icon": "pathkindled:textures/gui/skills/archer/great_tempest.png",
+      "x": 480,
+      "y": -336,
+      "upgrade_of": "pathkindled:archer/tempest",
+      "links": [
+        "pathkindled:archer/biting_wind",
+        "pathkindled:archer/lasting_storm"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/biting_wind",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.biting_wind",
+      "description": "skill.pathkindled.archer.biting_wind.description",
+      "icon": "pathkindled:textures/gui/skills/archer/biting_wind.png",
+      "x": 528,
+      "y": -336,
+      "exclusive_group": "biting_wind_or_lasting_storm",
+      "upgrade_of": "pathkindled:archer/tempest"
+    },
+    {
+      "id": "pathkindled:archer/lasting_storm",
+      "type": "upgrade",
+      "title": "skill.pathkindled.archer.lasting_storm",
+      "description": "skill.pathkindled.archer.lasting_storm.description",
+      "icon": "pathkindled:textures/gui/skills/archer/lasting_storm.png",
+      "x": 480,
+      "y": -384,
+      "exclusive_group": "biting_wind_or_lasting_storm",
+      "upgrade_of": "pathkindled:archer/tempest"
+    },
+    {
+      "id": "pathkindled:archer/second_gust",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.second_gust",
+      "description": "skill.pathkindled.archer.second_gust.description",
+      "icon": "pathkindled:textures/gui/skills/archer/second_gust.png",
+      "x": 288,
+      "y": -96,
+      "links": [
+        "pathkindled:archer/whistling_arrow"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/wind_wall",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.wind_wall",
+      "description": "skill.pathkindled.archer.wind_wall.description",
+      "icon": "pathkindled:textures/gui/skills/archer/wind_wall.png",
+      "x": 288,
+      "y": -192,
+      "links": [
+        "pathkindled:archer/featherlight"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/slipstream",
+      "type": "passive",
+      "title": "skill.pathkindled.archer.slipstream",
+      "description": "skill.pathkindled.archer.slipstream.description",
+      "icon": "pathkindled:textures/gui/skills/archer/slipstream.png",
+      "x": 288,
+      "y": -288,
+      "links": [
+        "pathkindled:archer/skirmisher"
+      ]
+    },
+    {
+      "id": "pathkindled:archer/eye_of_the_storm",
+      "type": "specialization",
+      "title": "skill.pathkindled.archer.eye_of_the_storm",
+      "description": "skill.pathkindled.archer.eye_of_the_storm.description",
+      "icon": "pathkindled:textures/gui/skills/archer/eye_of_the_storm.png",
+      "x": 384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "eye_of_the_storm_or_skirmisher"
+    },
+    {
+      "id": "pathkindled:archer/skirmisher",
+      "type": "specialization",
+      "title": "skill.pathkindled.archer.skirmisher",
+      "description": "skill.pathkindled.archer.skirmisher.description",
+      "icon": "pathkindled:textures/gui/skills/archer/skirmisher.png",
+      "x": 336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "eye_of_the_storm_or_skirmisher"
+    }
+  ]
+}

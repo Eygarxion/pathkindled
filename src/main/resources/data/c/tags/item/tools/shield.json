@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:wooden_shield",
+    "pathkindled:stone_shield",
+    "pathkindled:iron_shield",
+    "pathkindled:golden_shield",
+    "pathkindled:diamond_shield",
+    "pathkindled:netherite_shield"
+  ]
+}

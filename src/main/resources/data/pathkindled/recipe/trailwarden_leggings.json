@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PQP",
+    "Q Q",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:leather"
+    },
+    "Q": {
+      "item": "minecraft:feather"
+    }
+  },
+  "result": {
+    "id": "pathkindled:trailwarden_leggings",
+    "count": 1
+  }
+}

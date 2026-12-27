@@ -1,0 +1,1793 @@
+{
+	"warrior_temper": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.temper"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.temper.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/temper.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_drill": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.drill"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.drill.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/drill.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_mail": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.mail"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.mail.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/mail.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_guardian_1": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.guardian_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.guardian_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/guardian_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_firm_footing": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.firm_footing"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.firm_footing.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/firm_footing.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_guardian_2": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.guardian_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.guardian_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/guardian_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_retaliation": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.retaliation"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.retaliation.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/retaliation.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_guardian_3": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.guardian_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.guardian_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/guardian_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:magic_resistance",
+					"value": 1,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_second_wind": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.second_wind"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.second_wind.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/second_wind.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_guardian_4": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.guardian_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.guardian_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/guardian_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_shield_bash": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.shield_bash"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.shield_bash.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/shield_bash.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_concussion": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.concussion"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.concussion.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/concussion.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_bulwark": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.bulwark"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.bulwark.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/bulwark.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_iron_stance": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.iron_stance"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.iron_stance.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/iron_stance.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_unyielding": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.unyielding"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.unyielding.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/unyielding.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_intimidation": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.intimidation"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.intimidation.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/intimidation.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_last_bastion": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.last_bastion"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.last_bastion.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/last_bastion.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_wide_walls": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.wide_walls"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.wide_walls.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/wide_walls.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_deep_foundation": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.deep_foundation"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.deep_foundation.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/deep_foundation.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_heavy_air": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.heavy_air"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.heavy_air.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/heavy_air.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_blocking_rhythm": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.blocking_rhythm"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.blocking_rhythm.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/blocking_rhythm.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_heavy_shield": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.heavy_shield"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.heavy_shield.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/heavy_shield.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_hold_the_line": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.hold_the_line"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.hold_the_line.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/hold_the_line.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_battle_ready": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.battle_ready"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.battle_ready.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/battle_ready.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_living_fortress": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.living_fortress"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.living_fortress.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/living_fortress.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_avenger": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.avenger"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.avenger.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/avenger.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_duelist_1": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.duelist_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.duelist_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/duelist_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_chance",
+					"value": 0.01,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_first_blood": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.first_blood"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.first_blood.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/first_blood.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_duelist_2": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.duelist_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.duelist_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/duelist_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_opening": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.opening"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.opening.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/opening.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_duelist_3": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.duelist_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.duelist_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/duelist_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_damage",
+					"value": 0.04,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_measured_strike": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.measured_strike"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.measured_strike.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/measured_strike.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_duelist_4": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.duelist_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.duelist_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/duelist_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_lunge": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.lunge"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.lunge.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/lunge.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_deep_thrust": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.deep_thrust"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.deep_thrust.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/deep_thrust.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_keen_point": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.keen_point"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.keen_point.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/keen_point.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_long_reach": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.long_reach"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.long_reach.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/long_reach.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_riposte": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.riposte"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.riposte.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/riposte.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_patient_blade": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.patient_blade"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.patient_blade.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/patient_blade.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_stunning_answer": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.stunning_answer"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.stunning_answer.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/stunning_answer.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_final_verdict": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.final_verdict"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.final_verdict.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/final_verdict.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_relentless": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.relentless"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.relentless.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/relentless.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_executioner": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.executioner"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.executioner.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/executioner.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_victors_breath": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.victors_breath"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.victors_breath.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/victors_breath.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_footwork": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.footwork"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.footwork.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/footwork.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_calm_focus": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.calm_focus"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.calm_focus.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/calm_focus.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_open_vein": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.open_vein"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.open_vein.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/open_vein.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_finishing_form": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.finishing_form"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.finishing_form.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/finishing_form.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_perfect_timing": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.perfect_timing"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.perfect_timing.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/perfect_timing.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_warmaster_1": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.warmaster_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.warmaster_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/warmaster_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_rolling_assault": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.rolling_assault"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.rolling_assault.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/rolling_assault.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_warmaster_2": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.warmaster_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.warmaster_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/warmaster_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_battle_tempo": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.battle_tempo"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.battle_tempo.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/battle_tempo.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_warmaster_3": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.warmaster_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.warmaster_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/warmaster_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_crushing_weight": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.crushing_weight"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.crushing_weight.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/crushing_weight.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_warmaster_4": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.warmaster_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.warmaster_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/warmaster_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_sweeping_cleave": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.sweeping_cleave"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.sweeping_cleave.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/sweeping_cleave.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_great_swing": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.great_swing"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.great_swing.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/great_swing.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_exposed_flank": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.exposed_flank"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.exposed_flank.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/exposed_flank.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_earthshaker": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.earthshaker"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.earthshaker.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/earthshaker.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_aftershock": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.aftershock"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.aftershock.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/aftershock.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_groundbreaker": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.groundbreaker"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.groundbreaker.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/groundbreaker.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_long_leap": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.long_leap"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.long_leap.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/long_leap.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_warlords_onslaught": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.warlords_onslaught"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.warlords_onslaught.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/warlords_onslaught.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_endless_onslaught": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.endless_onslaught"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.endless_onslaught.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/endless_onslaught.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_bloodlust": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.bloodlust"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.bloodlust.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/bloodlust.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_shattered_plates": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.shattered_plates"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.shattered_plates.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/shattered_plates.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_press_the_attack": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.press_the_attack"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.press_the_attack.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/press_the_attack.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_spoils_of_war": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.spoils_of_war"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.spoils_of_war.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/spoils_of_war.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_in_the_thick": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.in_the_thick"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.in_the_thick.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/in_the_thick.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_conqueror": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.conqueror"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.conqueror.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/conqueror.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"warrior_armorbreaker": {
+		"title": {
+			"translate": "skill.pathkindled.warrior.armorbreaker"
+		},
+		"description": {
+			"translate": "skill.pathkindled.warrior.armorbreaker.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/warrior/armorbreaker.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	}
+}

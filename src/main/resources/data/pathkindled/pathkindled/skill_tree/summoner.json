@@ -1,0 +1,1168 @@
+{
+  "class": "summoner",
+  "schema": 2,
+  "regions": [
+    {
+      "title": "skill.pathkindled.summoner.region.spirit_calling",
+      "left": -552,
+      "right": -216,
+      "color": 5032112
+    },
+    {
+      "title": "skill.pathkindled.summoner.region.curse",
+      "left": -168,
+      "right": 168,
+      "color": 10513632
+    },
+    {
+      "title": "skill.pathkindled.summoner.region.necromancer",
+      "left": 216,
+      "right": 552,
+      "color": 11125866
+    }
+  ],
+  "skills": [
+    {
+      "id": "pathkindled:summoner/first_bond",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.first_bond",
+      "description": "skill.pathkindled.summoner.first_bond.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/first_bond.png",
+      "x": 0,
+      "y": 144,
+      "root": true,
+      "links": [
+        "pathkindled:summoner/deep_well"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/deep_well",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.deep_well",
+      "description": "skill.pathkindled.summoner.deep_well.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/deep_well.png",
+      "x": 0,
+      "y": 96,
+      "links": [
+        "pathkindled:summoner/firm_will"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/firm_will",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.firm_will",
+      "description": "skill.pathkindled.summoner.firm_will.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/firm_will.png",
+      "x": 0,
+      "y": 48,
+      "links": [
+        "pathkindled:summoner/spirit_calling_1",
+        "pathkindled:summoner/curse_1",
+        "pathkindled:summoner/necromancer_1"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/spirit_calling_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.spirit_calling_1",
+      "description": "skill.pathkindled.summoner.spirit_calling_1.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/spirit_calling_1.png",
+      "x": -384,
+      "y": 0,
+      "links": [
+        "pathkindled:summoner/trailblazer",
+        "pathkindled:summoner/call_wolf"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/trailblazer",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.trailblazer",
+      "description": "skill.pathkindled.summoner.trailblazer.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/trailblazer.png",
+      "x": -336,
+      "y": -48,
+      "links": [
+        "pathkindled:summoner/spirit_calling_2",
+        "pathkindled:summoner/pack_hunter"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/spirit_calling_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.spirit_calling_2",
+      "description": "skill.pathkindled.summoner.spirit_calling_2.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/spirit_calling_2.png",
+      "x": -384,
+      "y": -96,
+      "links": [
+        "pathkindled:summoner/spirit_feast",
+        "pathkindled:summoner/hunting_howl"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/spirit_feast",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.spirit_feast",
+      "description": "skill.pathkindled.summoner.spirit_feast.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/spirit_feast.png",
+      "x": -336,
+      "y": -144,
+      "links": [
+        "pathkindled:summoner/spirit_calling_3",
+        "pathkindled:summoner/watchful_pack"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/spirit_calling_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.spirit_calling_3",
+      "description": "skill.pathkindled.summoner.spirit_calling_3.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/spirit_calling_3.png",
+      "x": -384,
+      "y": -192,
+      "links": [
+        "pathkindled:summoner/echoing_call",
+        "pathkindled:summoner/spirit_calling_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/echoing_call",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.echoing_call",
+      "description": "skill.pathkindled.summoner.echoing_call.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/echoing_call.png",
+      "x": -336,
+      "y": -240,
+      "links": [
+        "pathkindled:summoner/spirit_calling_4",
+        "pathkindled:summoner/life_bond"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/spirit_calling_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.spirit_calling_4",
+      "description": "skill.pathkindled.summoner.spirit_calling_4.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/spirit_calling_4.png",
+      "x": -384,
+      "y": -288,
+      "links": [
+        "pathkindled:summoner/great_bear",
+        "pathkindled:summoner/alpha",
+        "pathkindled:summoner/wild_heart"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/call_wolf",
+      "type": "active",
+      "title": "skill.pathkindled.summoner.call_wolf",
+      "description": "skill.pathkindled.summoner.call_wolf.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/call_wolf.png",
+      "x": -432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:summoner/spirit_calling_2",
+        "pathkindled:summoner/thick_pelt"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/thick_pelt",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.thick_pelt",
+      "description": "skill.pathkindled.summoner.thick_pelt.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/thick_pelt.png",
+      "x": -480,
+      "y": -48,
+      "upgrade_of": "pathkindled:summoner/call_wolf",
+      "links": [
+        "pathkindled:summoner/sharp_fangs"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/sharp_fangs",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.sharp_fangs",
+      "description": "skill.pathkindled.summoner.sharp_fangs.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/sharp_fangs.png",
+      "x": -528,
+      "y": -48,
+      "upgrade_of": "pathkindled:summoner/call_wolf"
+    },
+    {
+      "id": "pathkindled:summoner/hunting_howl",
+      "type": "active",
+      "title": "skill.pathkindled.summoner.hunting_howl",
+      "description": "skill.pathkindled.summoner.hunting_howl.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/hunting_howl.png",
+      "x": -432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:summoner/spirit_calling_3",
+        "pathkindled:summoner/long_hunt"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/long_hunt",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.long_hunt",
+      "description": "skill.pathkindled.summoner.long_hunt.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/long_hunt.png",
+      "x": -480,
+      "y": -144,
+      "upgrade_of": "pathkindled:summoner/hunting_howl",
+      "links": [
+        "pathkindled:summoner/chill_of_the_wild",
+        "pathkindled:summoner/one_with_the_pack"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/chill_of_the_wild",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.chill_of_the_wild",
+      "description": "skill.pathkindled.summoner.chill_of_the_wild.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/chill_of_the_wild.png",
+      "x": -528,
+      "y": -144,
+      "exclusive_group": "chill_or_pack",
+      "upgrade_of": "pathkindled:summoner/hunting_howl"
+    },
+    {
+      "id": "pathkindled:summoner/one_with_the_pack",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.one_with_the_pack",
+      "description": "skill.pathkindled.summoner.one_with_the_pack.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/one_with_the_pack.png",
+      "x": -480,
+      "y": -192,
+      "exclusive_group": "chill_or_pack",
+      "upgrade_of": "pathkindled:summoner/hunting_howl"
+    },
+    {
+      "id": "pathkindled:summoner/great_bear",
+      "type": "ultimate",
+      "title": "skill.pathkindled.summoner.great_bear",
+      "description": "skill.pathkindled.summoner.great_bear.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/great_bear.png",
+      "x": -432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:summoner/ancient_oath"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/ancient_oath",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.ancient_oath",
+      "description": "skill.pathkindled.summoner.ancient_oath.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/ancient_oath.png",
+      "x": -480,
+      "y": -336,
+      "upgrade_of": "pathkindled:summoner/great_bear",
+      "links": [
+        "pathkindled:summoner/stone_hide",
+        "pathkindled:summoner/mountains_wrath"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/stone_hide",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.stone_hide",
+      "description": "skill.pathkindled.summoner.stone_hide.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/stone_hide.png",
+      "x": -528,
+      "y": -336,
+      "exclusive_group": "stone_hide_or_mountains_wrath",
+      "upgrade_of": "pathkindled:summoner/great_bear"
+    },
+    {
+      "id": "pathkindled:summoner/mountains_wrath",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.mountains_wrath",
+      "description": "skill.pathkindled.summoner.mountains_wrath.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/mountains_wrath.png",
+      "x": -480,
+      "y": -384,
+      "exclusive_group": "stone_hide_or_mountains_wrath",
+      "upgrade_of": "pathkindled:summoner/great_bear"
+    },
+    {
+      "id": "pathkindled:summoner/pack_hunter",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.pack_hunter",
+      "description": "skill.pathkindled.summoner.pack_hunter.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/pack_hunter.png",
+      "x": -288,
+      "y": -96,
+      "requires": {
+        "any": [
+          "pathkindled:summoner/call_wolf",
+          "pathkindled:summoner/raise_archer",
+          "pathkindled:summoner/great_bear",
+          "pathkindled:summoner/army_of_the_dead"
+        ]
+      },
+      "links": [
+        "pathkindled:summoner/spirit_feast",
+        "pathkindled:summoner/curse_2"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/watchful_pack",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.watchful_pack",
+      "description": "skill.pathkindled.summoner.watchful_pack.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/watchful_pack.png",
+      "x": -288,
+      "y": -192,
+      "requires": {
+        "any": [
+          "pathkindled:summoner/call_wolf",
+          "pathkindled:summoner/raise_archer",
+          "pathkindled:summoner/great_bear",
+          "pathkindled:summoner/army_of_the_dead"
+        ]
+      },
+      "links": [
+        "pathkindled:summoner/echoing_call"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/life_bond",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.life_bond",
+      "description": "skill.pathkindled.summoner.life_bond.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/life_bond.png",
+      "x": -288,
+      "y": -288,
+      "links": [
+        "pathkindled:summoner/wild_heart",
+        "pathkindled:summoner/curse_4"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/alpha",
+      "type": "specialization",
+      "title": "skill.pathkindled.summoner.alpha",
+      "description": "skill.pathkindled.summoner.alpha.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/alpha.png",
+      "x": -384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "alpha_or_wild_heart",
+      "requires": {
+        "any": [
+          "pathkindled:summoner/call_wolf",
+          "pathkindled:summoner/raise_archer",
+          "pathkindled:summoner/great_bear",
+          "pathkindled:summoner/army_of_the_dead"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:summoner/wild_heart",
+      "type": "specialization",
+      "title": "skill.pathkindled.summoner.wild_heart",
+      "description": "skill.pathkindled.summoner.wild_heart.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/wild_heart.png",
+      "x": -336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "alpha_or_wild_heart"
+    },
+    {
+      "id": "pathkindled:summoner/curse_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.curse_1",
+      "description": "skill.pathkindled.summoner.curse_1.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/curse_1.png",
+      "x": 0,
+      "y": 0,
+      "links": [
+        "pathkindled:summoner/ill_omen",
+        "pathkindled:summoner/curse_bolt"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/ill_omen",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.ill_omen",
+      "description": "skill.pathkindled.summoner.ill_omen.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/ill_omen.png",
+      "x": 48,
+      "y": -48,
+      "links": [
+        "pathkindled:summoner/curse_2",
+        "pathkindled:summoner/feeding_rot"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/curse_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.curse_2",
+      "description": "skill.pathkindled.summoner.curse_2.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/curse_2.png",
+      "x": 0,
+      "y": -96,
+      "links": [
+        "pathkindled:summoner/evil_eye",
+        "pathkindled:summoner/enfeeble"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/evil_eye",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.evil_eye",
+      "description": "skill.pathkindled.summoner.evil_eye.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/evil_eye.png",
+      "x": 48,
+      "y": -144,
+      "links": [
+        "pathkindled:summoner/curse_3",
+        "pathkindled:summoner/prey_on_weakness"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/curse_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.curse_3",
+      "description": "skill.pathkindled.summoner.curse_3.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/curse_3.png",
+      "x": 0,
+      "y": -192,
+      "links": [
+        "pathkindled:summoner/soul_sip",
+        "pathkindled:summoner/curse_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:resource_regeneration",
+            "value": 0.03,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/soul_sip",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.soul_sip",
+      "description": "skill.pathkindled.summoner.soul_sip.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/soul_sip.png",
+      "x": 48,
+      "y": -240,
+      "links": [
+        "pathkindled:summoner/curse_4",
+        "pathkindled:summoner/dark_harvest"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/curse_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.curse_4",
+      "description": "skill.pathkindled.summoner.curse_4.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/curse_4.png",
+      "x": 0,
+      "y": -288,
+      "links": [
+        "pathkindled:summoner/abyss",
+        "pathkindled:summoner/plague_bearer",
+        "pathkindled:summoner/hex"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/curse_bolt",
+      "type": "active",
+      "title": "skill.pathkindled.summoner.curse_bolt",
+      "description": "skill.pathkindled.summoner.curse_bolt.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/curse_bolt.png",
+      "x": -48,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:summoner/curse_2",
+        "pathkindled:summoner/lingering_curse"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/lingering_curse",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.lingering_curse",
+      "description": "skill.pathkindled.summoner.lingering_curse.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/lingering_curse.png",
+      "x": -96,
+      "y": -48,
+      "upgrade_of": "pathkindled:summoner/curse_bolt",
+      "links": [
+        "pathkindled:summoner/hungry_curse"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/hungry_curse",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.hungry_curse",
+      "description": "skill.pathkindled.summoner.hungry_curse.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/hungry_curse.png",
+      "x": -144,
+      "y": -48,
+      "upgrade_of": "pathkindled:summoner/curse_bolt"
+    },
+    {
+      "id": "pathkindled:summoner/enfeeble",
+      "type": "active",
+      "title": "skill.pathkindled.summoner.enfeeble",
+      "description": "skill.pathkindled.summoner.enfeeble.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/enfeeble.png",
+      "x": -48,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:summoner/curse_3",
+        "pathkindled:summoner/spreading_dread"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/spreading_dread",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.spreading_dread",
+      "description": "skill.pathkindled.summoner.spreading_dread.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/spreading_dread.png",
+      "x": -96,
+      "y": -144,
+      "upgrade_of": "pathkindled:summoner/enfeeble",
+      "links": [
+        "pathkindled:summoner/cracked_shell",
+        "pathkindled:summoner/grasping_shades"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/cracked_shell",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.cracked_shell",
+      "description": "skill.pathkindled.summoner.cracked_shell.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/cracked_shell.png",
+      "x": -144,
+      "y": -144,
+      "exclusive_group": "cracked_shell_or_grasping_shades",
+      "upgrade_of": "pathkindled:summoner/enfeeble"
+    },
+    {
+      "id": "pathkindled:summoner/grasping_shades",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.grasping_shades",
+      "description": "skill.pathkindled.summoner.grasping_shades.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/grasping_shades.png",
+      "x": -96,
+      "y": -192,
+      "exclusive_group": "cracked_shell_or_grasping_shades",
+      "upgrade_of": "pathkindled:summoner/enfeeble"
+    },
+    {
+      "id": "pathkindled:summoner/abyss",
+      "type": "ultimate",
+      "title": "skill.pathkindled.summoner.abyss",
+      "description": "skill.pathkindled.summoner.abyss.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/abyss.png",
+      "x": -48,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:summoner/yawning_dark"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/yawning_dark",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.yawning_dark",
+      "description": "skill.pathkindled.summoner.yawning_dark.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/yawning_dark.png",
+      "x": -96,
+      "y": -336,
+      "upgrade_of": "pathkindled:summoner/abyss",
+      "links": [
+        "pathkindled:summoner/endless_night",
+        "pathkindled:summoner/rotting_depths"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/endless_night",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.endless_night",
+      "description": "skill.pathkindled.summoner.endless_night.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/endless_night.png",
+      "x": -144,
+      "y": -336,
+      "exclusive_group": "endless_night_or_rotting_depths",
+      "upgrade_of": "pathkindled:summoner/abyss"
+    },
+    {
+      "id": "pathkindled:summoner/rotting_depths",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.rotting_depths",
+      "description": "skill.pathkindled.summoner.rotting_depths.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/rotting_depths.png",
+      "x": -96,
+      "y": -384,
+      "exclusive_group": "endless_night_or_rotting_depths",
+      "upgrade_of": "pathkindled:summoner/abyss"
+    },
+    {
+      "id": "pathkindled:summoner/feeding_rot",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.feeding_rot",
+      "description": "skill.pathkindled.summoner.feeding_rot.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/feeding_rot.png",
+      "x": 96,
+      "y": -96,
+      "requires": {
+        "any": [
+          "pathkindled:summoner/ill_omen",
+          "pathkindled:summoner/grave_rot",
+          "pathkindled:summoner/curse_bolt",
+          "pathkindled:summoner/rotting_depths"
+        ]
+      },
+      "links": [
+        "pathkindled:summoner/evil_eye",
+        "pathkindled:summoner/marrow"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/prey_on_weakness",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.prey_on_weakness",
+      "description": "skill.pathkindled.summoner.prey_on_weakness.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/prey_on_weakness.png",
+      "x": 96,
+      "y": -192,
+      "requires": {
+        "any": [
+          "pathkindled:summoner/evil_eye",
+          "pathkindled:summoner/enfeeble",
+          "pathkindled:summoner/abyss"
+        ]
+      },
+      "links": [
+        "pathkindled:summoner/soul_sip"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/dark_harvest",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.dark_harvest",
+      "description": "skill.pathkindled.summoner.dark_harvest.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/dark_harvest.png",
+      "x": 96,
+      "y": -288,
+      "links": [
+        "pathkindled:summoner/hex",
+        "pathkindled:summoner/ribcage"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/plague_bearer",
+      "type": "specialization",
+      "title": "skill.pathkindled.summoner.plague_bearer",
+      "description": "skill.pathkindled.summoner.plague_bearer.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/plague_bearer.png",
+      "x": 0,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "plague_bearer_or_hex",
+      "requires": {
+        "any": [
+          "pathkindled:summoner/ill_omen",
+          "pathkindled:summoner/grave_rot",
+          "pathkindled:summoner/curse_bolt",
+          "pathkindled:summoner/rotting_depths"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:summoner/hex",
+      "type": "specialization",
+      "title": "skill.pathkindled.summoner.hex",
+      "description": "skill.pathkindled.summoner.hex.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/hex.png",
+      "x": 48,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "plague_bearer_or_hex"
+    },
+    {
+      "id": "pathkindled:summoner/necromancer_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.necromancer_1",
+      "description": "skill.pathkindled.summoner.necromancer_1.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/necromancer_1.png",
+      "x": 384,
+      "y": 0,
+      "links": [
+        "pathkindled:summoner/grave_rot",
+        "pathkindled:summoner/raise_archer"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/grave_rot",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.grave_rot",
+      "description": "skill.pathkindled.summoner.grave_rot.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/grave_rot.png",
+      "x": 336,
+      "y": -48,
+      "links": [
+        "pathkindled:summoner/necromancer_2",
+        "pathkindled:summoner/marrow"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/necromancer_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.necromancer_2",
+      "description": "skill.pathkindled.summoner.necromancer_2.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/necromancer_2.png",
+      "x": 384,
+      "y": -96,
+      "links": [
+        "pathkindled:summoner/dark_ritual",
+        "pathkindled:summoner/bone_spikes"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/dark_ritual",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.dark_ritual",
+      "description": "skill.pathkindled.summoner.dark_ritual.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/dark_ritual.png",
+      "x": 336,
+      "y": -144,
+      "links": [
+        "pathkindled:summoner/necromancer_3",
+        "pathkindled:summoner/bone_wall"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/necromancer_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.necromancer_3",
+      "description": "skill.pathkindled.summoner.necromancer_3.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/necromancer_3.png",
+      "x": 384,
+      "y": -192,
+      "links": [
+        "pathkindled:summoner/gravekeepers_due",
+        "pathkindled:summoner/necromancer_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:magic_resistance",
+            "value": 1,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/gravekeepers_due",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.gravekeepers_due",
+      "description": "skill.pathkindled.summoner.gravekeepers_due.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/gravekeepers_due.png",
+      "x": 336,
+      "y": -240,
+      "links": [
+        "pathkindled:summoner/necromancer_4",
+        "pathkindled:summoner/ribcage"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/necromancer_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.summoner.necromancer_4",
+      "description": "skill.pathkindled.summoner.necromancer_4.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/necromancer_4.png",
+      "x": 384,
+      "y": -288,
+      "links": [
+        "pathkindled:summoner/army_of_the_dead",
+        "pathkindled:summoner/lord_of_the_dead",
+        "pathkindled:summoner/reaper"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/raise_archer",
+      "type": "active",
+      "title": "skill.pathkindled.summoner.raise_archer",
+      "description": "skill.pathkindled.summoner.raise_archer.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/raise_archer.png",
+      "x": 432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:summoner/necromancer_2",
+        "pathkindled:summoner/hardened_bones"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/hardened_bones",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.hardened_bones",
+      "description": "skill.pathkindled.summoner.hardened_bones.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/hardened_bones.png",
+      "x": 480,
+      "y": -48,
+      "upgrade_of": "pathkindled:summoner/raise_archer",
+      "links": [
+        "pathkindled:summoner/grave_chill"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/grave_chill",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.grave_chill",
+      "description": "skill.pathkindled.summoner.grave_chill.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/grave_chill.png",
+      "x": 528,
+      "y": -48,
+      "upgrade_of": "pathkindled:summoner/raise_archer"
+    },
+    {
+      "id": "pathkindled:summoner/bone_spikes",
+      "type": "active",
+      "title": "skill.pathkindled.summoner.bone_spikes",
+      "description": "skill.pathkindled.summoner.bone_spikes.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/bone_spikes.png",
+      "x": 432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:summoner/necromancer_3",
+        "pathkindled:summoner/field_of_bones"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/field_of_bones",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.field_of_bones",
+      "description": "skill.pathkindled.summoner.field_of_bones.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/field_of_bones.png",
+      "x": 480,
+      "y": -144,
+      "upgrade_of": "pathkindled:summoner/bone_spikes",
+      "links": [
+        "pathkindled:summoner/splintered_bones"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/splintered_bones",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.splintered_bones",
+      "description": "skill.pathkindled.summoner.splintered_bones.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/splintered_bones.png",
+      "x": 528,
+      "y": -144,
+      "upgrade_of": "pathkindled:summoner/bone_spikes"
+    },
+    {
+      "id": "pathkindled:summoner/army_of_the_dead",
+      "type": "ultimate",
+      "title": "skill.pathkindled.summoner.army_of_the_dead",
+      "description": "skill.pathkindled.summoner.army_of_the_dead.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/army_of_the_dead.png",
+      "x": 432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:summoner/open_graves"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/open_graves",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.open_graves",
+      "description": "skill.pathkindled.summoner.open_graves.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/open_graves.png",
+      "x": 480,
+      "y": -336,
+      "upgrade_of": "pathkindled:summoner/army_of_the_dead",
+      "links": [
+        "pathkindled:summoner/restless_dead",
+        "pathkindled:summoner/iron_coffins"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/restless_dead",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.restless_dead",
+      "description": "skill.pathkindled.summoner.restless_dead.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/restless_dead.png",
+      "x": 528,
+      "y": -336,
+      "exclusive_group": "restless_dead_or_iron_coffins",
+      "upgrade_of": "pathkindled:summoner/army_of_the_dead"
+    },
+    {
+      "id": "pathkindled:summoner/iron_coffins",
+      "type": "upgrade",
+      "title": "skill.pathkindled.summoner.iron_coffins",
+      "description": "skill.pathkindled.summoner.iron_coffins.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/iron_coffins.png",
+      "x": 480,
+      "y": -384,
+      "exclusive_group": "restless_dead_or_iron_coffins",
+      "upgrade_of": "pathkindled:summoner/army_of_the_dead"
+    },
+    {
+      "id": "pathkindled:summoner/cold_presence",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.cold_presence",
+      "description": "skill.pathkindled.summoner.cold_presence.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/cold_presence.png",
+      "x": 240,
+      "y": -144,
+      "requires": {
+        "any": [
+          "pathkindled:summoner/call_wolf",
+          "pathkindled:summoner/raise_archer",
+          "pathkindled:summoner/great_bear",
+          "pathkindled:summoner/army_of_the_dead"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:summoner/bone_wall",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.bone_wall",
+      "description": "skill.pathkindled.summoner.bone_wall.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/bone_wall.png",
+      "x": 288,
+      "y": -192,
+      "requires": {
+        "any": [
+          "pathkindled:summoner/call_wolf",
+          "pathkindled:summoner/raise_archer",
+          "pathkindled:summoner/great_bear",
+          "pathkindled:summoner/army_of_the_dead"
+        ]
+      },
+      "links": [
+        "pathkindled:summoner/gravekeepers_due"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/ribcage",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.ribcage",
+      "description": "skill.pathkindled.summoner.ribcage.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/ribcage.png",
+      "x": 288,
+      "y": -288,
+      "links": [
+        "pathkindled:summoner/reaper"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/marrow",
+      "type": "passive",
+      "title": "skill.pathkindled.summoner.marrow",
+      "description": "skill.pathkindled.summoner.marrow.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/marrow.png",
+      "x": 288,
+      "y": -96,
+      "links": [
+        "pathkindled:summoner/dark_ritual",
+        "pathkindled:summoner/cold_presence"
+      ]
+    },
+    {
+      "id": "pathkindled:summoner/lord_of_the_dead",
+      "type": "specialization",
+      "title": "skill.pathkindled.summoner.lord_of_the_dead",
+      "description": "skill.pathkindled.summoner.lord_of_the_dead.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/lord_of_the_dead.png",
+      "x": 384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "lord_of_the_dead_or_reaper",
+      "requires": {
+        "any": [
+          "pathkindled:summoner/call_wolf",
+          "pathkindled:summoner/raise_archer",
+          "pathkindled:summoner/great_bear",
+          "pathkindled:summoner/army_of_the_dead"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:summoner/reaper",
+      "type": "specialization",
+      "title": "skill.pathkindled.summoner.reaper",
+      "description": "skill.pathkindled.summoner.reaper.description",
+      "icon": "pathkindled:textures/gui/skills/summoner/reaper.png",
+      "x": 336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "lord_of_the_dead_or_reaper",
+      "requires": {
+        "any": [
+          "pathkindled:summoner/ill_omen",
+          "pathkindled:summoner/grave_rot",
+          "pathkindled:summoner/curse_bolt",
+          "pathkindled:summoner/rotting_depths"
+        ]
+      }
+    }
+  ]
+}

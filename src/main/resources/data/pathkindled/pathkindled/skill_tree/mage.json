@@ -1,0 +1,1107 @@
+{
+  "class": "mage",
+  "schema": 2,
+  "regions": [
+    {
+      "title": "skill.pathkindled.mage.region.fire",
+      "left": -552,
+      "right": -216,
+      "color": 15757358
+    },
+    {
+      "title": "skill.pathkindled.mage.region.frost",
+      "left": -168,
+      "right": 168,
+      "color": 7321840
+    },
+    {
+      "title": "skill.pathkindled.mage.region.lightning",
+      "left": 216,
+      "right": 552,
+      "color": 11046136
+    }
+  ],
+  "skills": [
+    {
+      "id": "pathkindled:mage/first_lessons",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.first_lessons",
+      "description": "skill.pathkindled.mage.first_lessons.description",
+      "icon": "pathkindled:textures/gui/skills/mage/first_lessons.png",
+      "x": 0,
+      "y": 144,
+      "root": true,
+      "links": [
+        "pathkindled:mage/wide_mind"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/wide_mind",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.wide_mind",
+      "description": "skill.pathkindled.mage.wide_mind.description",
+      "icon": "pathkindled:textures/gui/skills/mage/wide_mind.png",
+      "x": 0,
+      "y": 96,
+      "links": [
+        "pathkindled:mage/flow_of_power"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/flow_of_power",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.flow_of_power",
+      "description": "skill.pathkindled.mage.flow_of_power.description",
+      "icon": "pathkindled:textures/gui/skills/mage/flow_of_power.png",
+      "x": 0,
+      "y": 48,
+      "links": [
+        "pathkindled:mage/fire_1",
+        "pathkindled:mage/frost_1",
+        "pathkindled:mage/lightning_1"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:resource_regeneration",
+            "value": 0.03,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/fire_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.fire_1",
+      "description": "skill.pathkindled.mage.fire_1.description",
+      "icon": "pathkindled:textures/gui/skills/mage/fire_1.png",
+      "x": -384,
+      "y": 0,
+      "links": [
+        "pathkindled:mage/kindling",
+        "pathkindled:mage/fireball"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/kindling",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.kindling",
+      "description": "skill.pathkindled.mage.kindling.description",
+      "icon": "pathkindled:textures/gui/skills/mage/kindling.png",
+      "x": -336,
+      "y": -48,
+      "links": [
+        "pathkindled:mage/fire_2",
+        "pathkindled:mage/embers"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/fire_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.fire_2",
+      "description": "skill.pathkindled.mage.fire_2.description",
+      "icon": "pathkindled:textures/gui/skills/mage/fire_2.png",
+      "x": -384,
+      "y": -96,
+      "links": [
+        "pathkindled:mage/searing_glare",
+        "pathkindled:mage/flame_wave"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_damage",
+            "value": 0.04,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/fan_the_flames",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.fan_the_flames",
+      "description": "skill.pathkindled.mage.fan_the_flames.description",
+      "icon": "pathkindled:textures/gui/skills/mage/fan_the_flames.png",
+      "x": -288,
+      "y": -192,
+      "requires": {
+        "any": [
+          "pathkindled:mage/kindling",
+          "pathkindled:mage/fireball",
+          "pathkindled:mage/flame_wave",
+          "pathkindled:mage/meteor",
+          "pathkindled:mage/searing_glare"
+        ]
+      },
+      "links": [
+        "pathkindled:mage/inner_fire"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/fire_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.fire_3",
+      "description": "skill.pathkindled.mage.fire_3.description",
+      "icon": "pathkindled:textures/gui/skills/mage/fire_3.png",
+      "x": -384,
+      "y": -192,
+      "links": [
+        "pathkindled:mage/inner_fire",
+        "pathkindled:mage/fire_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/inner_fire",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.inner_fire",
+      "description": "skill.pathkindled.mage.inner_fire.description",
+      "icon": "pathkindled:textures/gui/skills/mage/inner_fire.png",
+      "x": -336,
+      "y": -240,
+      "links": [
+        "pathkindled:mage/fire_4",
+        "pathkindled:mage/fire_shield"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/fire_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.fire_4",
+      "description": "skill.pathkindled.mage.fire_4.description",
+      "icon": "pathkindled:textures/gui/skills/mage/fire_4.png",
+      "x": -384,
+      "y": -288,
+      "links": [
+        "pathkindled:mage/meteor",
+        "pathkindled:mage/pyromancer",
+        "pathkindled:mage/phoenix"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/fireball",
+      "type": "active",
+      "title": "skill.pathkindled.mage.fireball",
+      "description": "skill.pathkindled.mage.fireball.description",
+      "icon": "pathkindled:textures/gui/skills/mage/fireball.png",
+      "x": -432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:mage/fire_2",
+        "pathkindled:mage/bigger_blast"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/bigger_blast",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.bigger_blast",
+      "description": "skill.pathkindled.mage.bigger_blast.description",
+      "icon": "pathkindled:textures/gui/skills/mage/bigger_blast.png",
+      "x": -480,
+      "y": -48,
+      "upgrade_of": "pathkindled:mage/fireball",
+      "links": [
+        "pathkindled:mage/white_heat",
+        "pathkindled:mage/slow_burn"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/white_heat",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.white_heat",
+      "description": "skill.pathkindled.mage.white_heat.description",
+      "icon": "pathkindled:textures/gui/skills/mage/white_heat.png",
+      "x": -528,
+      "y": -48,
+      "exclusive_group": "white_heat_or_slow_burn",
+      "upgrade_of": "pathkindled:mage/fireball"
+    },
+    {
+      "id": "pathkindled:mage/slow_burn",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.slow_burn",
+      "description": "skill.pathkindled.mage.slow_burn.description",
+      "icon": "pathkindled:textures/gui/skills/mage/slow_burn.png",
+      "x": -480,
+      "y": 0,
+      "exclusive_group": "white_heat_or_slow_burn",
+      "upgrade_of": "pathkindled:mage/fireball"
+    },
+    {
+      "id": "pathkindled:mage/flame_wave",
+      "type": "active",
+      "title": "skill.pathkindled.mage.flame_wave",
+      "description": "skill.pathkindled.mage.flame_wave.description",
+      "icon": "pathkindled:textures/gui/skills/mage/flame_wave.png",
+      "x": -432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:mage/fire_3",
+        "pathkindled:mage/wildfire"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/wildfire",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.wildfire",
+      "description": "skill.pathkindled.mage.wildfire.description",
+      "icon": "pathkindled:textures/gui/skills/mage/wildfire.png",
+      "x": -480,
+      "y": -144,
+      "upgrade_of": "pathkindled:mage/flame_wave",
+      "links": [
+        "pathkindled:mage/cloak_of_embers"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/cloak_of_embers",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.cloak_of_embers",
+      "description": "skill.pathkindled.mage.cloak_of_embers.description",
+      "icon": "pathkindled:textures/gui/skills/mage/cloak_of_embers.png",
+      "x": -528,
+      "y": -144,
+      "upgrade_of": "pathkindled:mage/flame_wave"
+    },
+    {
+      "id": "pathkindled:mage/meteor",
+      "type": "ultimate",
+      "title": "skill.pathkindled.mage.meteor",
+      "description": "skill.pathkindled.mage.meteor.description",
+      "icon": "pathkindled:textures/gui/skills/mage/meteor.png",
+      "x": -432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:mage/falling_star"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/falling_star",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.falling_star",
+      "description": "skill.pathkindled.mage.falling_star.description",
+      "icon": "pathkindled:textures/gui/skills/mage/falling_star.png",
+      "x": -480,
+      "y": -336,
+      "upgrade_of": "pathkindled:mage/meteor",
+      "links": [
+        "pathkindled:mage/stunning_impact",
+        "pathkindled:mage/scorched_earth"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/stunning_impact",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.stunning_impact",
+      "description": "skill.pathkindled.mage.stunning_impact.description",
+      "icon": "pathkindled:textures/gui/skills/mage/stunning_impact.png",
+      "x": -528,
+      "y": -336,
+      "exclusive_group": "stunning_impact_or_scorched_earth",
+      "upgrade_of": "pathkindled:mage/meteor"
+    },
+    {
+      "id": "pathkindled:mage/scorched_earth",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.scorched_earth",
+      "description": "skill.pathkindled.mage.scorched_earth.description",
+      "icon": "pathkindled:textures/gui/skills/mage/scorched_earth.png",
+      "x": -480,
+      "y": -384,
+      "exclusive_group": "stunning_impact_or_scorched_earth",
+      "upgrade_of": "pathkindled:mage/meteor"
+    },
+    {
+      "id": "pathkindled:mage/embers",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.embers",
+      "description": "skill.pathkindled.mage.embers.description",
+      "icon": "pathkindled:textures/gui/skills/mage/embers.png",
+      "x": -288,
+      "y": -96,
+      "links": [
+        "pathkindled:mage/searing_glare",
+        "pathkindled:mage/frost_2"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/searing_glare",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.searing_glare",
+      "description": "skill.pathkindled.mage.searing_glare.description",
+      "icon": "pathkindled:textures/gui/skills/mage/searing_glare.png",
+      "x": -336,
+      "y": -144,
+      "links": [
+        "pathkindled:mage/fire_3",
+        "pathkindled:mage/fan_the_flames"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/fire_shield",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.fire_shield",
+      "description": "skill.pathkindled.mage.fire_shield.description",
+      "icon": "pathkindled:textures/gui/skills/mage/fire_shield.png",
+      "x": -288,
+      "y": -288,
+      "links": [
+        "pathkindled:mage/phoenix",
+        "pathkindled:mage/frost_4"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/pyromancer",
+      "type": "specialization",
+      "title": "skill.pathkindled.mage.pyromancer",
+      "description": "skill.pathkindled.mage.pyromancer.description",
+      "icon": "pathkindled:textures/gui/skills/mage/pyromancer.png",
+      "x": -384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "pyromancer_or_phoenix",
+      "requires": {
+        "any": [
+          "pathkindled:mage/kindling",
+          "pathkindled:mage/fireball",
+          "pathkindled:mage/flame_wave",
+          "pathkindled:mage/meteor",
+          "pathkindled:mage/searing_glare"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:mage/phoenix",
+      "type": "specialization",
+      "title": "skill.pathkindled.mage.phoenix",
+      "description": "skill.pathkindled.mage.phoenix.description",
+      "icon": "pathkindled:textures/gui/skills/mage/phoenix.png",
+      "x": -336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "pyromancer_or_phoenix"
+    },
+    {
+      "id": "pathkindled:mage/frost_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.frost_1",
+      "description": "skill.pathkindled.mage.frost_1.description",
+      "icon": "pathkindled:textures/gui/skills/mage/frost_1.png",
+      "x": 0,
+      "y": 0,
+      "links": [
+        "pathkindled:mage/chill",
+        "pathkindled:mage/frost_lance"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/chill",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.chill",
+      "description": "skill.pathkindled.mage.chill.description",
+      "icon": "pathkindled:textures/gui/skills/mage/chill.png",
+      "x": 48,
+      "y": -48,
+      "links": [
+        "pathkindled:mage/frost_2",
+        "pathkindled:mage/cold_focus"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/frost_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.frost_2",
+      "description": "skill.pathkindled.mage.frost_2.description",
+      "icon": "pathkindled:textures/gui/skills/mage/frost_2.png",
+      "x": 0,
+      "y": -96,
+      "links": [
+        "pathkindled:mage/shatter",
+        "pathkindled:mage/frost_nova"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/shatter",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.shatter",
+      "description": "skill.pathkindled.mage.shatter.description",
+      "icon": "pathkindled:textures/gui/skills/mage/shatter.png",
+      "x": 48,
+      "y": -144,
+      "links": [
+        "pathkindled:mage/frost_3",
+        "pathkindled:mage/numbing_cold"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/frost_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.frost_3",
+      "description": "skill.pathkindled.mage.frost_3.description",
+      "icon": "pathkindled:textures/gui/skills/mage/frost_3.png",
+      "x": 0,
+      "y": -192,
+      "links": [
+        "pathkindled:mage/ice_barrier",
+        "pathkindled:mage/frost_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:magic_resistance",
+            "value": 1,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/ice_barrier",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.ice_barrier",
+      "description": "skill.pathkindled.mage.ice_barrier.description",
+      "icon": "pathkindled:textures/gui/skills/mage/ice_barrier.png",
+      "x": 48,
+      "y": -240,
+      "links": [
+        "pathkindled:mage/frost_4",
+        "pathkindled:mage/frozen_armor"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/frost_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.frost_4",
+      "description": "skill.pathkindled.mage.frost_4.description",
+      "icon": "pathkindled:textures/gui/skills/mage/frost_4.png",
+      "x": 0,
+      "y": -288,
+      "links": [
+        "pathkindled:mage/blizzard",
+        "pathkindled:mage/deep_freeze",
+        "pathkindled:mage/winters_grace"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:cooldown_reduction",
+            "value": 0.01,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/frost_lance",
+      "type": "active",
+      "title": "skill.pathkindled.mage.frost_lance",
+      "description": "skill.pathkindled.mage.frost_lance.description",
+      "icon": "pathkindled:textures/gui/skills/mage/frost_lance.png",
+      "x": -48,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:mage/frost_2",
+        "pathkindled:mage/glacial_edge"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/glacial_edge",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.glacial_edge",
+      "description": "skill.pathkindled.mage.glacial_edge.description",
+      "icon": "pathkindled:textures/gui/skills/mage/glacial_edge.png",
+      "x": -96,
+      "y": -48,
+      "upgrade_of": "pathkindled:mage/frost_lance",
+      "links": [
+        "pathkindled:mage/pinned"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/pinned",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.pinned",
+      "description": "skill.pathkindled.mage.pinned.description",
+      "icon": "pathkindled:textures/gui/skills/mage/pinned.png",
+      "x": -144,
+      "y": -48,
+      "upgrade_of": "pathkindled:mage/frost_lance"
+    },
+    {
+      "id": "pathkindled:mage/frost_nova",
+      "type": "active",
+      "title": "skill.pathkindled.mage.frost_nova",
+      "description": "skill.pathkindled.mage.frost_nova.description",
+      "icon": "pathkindled:textures/gui/skills/mage/frost_nova.png",
+      "x": -48,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:mage/frost_3",
+        "pathkindled:mage/wide_winter"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/wide_winter",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.wide_winter",
+      "description": "skill.pathkindled.mage.wide_winter.description",
+      "icon": "pathkindled:textures/gui/skills/mage/wide_winter.png",
+      "x": -96,
+      "y": -144,
+      "upgrade_of": "pathkindled:mage/frost_nova",
+      "links": [
+        "pathkindled:mage/long_frost",
+        "pathkindled:mage/brittle"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/long_frost",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.long_frost",
+      "description": "skill.pathkindled.mage.long_frost.description",
+      "icon": "pathkindled:textures/gui/skills/mage/long_frost.png",
+      "x": -144,
+      "y": -144,
+      "exclusive_group": "long_frost_or_brittle",
+      "upgrade_of": "pathkindled:mage/frost_nova"
+    },
+    {
+      "id": "pathkindled:mage/brittle",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.brittle",
+      "description": "skill.pathkindled.mage.brittle.description",
+      "icon": "pathkindled:textures/gui/skills/mage/brittle.png",
+      "x": -96,
+      "y": -192,
+      "exclusive_group": "long_frost_or_brittle",
+      "upgrade_of": "pathkindled:mage/frost_nova"
+    },
+    {
+      "id": "pathkindled:mage/blizzard",
+      "type": "ultimate",
+      "title": "skill.pathkindled.mage.blizzard",
+      "description": "skill.pathkindled.mage.blizzard.description",
+      "icon": "pathkindled:textures/gui/skills/mage/blizzard.png",
+      "x": -48,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:mage/whiteout"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/whiteout",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.whiteout",
+      "description": "skill.pathkindled.mage.whiteout.description",
+      "icon": "pathkindled:textures/gui/skills/mage/whiteout.png",
+      "x": -96,
+      "y": -336,
+      "upgrade_of": "pathkindled:mage/blizzard",
+      "links": [
+        "pathkindled:mage/endless_winter",
+        "pathkindled:mage/frozen_hands"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/endless_winter",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.endless_winter",
+      "description": "skill.pathkindled.mage.endless_winter.description",
+      "icon": "pathkindled:textures/gui/skills/mage/endless_winter.png",
+      "x": -144,
+      "y": -336,
+      "exclusive_group": "endless_winter_or_frozen_hands",
+      "upgrade_of": "pathkindled:mage/blizzard"
+    },
+    {
+      "id": "pathkindled:mage/frozen_hands",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.frozen_hands",
+      "description": "skill.pathkindled.mage.frozen_hands.description",
+      "icon": "pathkindled:textures/gui/skills/mage/frozen_hands.png",
+      "x": -96,
+      "y": -384,
+      "exclusive_group": "endless_winter_or_frozen_hands",
+      "upgrade_of": "pathkindled:mage/blizzard"
+    },
+    {
+      "id": "pathkindled:mage/cold_focus",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.cold_focus",
+      "description": "skill.pathkindled.mage.cold_focus.description",
+      "icon": "pathkindled:textures/gui/skills/mage/cold_focus.png",
+      "x": 96,
+      "y": -96,
+      "links": [
+        "pathkindled:mage/shatter",
+        "pathkindled:mage/conductor"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/numbing_cold",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.numbing_cold",
+      "description": "skill.pathkindled.mage.numbing_cold.description",
+      "icon": "pathkindled:textures/gui/skills/mage/numbing_cold.png",
+      "x": 96,
+      "y": -192,
+      "links": [
+        "pathkindled:mage/ice_barrier"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/frozen_armor",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.frozen_armor",
+      "description": "skill.pathkindled.mage.frozen_armor.description",
+      "icon": "pathkindled:textures/gui/skills/mage/frozen_armor.png",
+      "x": 96,
+      "y": -288,
+      "links": [
+        "pathkindled:mage/winters_grace",
+        "pathkindled:mage/grounding"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/deep_freeze",
+      "type": "specialization",
+      "title": "skill.pathkindled.mage.deep_freeze",
+      "description": "skill.pathkindled.mage.deep_freeze.description",
+      "icon": "pathkindled:textures/gui/skills/mage/deep_freeze.png",
+      "x": 0,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "deep_freeze_or_winters_grace"
+    },
+    {
+      "id": "pathkindled:mage/winters_grace",
+      "type": "specialization",
+      "title": "skill.pathkindled.mage.winters_grace",
+      "description": "skill.pathkindled.mage.winters_grace.description",
+      "icon": "pathkindled:textures/gui/skills/mage/winters_grace.png",
+      "x": 48,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "deep_freeze_or_winters_grace"
+    },
+    {
+      "id": "pathkindled:mage/lightning_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.lightning_1",
+      "description": "skill.pathkindled.mage.lightning_1.description",
+      "icon": "pathkindled:textures/gui/skills/mage/lightning_1.png",
+      "x": 384,
+      "y": 0,
+      "links": [
+        "pathkindled:mage/static_charge",
+        "pathkindled:mage/chain_lightning"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_chance",
+            "value": 0.01,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/static_charge",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.static_charge",
+      "description": "skill.pathkindled.mage.static_charge.description",
+      "icon": "pathkindled:textures/gui/skills/mage/static_charge.png",
+      "x": 336,
+      "y": -48,
+      "links": [
+        "pathkindled:mage/lightning_2",
+        "pathkindled:mage/conductor"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/lightning_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.lightning_2",
+      "description": "skill.pathkindled.mage.lightning_2.description",
+      "icon": "pathkindled:textures/gui/skills/mage/lightning_2.png",
+      "x": 384,
+      "y": -96,
+      "links": [
+        "pathkindled:mage/overload",
+        "pathkindled:mage/lightning_step"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/overload",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.overload",
+      "description": "skill.pathkindled.mage.overload.description",
+      "icon": "pathkindled:textures/gui/skills/mage/overload.png",
+      "x": 336,
+      "y": -144,
+      "links": [
+        "pathkindled:mage/lightning_3",
+        "pathkindled:mage/building_charge"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/lightning_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.lightning_3",
+      "description": "skill.pathkindled.mage.lightning_3.description",
+      "icon": "pathkindled:textures/gui/skills/mage/lightning_3.png",
+      "x": 384,
+      "y": -192,
+      "links": [
+        "pathkindled:mage/quick_mind",
+        "pathkindled:mage/lightning_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_damage",
+            "value": 0.04,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/quick_mind",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.quick_mind",
+      "description": "skill.pathkindled.mage.quick_mind.description",
+      "icon": "pathkindled:textures/gui/skills/mage/quick_mind.png",
+      "x": 336,
+      "y": -240,
+      "links": [
+        "pathkindled:mage/lightning_4",
+        "pathkindled:mage/grounding"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/lightning_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.mage.lightning_4",
+      "description": "skill.pathkindled.mage.lightning_4.description",
+      "icon": "pathkindled:textures/gui/skills/mage/lightning_4.png",
+      "x": 384,
+      "y": -288,
+      "links": [
+        "pathkindled:mage/wrath_of_the_sky",
+        "pathkindled:mage/stormcaller",
+        "pathkindled:mage/power_surge"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:cooldown_reduction",
+            "value": 0.01,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:mage/chain_lightning",
+      "type": "active",
+      "title": "skill.pathkindled.mage.chain_lightning",
+      "description": "skill.pathkindled.mage.chain_lightning.description",
+      "icon": "pathkindled:textures/gui/skills/mage/chain_lightning.png",
+      "x": 432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:mage/lightning_2",
+        "pathkindled:mage/long_chain"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/long_chain",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.long_chain",
+      "description": "skill.pathkindled.mage.long_chain.description",
+      "icon": "pathkindled:textures/gui/skills/mage/long_chain.png",
+      "x": 480,
+      "y": -48,
+      "upgrade_of": "pathkindled:mage/chain_lightning",
+      "links": [
+        "pathkindled:mage/paralyzing_shock"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/paralyzing_shock",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.paralyzing_shock",
+      "description": "skill.pathkindled.mage.paralyzing_shock.description",
+      "icon": "pathkindled:textures/gui/skills/mage/paralyzing_shock.png",
+      "x": 528,
+      "y": -48,
+      "upgrade_of": "pathkindled:mage/chain_lightning"
+    },
+    {
+      "id": "pathkindled:mage/lightning_step",
+      "type": "active",
+      "title": "skill.pathkindled.mage.lightning_step",
+      "description": "skill.pathkindled.mage.lightning_step.description",
+      "icon": "pathkindled:textures/gui/skills/mage/lightning_step.png",
+      "x": 432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:mage/lightning_3",
+        "pathkindled:mage/far_flash"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/far_flash",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.far_flash",
+      "description": "skill.pathkindled.mage.far_flash.description",
+      "icon": "pathkindled:textures/gui/skills/mage/far_flash.png",
+      "x": 480,
+      "y": -144,
+      "upgrade_of": "pathkindled:mage/lightning_step",
+      "links": [
+        "pathkindled:mage/charged_arrival"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/charged_arrival",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.charged_arrival",
+      "description": "skill.pathkindled.mage.charged_arrival.description",
+      "icon": "pathkindled:textures/gui/skills/mage/charged_arrival.png",
+      "x": 528,
+      "y": -144,
+      "upgrade_of": "pathkindled:mage/lightning_step"
+    },
+    {
+      "id": "pathkindled:mage/wrath_of_the_sky",
+      "type": "ultimate",
+      "title": "skill.pathkindled.mage.wrath_of_the_sky",
+      "description": "skill.pathkindled.mage.wrath_of_the_sky.description",
+      "icon": "pathkindled:textures/gui/skills/mage/wrath_of_the_sky.png",
+      "x": 432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:mage/unbroken_storm"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/unbroken_storm",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.unbroken_storm",
+      "description": "skill.pathkindled.mage.unbroken_storm.description",
+      "icon": "pathkindled:textures/gui/skills/mage/unbroken_storm.png",
+      "x": 480,
+      "y": -336,
+      "upgrade_of": "pathkindled:mage/wrath_of_the_sky",
+      "links": [
+        "pathkindled:mage/final_flash",
+        "pathkindled:mage/thick_air"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/final_flash",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.final_flash",
+      "description": "skill.pathkindled.mage.final_flash.description",
+      "icon": "pathkindled:textures/gui/skills/mage/final_flash.png",
+      "x": 528,
+      "y": -336,
+      "exclusive_group": "final_flash_or_thick_air",
+      "upgrade_of": "pathkindled:mage/wrath_of_the_sky"
+    },
+    {
+      "id": "pathkindled:mage/thick_air",
+      "type": "upgrade",
+      "title": "skill.pathkindled.mage.thick_air",
+      "description": "skill.pathkindled.mage.thick_air.description",
+      "icon": "pathkindled:textures/gui/skills/mage/thick_air.png",
+      "x": 480,
+      "y": -384,
+      "exclusive_group": "final_flash_or_thick_air",
+      "upgrade_of": "pathkindled:mage/wrath_of_the_sky"
+    },
+    {
+      "id": "pathkindled:mage/conductor",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.conductor",
+      "description": "skill.pathkindled.mage.conductor.description",
+      "icon": "pathkindled:textures/gui/skills/mage/conductor.png",
+      "x": 288,
+      "y": -96,
+      "links": [
+        "pathkindled:mage/overload",
+        "pathkindled:mage/light_feet"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/building_charge",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.building_charge",
+      "description": "skill.pathkindled.mage.building_charge.description",
+      "icon": "pathkindled:textures/gui/skills/mage/building_charge.png",
+      "x": 288,
+      "y": -192,
+      "links": [
+        "pathkindled:mage/quick_mind"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/grounding",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.grounding",
+      "description": "skill.pathkindled.mage.grounding.description",
+      "icon": "pathkindled:textures/gui/skills/mage/grounding.png",
+      "x": 288,
+      "y": -288,
+      "links": [
+        "pathkindled:mage/power_surge"
+      ]
+    },
+    {
+      "id": "pathkindled:mage/light_feet",
+      "type": "passive",
+      "title": "skill.pathkindled.mage.light_feet",
+      "description": "skill.pathkindled.mage.light_feet.description",
+      "icon": "pathkindled:textures/gui/skills/mage/light_feet.png",
+      "x": 240,
+      "y": -144
+    },
+    {
+      "id": "pathkindled:mage/stormcaller",
+      "type": "specialization",
+      "title": "skill.pathkindled.mage.stormcaller",
+      "description": "skill.pathkindled.mage.stormcaller.description",
+      "icon": "pathkindled:textures/gui/skills/mage/stormcaller.png",
+      "x": 384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "stormcaller_or_power_surge"
+    },
+    {
+      "id": "pathkindled:mage/power_surge",
+      "type": "specialization",
+      "title": "skill.pathkindled.mage.power_surge",
+      "description": "skill.pathkindled.mage.power_surge.description",
+      "icon": "pathkindled:textures/gui/skills/mage/power_surge.png",
+      "x": 336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "stormcaller_or_power_surge"
+    }
+  ]
+}

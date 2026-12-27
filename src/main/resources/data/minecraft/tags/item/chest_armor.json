@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:nightstalker_tunic",
+    "pathkindled:vanguard_tunic",
+    "pathkindled:wildhide_tunic",
+    "pathkindled:trailwarden_tunic",
+    "pathkindled:apprentice_tunic",
+    "pathkindled:acolyte_tunic",
+    "pathkindled:spiritcaller_tunic",
+    "pathkindled:shadowweave_tunic",
+    "pathkindled:bulwark_tunic",
+    "pathkindled:bonebreaker_tunic",
+    "pathkindled:falconer_tunic",
+    "pathkindled:runeweaver_tunic",
+    "pathkindled:lightbearer_tunic",
+    "pathkindled:gravekeeper_tunic",
+    "pathkindled:eclipse_tunic",
+    "pathkindled:aegis_tunic",
+    "pathkindled:bloodforged_tunic",
+    "pathkindled:galewing_tunic",
+    "pathkindled:archmage_tunic",
+    "pathkindled:seraph_tunic",
+    "pathkindled:lichlord_tunic"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:nightstalker_hood",
+    "pathkindled:vanguard_hood",
+    "pathkindled:wildhide_hood",
+    "pathkindled:trailwarden_hood",
+    "pathkindled:apprentice_hood",
+    "pathkindled:acolyte_hood",
+    "pathkindled:spiritcaller_hood",
+    "pathkindled:shadowweave_hood",
+    "pathkindled:bulwark_hood",
+    "pathkindled:bonebreaker_hood",
+    "pathkindled:falconer_hood",
+    "pathkindled:runeweaver_hood",
+    "pathkindled:lightbearer_hood",
+    "pathkindled:gravekeeper_hood",
+    "pathkindled:eclipse_hood",
+    "pathkindled:aegis_hood",
+    "pathkindled:bloodforged_hood",
+    "pathkindled:galewing_hood",
+    "pathkindled:archmage_hood",
+    "pathkindled:seraph_hood",
+    "pathkindled:lichlord_hood"
+  ]
+}

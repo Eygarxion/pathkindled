@@ -1,0 +1,66 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_warrior_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_warrior_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_barbarian_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_barbarian_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_archer_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_archer_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_mage_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_mage_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_assassin_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_assassin_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_healer_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_healer_necklace"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_summoner_ring"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "pathkindled:strong_summoner_necklace"
+        }
+      ]
+    }
+  ]
+}

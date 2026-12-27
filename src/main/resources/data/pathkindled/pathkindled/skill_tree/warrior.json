@@ -1,0 +1,1096 @@
+{
+  "class": "warrior",
+  "schema": 2,
+  "regions": [
+    {
+      "title": "skill.pathkindled.warrior.region.guardian",
+      "left": -552,
+      "right": -216,
+      "color": 6000608
+    },
+    {
+      "title": "skill.pathkindled.warrior.region.duelist",
+      "left": -168,
+      "right": 168,
+      "color": 14725194
+    },
+    {
+      "title": "skill.pathkindled.warrior.region.warmaster",
+      "left": 216,
+      "right": 552,
+      "color": 14178364
+    }
+  ],
+  "skills": [
+    {
+      "id": "pathkindled:warrior/temper",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.temper",
+      "description": "skill.pathkindled.warrior.temper.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/temper.png",
+      "x": 0,
+      "y": 144,
+      "root": true,
+      "links": [
+        "pathkindled:warrior/drill"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/drill",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.drill",
+      "description": "skill.pathkindled.warrior.drill.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/drill.png",
+      "x": 0,
+      "y": 96,
+      "links": [
+        "pathkindled:warrior/mail"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/mail",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.mail",
+      "description": "skill.pathkindled.warrior.mail.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/mail.png",
+      "x": 0,
+      "y": 48,
+      "links": [
+        "pathkindled:warrior/guardian_1",
+        "pathkindled:warrior/duelist_1",
+        "pathkindled:warrior/warmaster_1"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/guardian_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.guardian_1",
+      "description": "skill.pathkindled.warrior.guardian_1.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/guardian_1.png",
+      "x": -384,
+      "y": 0,
+      "links": [
+        "pathkindled:warrior/firm_footing",
+        "pathkindled:warrior/shield_bash"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/firm_footing",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.firm_footing",
+      "description": "skill.pathkindled.warrior.firm_footing.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/firm_footing.png",
+      "x": -336,
+      "y": -48,
+      "links": [
+        "pathkindled:warrior/guardian_2",
+        "pathkindled:warrior/blocking_rhythm"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/guardian_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.guardian_2",
+      "description": "skill.pathkindled.warrior.guardian_2.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/guardian_2.png",
+      "x": -384,
+      "y": -96,
+      "links": [
+        "pathkindled:warrior/retaliation",
+        "pathkindled:warrior/iron_stance"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/retaliation",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.retaliation",
+      "description": "skill.pathkindled.warrior.retaliation.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/retaliation.png",
+      "x": -336,
+      "y": -144,
+      "links": [
+        "pathkindled:warrior/guardian_3",
+        "pathkindled:warrior/heavy_shield"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/guardian_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.guardian_3",
+      "description": "skill.pathkindled.warrior.guardian_3.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/guardian_3.png",
+      "x": -384,
+      "y": -192,
+      "links": [
+        "pathkindled:warrior/second_wind",
+        "pathkindled:warrior/guardian_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:magic_resistance",
+            "value": 1,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/second_wind",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.second_wind",
+      "description": "skill.pathkindled.warrior.second_wind.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/second_wind.png",
+      "x": -336,
+      "y": -240,
+      "links": [
+        "pathkindled:warrior/guardian_4",
+        "pathkindled:warrior/hold_the_line"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/guardian_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.guardian_4",
+      "description": "skill.pathkindled.warrior.guardian_4.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/guardian_4.png",
+      "x": -384,
+      "y": -288,
+      "links": [
+        "pathkindled:warrior/last_bastion",
+        "pathkindled:warrior/living_fortress",
+        "pathkindled:warrior/avenger"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/shield_bash",
+      "type": "active",
+      "title": "skill.pathkindled.warrior.shield_bash",
+      "description": "skill.pathkindled.warrior.shield_bash.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/shield_bash.png",
+      "x": -432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:warrior/guardian_2",
+        "pathkindled:warrior/concussion"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/concussion",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.concussion",
+      "description": "skill.pathkindled.warrior.concussion.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/concussion.png",
+      "x": -480,
+      "y": -48,
+      "upgrade_of": "pathkindled:warrior/shield_bash",
+      "links": [
+        "pathkindled:warrior/bulwark"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/bulwark",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.bulwark",
+      "description": "skill.pathkindled.warrior.bulwark.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/bulwark.png",
+      "x": -528,
+      "y": -48,
+      "upgrade_of": "pathkindled:warrior/shield_bash"
+    },
+    {
+      "id": "pathkindled:warrior/iron_stance",
+      "type": "active",
+      "title": "skill.pathkindled.warrior.iron_stance",
+      "description": "skill.pathkindled.warrior.iron_stance.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/iron_stance.png",
+      "x": -432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:warrior/guardian_3",
+        "pathkindled:warrior/unyielding"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/unyielding",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.unyielding",
+      "description": "skill.pathkindled.warrior.unyielding.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/unyielding.png",
+      "x": -480,
+      "y": -144,
+      "upgrade_of": "pathkindled:warrior/iron_stance",
+      "links": [
+        "pathkindled:warrior/intimidation"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/intimidation",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.intimidation",
+      "description": "skill.pathkindled.warrior.intimidation.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/intimidation.png",
+      "x": -528,
+      "y": -144,
+      "upgrade_of": "pathkindled:warrior/iron_stance"
+    },
+    {
+      "id": "pathkindled:warrior/last_bastion",
+      "type": "ultimate",
+      "title": "skill.pathkindled.warrior.last_bastion",
+      "description": "skill.pathkindled.warrior.last_bastion.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/last_bastion.png",
+      "x": -432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:warrior/wide_walls"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/wide_walls",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.wide_walls",
+      "description": "skill.pathkindled.warrior.wide_walls.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/wide_walls.png",
+      "x": -480,
+      "y": -336,
+      "upgrade_of": "pathkindled:warrior/last_bastion",
+      "links": [
+        "pathkindled:warrior/deep_foundation",
+        "pathkindled:warrior/heavy_air"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/deep_foundation",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.deep_foundation",
+      "description": "skill.pathkindled.warrior.deep_foundation.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/deep_foundation.png",
+      "x": -528,
+      "y": -336,
+      "exclusive_group": "deep_foundation_or_heavy_air",
+      "upgrade_of": "pathkindled:warrior/last_bastion"
+    },
+    {
+      "id": "pathkindled:warrior/heavy_air",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.heavy_air",
+      "description": "skill.pathkindled.warrior.heavy_air.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/heavy_air.png",
+      "x": -480,
+      "y": -384,
+      "exclusive_group": "deep_foundation_or_heavy_air",
+      "upgrade_of": "pathkindled:warrior/last_bastion"
+    },
+    {
+      "id": "pathkindled:warrior/blocking_rhythm",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.blocking_rhythm",
+      "description": "skill.pathkindled.warrior.blocking_rhythm.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/blocking_rhythm.png",
+      "x": -288,
+      "y": -96,
+      "links": [
+        "pathkindled:warrior/retaliation",
+        "pathkindled:warrior/battle_ready",
+        "pathkindled:warrior/duelist_2"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/heavy_shield",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.heavy_shield",
+      "description": "skill.pathkindled.warrior.heavy_shield.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/heavy_shield.png",
+      "x": -288,
+      "y": -192,
+      "links": [
+        "pathkindled:warrior/second_wind"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/hold_the_line",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.hold_the_line",
+      "description": "skill.pathkindled.warrior.hold_the_line.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/hold_the_line.png",
+      "x": -288,
+      "y": -288,
+      "links": [
+        "pathkindled:warrior/avenger",
+        "pathkindled:warrior/duelist_4"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/battle_ready",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.battle_ready",
+      "description": "skill.pathkindled.warrior.battle_ready.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/battle_ready.png",
+      "x": -240,
+      "y": -144
+    },
+    {
+      "id": "pathkindled:warrior/living_fortress",
+      "type": "specialization",
+      "title": "skill.pathkindled.warrior.living_fortress",
+      "description": "skill.pathkindled.warrior.living_fortress.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/living_fortress.png",
+      "x": -384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "living_fortress_or_avenger",
+      "requires": {
+        "any": [
+          "pathkindled:warrior/second_wind",
+          "pathkindled:warrior/bulwark",
+          "pathkindled:warrior/last_bastion"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:warrior/avenger",
+      "type": "specialization",
+      "title": "skill.pathkindled.warrior.avenger",
+      "description": "skill.pathkindled.warrior.avenger.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/avenger.png",
+      "x": -336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "living_fortress_or_avenger"
+    },
+    {
+      "id": "pathkindled:warrior/duelist_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.duelist_1",
+      "description": "skill.pathkindled.warrior.duelist_1.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/duelist_1.png",
+      "x": 0,
+      "y": 0,
+      "links": [
+        "pathkindled:warrior/first_blood",
+        "pathkindled:warrior/lunge"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_chance",
+            "value": 0.01,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/first_blood",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.first_blood",
+      "description": "skill.pathkindled.warrior.first_blood.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/first_blood.png",
+      "x": 48,
+      "y": -48,
+      "links": [
+        "pathkindled:warrior/duelist_2",
+        "pathkindled:warrior/footwork"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/duelist_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.duelist_2",
+      "description": "skill.pathkindled.warrior.duelist_2.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/duelist_2.png",
+      "x": 0,
+      "y": -96,
+      "links": [
+        "pathkindled:warrior/opening",
+        "pathkindled:warrior/riposte"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/opening",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.opening",
+      "description": "skill.pathkindled.warrior.opening.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/opening.png",
+      "x": 48,
+      "y": -144,
+      "links": [
+        "pathkindled:warrior/duelist_3",
+        "pathkindled:warrior/calm_focus"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/duelist_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.duelist_3",
+      "description": "skill.pathkindled.warrior.duelist_3.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/duelist_3.png",
+      "x": 0,
+      "y": -192,
+      "links": [
+        "pathkindled:warrior/measured_strike",
+        "pathkindled:warrior/duelist_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_damage",
+            "value": 0.04,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/measured_strike",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.measured_strike",
+      "description": "skill.pathkindled.warrior.measured_strike.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/measured_strike.png",
+      "x": 48,
+      "y": -240,
+      "links": [
+        "pathkindled:warrior/duelist_4",
+        "pathkindled:warrior/open_vein"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/duelist_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.duelist_4",
+      "description": "skill.pathkindled.warrior.duelist_4.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/duelist_4.png",
+      "x": 0,
+      "y": -288,
+      "links": [
+        "pathkindled:warrior/final_verdict",
+        "pathkindled:warrior/finishing_form",
+        "pathkindled:warrior/perfect_timing"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/lunge",
+      "type": "active",
+      "title": "skill.pathkindled.warrior.lunge",
+      "description": "skill.pathkindled.warrior.lunge.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/lunge.png",
+      "x": -48,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:warrior/duelist_2",
+        "pathkindled:warrior/deep_thrust"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/deep_thrust",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.deep_thrust",
+      "description": "skill.pathkindled.warrior.deep_thrust.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/deep_thrust.png",
+      "x": -96,
+      "y": -48,
+      "upgrade_of": "pathkindled:warrior/lunge",
+      "links": [
+        "pathkindled:warrior/keen_point",
+        "pathkindled:warrior/long_reach"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/keen_point",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.keen_point",
+      "description": "skill.pathkindled.warrior.keen_point.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/keen_point.png",
+      "x": -144,
+      "y": -48,
+      "exclusive_group": "keen_point_or_long_reach",
+      "upgrade_of": "pathkindled:warrior/lunge"
+    },
+    {
+      "id": "pathkindled:warrior/long_reach",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.long_reach",
+      "description": "skill.pathkindled.warrior.long_reach.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/long_reach.png",
+      "x": -96,
+      "y": 0,
+      "exclusive_group": "keen_point_or_long_reach",
+      "upgrade_of": "pathkindled:warrior/lunge"
+    },
+    {
+      "id": "pathkindled:warrior/riposte",
+      "type": "active",
+      "title": "skill.pathkindled.warrior.riposte",
+      "description": "skill.pathkindled.warrior.riposte.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/riposte.png",
+      "x": -48,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:warrior/duelist_3",
+        "pathkindled:warrior/patient_blade"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/patient_blade",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.patient_blade",
+      "description": "skill.pathkindled.warrior.patient_blade.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/patient_blade.png",
+      "x": -96,
+      "y": -144,
+      "upgrade_of": "pathkindled:warrior/riposte",
+      "links": [
+        "pathkindled:warrior/stunning_answer"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/stunning_answer",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.stunning_answer",
+      "description": "skill.pathkindled.warrior.stunning_answer.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/stunning_answer.png",
+      "x": -144,
+      "y": -144,
+      "upgrade_of": "pathkindled:warrior/riposte"
+    },
+    {
+      "id": "pathkindled:warrior/final_verdict",
+      "type": "ultimate",
+      "title": "skill.pathkindled.warrior.final_verdict",
+      "description": "skill.pathkindled.warrior.final_verdict.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/final_verdict.png",
+      "x": -48,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:warrior/relentless"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/relentless",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.relentless",
+      "description": "skill.pathkindled.warrior.relentless.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/relentless.png",
+      "x": -96,
+      "y": -336,
+      "upgrade_of": "pathkindled:warrior/final_verdict",
+      "links": [
+        "pathkindled:warrior/executioner",
+        "pathkindled:warrior/victors_breath"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/executioner",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.executioner",
+      "description": "skill.pathkindled.warrior.executioner.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/executioner.png",
+      "x": -144,
+      "y": -336,
+      "exclusive_group": "executioner_or_victors_breath",
+      "upgrade_of": "pathkindled:warrior/final_verdict"
+    },
+    {
+      "id": "pathkindled:warrior/victors_breath",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.victors_breath",
+      "description": "skill.pathkindled.warrior.victors_breath.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/victors_breath.png",
+      "x": -96,
+      "y": -384,
+      "exclusive_group": "executioner_or_victors_breath",
+      "upgrade_of": "pathkindled:warrior/final_verdict"
+    },
+    {
+      "id": "pathkindled:warrior/footwork",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.footwork",
+      "description": "skill.pathkindled.warrior.footwork.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/footwork.png",
+      "x": 96,
+      "y": -96,
+      "links": [
+        "pathkindled:warrior/opening",
+        "pathkindled:warrior/press_the_attack"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/calm_focus",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.calm_focus",
+      "description": "skill.pathkindled.warrior.calm_focus.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/calm_focus.png",
+      "x": 96,
+      "y": -192,
+      "links": [
+        "pathkindled:warrior/measured_strike"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/open_vein",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.open_vein",
+      "description": "skill.pathkindled.warrior.open_vein.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/open_vein.png",
+      "x": 96,
+      "y": -288,
+      "links": [
+        "pathkindled:warrior/perfect_timing",
+        "pathkindled:warrior/in_the_thick"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/finishing_form",
+      "type": "specialization",
+      "title": "skill.pathkindled.warrior.finishing_form",
+      "description": "skill.pathkindled.warrior.finishing_form.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/finishing_form.png",
+      "x": 0,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "finishing_form_or_perfect_timing"
+    },
+    {
+      "id": "pathkindled:warrior/perfect_timing",
+      "type": "specialization",
+      "title": "skill.pathkindled.warrior.perfect_timing",
+      "description": "skill.pathkindled.warrior.perfect_timing.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/perfect_timing.png",
+      "x": 48,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "finishing_form_or_perfect_timing"
+    },
+    {
+      "id": "pathkindled:warrior/warmaster_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.warmaster_1",
+      "description": "skill.pathkindled.warrior.warmaster_1.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/warmaster_1.png",
+      "x": 384,
+      "y": 0,
+      "links": [
+        "pathkindled:warrior/rolling_assault",
+        "pathkindled:warrior/sweeping_cleave"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/rolling_assault",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.rolling_assault",
+      "description": "skill.pathkindled.warrior.rolling_assault.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/rolling_assault.png",
+      "x": 336,
+      "y": -48,
+      "links": [
+        "pathkindled:warrior/warmaster_2",
+        "pathkindled:warrior/press_the_attack"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/warmaster_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.warmaster_2",
+      "description": "skill.pathkindled.warrior.warmaster_2.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/warmaster_2.png",
+      "x": 384,
+      "y": -96,
+      "links": [
+        "pathkindled:warrior/battle_tempo",
+        "pathkindled:warrior/earthshaker"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/battle_tempo",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.battle_tempo",
+      "description": "skill.pathkindled.warrior.battle_tempo.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/battle_tempo.png",
+      "x": 336,
+      "y": -144,
+      "links": [
+        "pathkindled:warrior/warmaster_3",
+        "pathkindled:warrior/spoils_of_war"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/warmaster_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.warmaster_3",
+      "description": "skill.pathkindled.warrior.warmaster_3.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/warmaster_3.png",
+      "x": 384,
+      "y": -192,
+      "links": [
+        "pathkindled:warrior/crushing_weight",
+        "pathkindled:warrior/warmaster_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/crushing_weight",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.crushing_weight",
+      "description": "skill.pathkindled.warrior.crushing_weight.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/crushing_weight.png",
+      "x": 336,
+      "y": -240,
+      "links": [
+        "pathkindled:warrior/warmaster_4",
+        "pathkindled:warrior/in_the_thick"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/warmaster_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.warrior.warmaster_4",
+      "description": "skill.pathkindled.warrior.warmaster_4.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/warmaster_4.png",
+      "x": 384,
+      "y": -288,
+      "links": [
+        "pathkindled:warrior/warlords_onslaught",
+        "pathkindled:warrior/conqueror",
+        "pathkindled:warrior/armorbreaker"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/sweeping_cleave",
+      "type": "active",
+      "title": "skill.pathkindled.warrior.sweeping_cleave",
+      "description": "skill.pathkindled.warrior.sweeping_cleave.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/sweeping_cleave.png",
+      "x": 432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:warrior/warmaster_2",
+        "pathkindled:warrior/great_swing"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/great_swing",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.great_swing",
+      "description": "skill.pathkindled.warrior.great_swing.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/great_swing.png",
+      "x": 480,
+      "y": -48,
+      "upgrade_of": "pathkindled:warrior/sweeping_cleave",
+      "links": [
+        "pathkindled:warrior/exposed_flank"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/exposed_flank",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.exposed_flank",
+      "description": "skill.pathkindled.warrior.exposed_flank.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/exposed_flank.png",
+      "x": 528,
+      "y": -48,
+      "upgrade_of": "pathkindled:warrior/sweeping_cleave"
+    },
+    {
+      "id": "pathkindled:warrior/earthshaker",
+      "type": "active",
+      "title": "skill.pathkindled.warrior.earthshaker",
+      "description": "skill.pathkindled.warrior.earthshaker.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/earthshaker.png",
+      "x": 432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:warrior/warmaster_3",
+        "pathkindled:warrior/aftershock"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/aftershock",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.aftershock",
+      "description": "skill.pathkindled.warrior.aftershock.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/aftershock.png",
+      "x": 480,
+      "y": -144,
+      "upgrade_of": "pathkindled:warrior/earthshaker",
+      "links": [
+        "pathkindled:warrior/groundbreaker",
+        "pathkindled:warrior/long_leap"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/groundbreaker",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.groundbreaker",
+      "description": "skill.pathkindled.warrior.groundbreaker.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/groundbreaker.png",
+      "x": 528,
+      "y": -144,
+      "exclusive_group": "groundbreaker_or_long_leap",
+      "upgrade_of": "pathkindled:warrior/earthshaker"
+    },
+    {
+      "id": "pathkindled:warrior/long_leap",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.long_leap",
+      "description": "skill.pathkindled.warrior.long_leap.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/long_leap.png",
+      "x": 480,
+      "y": -192,
+      "exclusive_group": "groundbreaker_or_long_leap",
+      "upgrade_of": "pathkindled:warrior/earthshaker"
+    },
+    {
+      "id": "pathkindled:warrior/warlords_onslaught",
+      "type": "ultimate",
+      "title": "skill.pathkindled.warrior.warlords_onslaught",
+      "description": "skill.pathkindled.warrior.warlords_onslaught.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/warlords_onslaught.png",
+      "x": 432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:warrior/endless_onslaught"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/endless_onslaught",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.endless_onslaught",
+      "description": "skill.pathkindled.warrior.endless_onslaught.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/endless_onslaught.png",
+      "x": 480,
+      "y": -336,
+      "upgrade_of": "pathkindled:warrior/warlords_onslaught",
+      "links": [
+        "pathkindled:warrior/bloodlust",
+        "pathkindled:warrior/shattered_plates"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/bloodlust",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.bloodlust",
+      "description": "skill.pathkindled.warrior.bloodlust.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/bloodlust.png",
+      "x": 528,
+      "y": -336,
+      "exclusive_group": "bloodlust_or_shattered_plates",
+      "upgrade_of": "pathkindled:warrior/warlords_onslaught"
+    },
+    {
+      "id": "pathkindled:warrior/shattered_plates",
+      "type": "upgrade",
+      "title": "skill.pathkindled.warrior.shattered_plates",
+      "description": "skill.pathkindled.warrior.shattered_plates.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/shattered_plates.png",
+      "x": 480,
+      "y": -384,
+      "exclusive_group": "bloodlust_or_shattered_plates",
+      "upgrade_of": "pathkindled:warrior/warlords_onslaught"
+    },
+    {
+      "id": "pathkindled:warrior/press_the_attack",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.press_the_attack",
+      "description": "skill.pathkindled.warrior.press_the_attack.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/press_the_attack.png",
+      "x": 288,
+      "y": -96,
+      "links": [
+        "pathkindled:warrior/battle_tempo"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/spoils_of_war",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.spoils_of_war",
+      "description": "skill.pathkindled.warrior.spoils_of_war.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/spoils_of_war.png",
+      "x": 288,
+      "y": -192,
+      "links": [
+        "pathkindled:warrior/crushing_weight"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/in_the_thick",
+      "type": "passive",
+      "title": "skill.pathkindled.warrior.in_the_thick",
+      "description": "skill.pathkindled.warrior.in_the_thick.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/in_the_thick.png",
+      "x": 288,
+      "y": -288,
+      "links": [
+        "pathkindled:warrior/armorbreaker"
+      ]
+    },
+    {
+      "id": "pathkindled:warrior/conqueror",
+      "type": "specialization",
+      "title": "skill.pathkindled.warrior.conqueror",
+      "description": "skill.pathkindled.warrior.conqueror.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/conqueror.png",
+      "x": 384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "conqueror_or_armorbreaker"
+    },
+    {
+      "id": "pathkindled:warrior/armorbreaker",
+      "type": "specialization",
+      "title": "skill.pathkindled.warrior.armorbreaker",
+      "description": "skill.pathkindled.warrior.armorbreaker.description",
+      "icon": "pathkindled:textures/gui/skills/warrior/armorbreaker.png",
+      "x": 336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "conqueror_or_armorbreaker"
+    }
+  ]
+}

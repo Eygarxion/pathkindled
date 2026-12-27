@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:poison",
+    "pathkindled:bleed",
+    "pathkindled:burn",
+    "pathkindled:decay",
+    "minecraft:on_fire",
+    "minecraft:wither"
+  ]
+}

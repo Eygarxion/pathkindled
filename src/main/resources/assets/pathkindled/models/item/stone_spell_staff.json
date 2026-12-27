@@ -1,0 +1,117 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "pathkindled:item/stone_spell_staff"
+  },
+  "base": {
+    "loader": "neoforge:obj",
+    "model": "pathkindled:models/item/weapon/stone_spell_staff.obj",
+    "flip_v": false,
+    "automatic_culling": false,
+    "shade_quads": true,
+    "emissive_ambient": true,
+    "textures": {
+      "skin": "pathkindled:item/weapon/stone_spell_staff",
+      "particle": "pathkindled:item/weapon/stone_spell_staff"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          36,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          -2,
+          1.8
+        ],
+        "scale": [
+          0.84,
+          0.84,
+          0.84
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          36,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          -2,
+          1.8
+        ],
+        "scale": [
+          0.84,
+          0.84,
+          0.84
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          -10,
+          0,
+          5
+        ],
+        "translation": [
+          1.13,
+          0.6,
+          0.3
+        ],
+        "scale": [
+          0.56,
+          0.56,
+          0.56
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          -10,
+          0,
+          -5
+        ],
+        "translation": [
+          1.13,
+          0.6,
+          0.3
+        ],
+        "scale": [
+          0.56,
+          0.56,
+          0.56
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/stone_spell_staff"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/stone_spell_staff"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/stone_spell_staff"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "pathkindled:casting": 1
+      },
+      "model": "pathkindled:item/stone_spell_staff_casting"
+    }
+  ]
+}

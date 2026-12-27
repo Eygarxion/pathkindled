@@ -1,0 +1,109 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "pathkindled:item/ashen_wyrm"
+  },
+  "base": {
+    "loader": "neoforge:obj",
+    "model": "pathkindled:models/item/weapon/ashen_wyrm.obj",
+    "flip_v": false,
+    "automatic_culling": false,
+    "shade_quads": true,
+    "emissive_ambient": true,
+    "textures": {
+      "skin": "pathkindled:item/weapon/ashen_wyrm",
+      "particle": "pathkindled:item/weapon/ashen_wyrm"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          0,
+          90,
+          -6
+        ],
+        "translation": [
+          0,
+          -2,
+          1.8
+        ],
+        "scale": [
+          0.86,
+          0.86,
+          0.86
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          0,
+          -90,
+          6
+        ],
+        "translation": [
+          0,
+          -2,
+          1.8
+        ],
+        "scale": [
+          0.86,
+          0.86,
+          0.86
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          0,
+          90,
+          -20
+        ],
+        "translation": [
+          1.13,
+          -0.6,
+          0.6
+        ],
+        "scale": [
+          0.68,
+          0.68,
+          0.68
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          0,
+          -90,
+          20
+        ],
+        "translation": [
+          1.13,
+          -0.6,
+          0.6
+        ],
+        "scale": [
+          0.68,
+          0.68,
+          0.68
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/ashen_wyrm"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/ashen_wyrm"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/ashen_wyrm"
+      }
+    }
+  }
+}

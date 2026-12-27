@@ -1,0 +1,1793 @@
+{
+	"healer_first_vows": {
+		"title": {
+			"translate": "skill.pathkindled.healer.first_vows"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.first_vows.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/first_vows.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:healing_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_open_heart": {
+		"title": {
+			"translate": "skill.pathkindled.healer.open_heart"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.open_heart.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/open_heart.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_quiet_mind": {
+		"title": {
+			"translate": "skill.pathkindled.healer.quiet_mind"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.quiet_mind.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/quiet_mind.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:resource_regeneration",
+					"value": 0.03,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_holy_light_1": {
+		"title": {
+			"translate": "skill.pathkindled.healer.holy_light_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.holy_light_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/holy_light_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:healing_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_kindness": {
+		"title": {
+			"translate": "skill.pathkindled.healer.kindness"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.kindness.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/kindness.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_holy_light_2": {
+		"title": {
+			"translate": "skill.pathkindled.healer.holy_light_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.holy_light_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/holy_light_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_wellspring": {
+		"title": {
+			"translate": "skill.pathkindled.healer.wellspring"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.wellspring.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/wellspring.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_holy_light_3": {
+		"title": {
+			"translate": "skill.pathkindled.healer.holy_light_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.holy_light_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/holy_light_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:healing_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_serenity": {
+		"title": {
+			"translate": "skill.pathkindled.healer.serenity"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.serenity.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/serenity.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_holy_light_4": {
+		"title": {
+			"translate": "skill.pathkindled.healer.holy_light_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.holy_light_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/holy_light_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:resource_regeneration",
+					"value": 0.03,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_healing_touch": {
+		"title": {
+			"translate": "skill.pathkindled.healer.healing_touch"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.healing_touch.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/healing_touch.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_warm_hands": {
+		"title": {
+			"translate": "skill.pathkindled.healer.warm_hands"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.warm_hands.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/warm_hands.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_renewal": {
+		"title": {
+			"translate": "skill.pathkindled.healer.renewal"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.renewal.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/renewal.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_circle_of_light": {
+		"title": {
+			"translate": "skill.pathkindled.healer.circle_of_light"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.circle_of_light.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/circle_of_light.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_wide_light": {
+		"title": {
+			"translate": "skill.pathkindled.healer.wide_light"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.wide_light.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/wide_light.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_bright_light": {
+		"title": {
+			"translate": "skill.pathkindled.healer.bright_light"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.bright_light.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/bright_light.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_gentle_light": {
+		"title": {
+			"translate": "skill.pathkindled.healer.gentle_light"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.gentle_light.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/gentle_light.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_miracle": {
+		"title": {
+			"translate": "skill.pathkindled.healer.miracle"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.miracle.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/miracle.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_sacred_ground": {
+		"title": {
+			"translate": "skill.pathkindled.healer.sacred_ground"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.sacred_ground.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/sacred_ground.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_lasting_miracle": {
+		"title": {
+			"translate": "skill.pathkindled.healer.lasting_miracle"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.lasting_miracle.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/lasting_miracle.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_embrace_of_light": {
+		"title": {
+			"translate": "skill.pathkindled.healer.embrace_of_light"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.embrace_of_light.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/embrace_of_light.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_shared_warmth": {
+		"title": {
+			"translate": "skill.pathkindled.healer.shared_warmth"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.shared_warmth.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/shared_warmth.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_light_steps": {
+		"title": {
+			"translate": "skill.pathkindled.healer.light_steps"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.light_steps.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/light_steps.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_radiant_strike": {
+		"title": {
+			"translate": "skill.pathkindled.healer.radiant_strike"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.radiant_strike.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/radiant_strike.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_saint": {
+		"title": {
+			"translate": "skill.pathkindled.healer.saint"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.saint.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/saint.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_second_dawn": {
+		"title": {
+			"translate": "skill.pathkindled.healer.second_dawn"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.second_dawn.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/second_dawn.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_protector_1": {
+		"title": {
+			"translate": "skill.pathkindled.healer.protector_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.protector_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/protector_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_calm_presence": {
+		"title": {
+			"translate": "skill.pathkindled.healer.calm_presence"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.calm_presence.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/calm_presence.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_protector_2": {
+		"title": {
+			"translate": "skill.pathkindled.healer.protector_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.protector_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/protector_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:magic_resistance",
+					"value": 1,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_answered_prayer": {
+		"title": {
+			"translate": "skill.pathkindled.healer.answered_prayer"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.answered_prayer.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/answered_prayer.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_protector_3": {
+		"title": {
+			"translate": "skill.pathkindled.healer.protector_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.protector_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/protector_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_inner_shield": {
+		"title": {
+			"translate": "skill.pathkindled.healer.inner_shield"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.inner_shield.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/inner_shield.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_protector_4": {
+		"title": {
+			"translate": "skill.pathkindled.healer.protector_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.protector_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/protector_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:healing_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_holy_ward": {
+		"title": {
+			"translate": "skill.pathkindled.healer.holy_ward"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.holy_ward.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/holy_ward.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_thick_ward": {
+		"title": {
+			"translate": "skill.pathkindled.healer.thick_ward"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.thick_ward.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/thick_ward.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_lasting_ward": {
+		"title": {
+			"translate": "skill.pathkindled.healer.lasting_ward"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.lasting_ward.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/lasting_ward.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_sanctuary": {
+		"title": {
+			"translate": "skill.pathkindled.healer.sanctuary"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.sanctuary.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/sanctuary.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_open_gates": {
+		"title": {
+			"translate": "skill.pathkindled.healer.open_gates"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.open_gates.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/open_gates.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_steadfast_walls": {
+		"title": {
+			"translate": "skill.pathkindled.healer.steadfast_walls"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.steadfast_walls.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/steadfast_walls.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_holy_soil": {
+		"title": {
+			"translate": "skill.pathkindled.healer.holy_soil"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.holy_soil.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/holy_soil.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_guardian_angel": {
+		"title": {
+			"translate": "skill.pathkindled.healer.guardian_angel"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.guardian_angel.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/guardian_angel.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_silver_wings": {
+		"title": {
+			"translate": "skill.pathkindled.healer.silver_wings"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.silver_wings.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/silver_wings.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_long_vigil": {
+		"title": {
+			"translate": "skill.pathkindled.healer.long_vigil"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.long_vigil.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/long_vigil.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_healing_wings": {
+		"title": {
+			"translate": "skill.pathkindled.healer.healing_wings"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.healing_wings.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/healing_wings.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_patience": {
+		"title": {
+			"translate": "skill.pathkindled.healer.patience"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.patience.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/patience.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_shaming_light": {
+		"title": {
+			"translate": "skill.pathkindled.healer.shaming_light"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.shaming_light.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/shaming_light.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_purity": {
+		"title": {
+			"translate": "skill.pathkindled.healer.purity"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.purity.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/purity.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_martyr": {
+		"title": {
+			"translate": "skill.pathkindled.healer.martyr"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.martyr.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/martyr.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_shield_of_faith": {
+		"title": {
+			"translate": "skill.pathkindled.healer.shield_of_faith"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.shield_of_faith.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/shield_of_faith.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_judgment_1": {
+		"title": {
+			"translate": "skill.pathkindled.healer.judgment_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.judgment_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/judgment_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_zeal": {
+		"title": {
+			"translate": "skill.pathkindled.healer.zeal"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.zeal.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/zeal.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_judgment_2": {
+		"title": {
+			"translate": "skill.pathkindled.healer.judgment_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.judgment_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/judgment_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_chance",
+					"value": 0.01,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_searing_light": {
+		"title": {
+			"translate": "skill.pathkindled.healer.searing_light"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.searing_light.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/searing_light.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_judgment_3": {
+		"title": {
+			"translate": "skill.pathkindled.healer.judgment_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.judgment_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/judgment_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_righteous_fire": {
+		"title": {
+			"translate": "skill.pathkindled.healer.righteous_fire"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.righteous_fire.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/righteous_fire.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_judgment_4": {
+		"title": {
+			"translate": "skill.pathkindled.healer.judgment_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.judgment_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/judgment_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_smite": {
+		"title": {
+			"translate": "skill.pathkindled.healer.smite"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.smite.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/smite.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_spreading_light": {
+		"title": {
+			"translate": "skill.pathkindled.healer.spreading_light"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.spreading_light.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/spreading_light.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_rebuke": {
+		"title": {
+			"translate": "skill.pathkindled.healer.rebuke"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.rebuke.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/rebuke.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_grace": {
+		"title": {
+			"translate": "skill.pathkindled.healer.grace"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.grace.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/grace.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_hammer_of_justice": {
+		"title": {
+			"translate": "skill.pathkindled.healer.hammer_of_justice"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.hammer_of_justice.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/hammer_of_justice.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_heavy_verdict": {
+		"title": {
+			"translate": "skill.pathkindled.healer.heavy_verdict"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.heavy_verdict.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/heavy_verdict.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_rolling_justice": {
+		"title": {
+			"translate": "skill.pathkindled.healer.rolling_justice"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.rolling_justice.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/rolling_justice.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_day_of_judgment": {
+		"title": {
+			"translate": "skill.pathkindled.healer.day_of_judgment"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.day_of_judgment.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/day_of_judgment.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_seven_seals": {
+		"title": {
+			"translate": "skill.pathkindled.healer.seven_seals"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.seven_seals.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/seven_seals.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_mercy_and_wrath": {
+		"title": {
+			"translate": "skill.pathkindled.healer.mercy_and_wrath"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.mercy_and_wrath.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/mercy_and_wrath.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_bared_sins": {
+		"title": {
+			"translate": "skill.pathkindled.healer.bared_sins"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.bared_sins.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/bared_sins.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_no_excuses": {
+		"title": {
+			"translate": "skill.pathkindled.healer.no_excuses"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.no_excuses.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/no_excuses.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_stern_words": {
+		"title": {
+			"translate": "skill.pathkindled.healer.stern_words"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.stern_words.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/stern_words.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_battle_prayer": {
+		"title": {
+			"translate": "skill.pathkindled.healer.battle_prayer"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.battle_prayer.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/battle_prayer.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_final_sentence": {
+		"title": {
+			"translate": "skill.pathkindled.healer.final_sentence"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.final_sentence.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/final_sentence.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"healer_inquisitor": {
+		"title": {
+			"translate": "skill.pathkindled.healer.inquisitor"
+		},
+		"description": {
+			"translate": "skill.pathkindled.healer.inquisitor.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/healer/inquisitor.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	}
+}

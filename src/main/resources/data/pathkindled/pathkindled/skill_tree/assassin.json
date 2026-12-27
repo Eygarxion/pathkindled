@@ -1,0 +1,1171 @@
+{
+  "class": "assassin",
+  "schema": 2,
+  "regions": [
+    {
+      "title": "skill.pathkindled.assassin.region.shadow",
+      "left": -552,
+      "right": -216,
+      "color": 10255596
+    },
+    {
+      "title": "skill.pathkindled.assassin.region.venom",
+      "left": -168,
+      "right": 168,
+      "color": 4770936
+    },
+    {
+      "title": "skill.pathkindled.assassin.region.blade",
+      "left": 216,
+      "right": 552,
+      "color": 14040642
+    }
+  ],
+  "skills": [
+    {
+      "id": "pathkindled:assassin/root_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.root_1",
+      "description": "skill.pathkindled.assassin.root_1.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/root_1.png",
+      "x": 0,
+      "y": 144,
+      "root": true,
+      "links": [
+        "pathkindled:assassin/root_2"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/root_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.root_2",
+      "description": "skill.pathkindled.assassin.root_2.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/root_2.png",
+      "x": 0,
+      "y": 96,
+      "links": [
+        "pathkindled:assassin/root_3"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_base"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/root_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.root_3",
+      "description": "skill.pathkindled.assassin.root_3.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/root_3.png",
+      "x": 0,
+      "y": 48,
+      "links": [
+        "pathkindled:assassin/shadow_1",
+        "pathkindled:assassin/venom_1",
+        "pathkindled:assassin/blade_1"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/shadow_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.shadow_1",
+      "description": "skill.pathkindled.assassin.shadow_1.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/shadow_1.png",
+      "x": -384,
+      "y": 0,
+      "links": [
+        "pathkindled:assassin/ambush",
+        "pathkindled:assassin/shadow_step"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_chance",
+            "value": 0.01,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/ambush",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.ambush",
+      "description": "skill.pathkindled.assassin.ambush.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/ambush.png",
+      "x": -336,
+      "y": -48,
+      "links": [
+        "pathkindled:assassin/shadow_2",
+        "pathkindled:assassin/silent_death"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/shadow_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.shadow_2",
+      "description": "skill.pathkindled.assassin.shadow_2.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/shadow_2.png",
+      "x": -384,
+      "y": -96,
+      "links": [
+        "pathkindled:assassin/exposed_target",
+        "pathkindled:assassin/smoke_bomb"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_base"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/exposed_target",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.exposed_target",
+      "description": "skill.pathkindled.assassin.exposed_target.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/exposed_target.png",
+      "x": -336,
+      "y": -144,
+      "links": [
+        "pathkindled:assassin/shadow_3",
+        "pathkindled:assassin/venomous_shadow"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/shadow_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.shadow_3",
+      "description": "skill.pathkindled.assassin.shadow_3.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/shadow_3.png",
+      "x": -384,
+      "y": -192,
+      "links": [
+        "pathkindled:assassin/vanishing_trail",
+        "pathkindled:assassin/shadow_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_damage",
+            "value": 0.04,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/vanishing_trail",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.vanishing_trail",
+      "description": "skill.pathkindled.assassin.vanishing_trail.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/vanishing_trail.png",
+      "x": -336,
+      "y": -240,
+      "links": [
+        "pathkindled:assassin/shadow_4",
+        "pathkindled:assassin/phantom_cuts"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/shadow_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.shadow_4",
+      "description": "skill.pathkindled.assassin.shadow_4.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/shadow_4.png",
+      "x": -384,
+      "y": -288,
+      "links": [
+        "pathkindled:assassin/thousand_cuts",
+        "pathkindled:assassin/night_hunter",
+        "pathkindled:assassin/vanish"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/shadow_step",
+      "type": "active",
+      "title": "skill.pathkindled.assassin.shadow_step",
+      "description": "skill.pathkindled.assassin.shadow_step.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/shadow_step.png",
+      "x": -432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:assassin/shadow_2",
+        "pathkindled:assassin/silent_arrival"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/silent_arrival",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.silent_arrival",
+      "description": "skill.pathkindled.assassin.silent_arrival.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/silent_arrival.png",
+      "x": -480,
+      "y": -48,
+      "upgrade_of": "pathkindled:assassin/shadow_step",
+      "links": [
+        "pathkindled:assassin/shadow_return",
+        "pathkindled:assassin/executioner"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/shadow_return",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.shadow_return",
+      "description": "skill.pathkindled.assassin.shadow_return.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/shadow_return.png",
+      "x": -528,
+      "y": -48,
+      "exclusive_group": "shadow_return_or_executioner",
+      "upgrade_of": "pathkindled:assassin/shadow_step"
+    },
+    {
+      "id": "pathkindled:assassin/executioner",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.executioner",
+      "description": "skill.pathkindled.assassin.executioner.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/executioner.png",
+      "x": -480,
+      "y": 0,
+      "exclusive_group": "shadow_return_or_executioner",
+      "upgrade_of": "pathkindled:assassin/shadow_step"
+    },
+    {
+      "id": "pathkindled:assassin/smoke_bomb",
+      "type": "active",
+      "title": "skill.pathkindled.assassin.smoke_bomb",
+      "description": "skill.pathkindled.assassin.smoke_bomb.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/smoke_bomb.png",
+      "x": -432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:assassin/shadow_3",
+        "pathkindled:assassin/dense_smoke"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/dense_smoke",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.dense_smoke",
+      "description": "skill.pathkindled.assassin.dense_smoke.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/dense_smoke.png",
+      "x": -480,
+      "y": -144,
+      "upgrade_of": "pathkindled:assassin/smoke_bomb",
+      "links": [
+        "pathkindled:assassin/long_night"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/long_night",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.long_night",
+      "description": "skill.pathkindled.assassin.long_night.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/long_night.png",
+      "x": -528,
+      "y": -144,
+      "upgrade_of": "pathkindled:assassin/smoke_bomb"
+    },
+    {
+      "id": "pathkindled:assassin/thousand_cuts",
+      "type": "ultimate",
+      "title": "skill.pathkindled.assassin.thousand_cuts",
+      "description": "skill.pathkindled.assassin.thousand_cuts.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/thousand_cuts.png",
+      "x": -432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:assassin/keen_echo"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/keen_echo",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.keen_echo",
+      "description": "skill.pathkindled.assassin.keen_echo.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/keen_echo.png",
+      "x": -480,
+      "y": -336,
+      "upgrade_of": "pathkindled:assassin/thousand_cuts",
+      "links": [
+        "pathkindled:assassin/single_target",
+        "pathkindled:assassin/lingering_trail"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/single_target",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.single_target",
+      "description": "skill.pathkindled.assassin.single_target.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/single_target.png",
+      "x": -528,
+      "y": -336,
+      "exclusive_group": "single_target_or_lingering_trail",
+      "upgrade_of": "pathkindled:assassin/thousand_cuts"
+    },
+    {
+      "id": "pathkindled:assassin/lingering_trail",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.lingering_trail",
+      "description": "skill.pathkindled.assassin.lingering_trail.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/lingering_trail.png",
+      "x": -480,
+      "y": -384,
+      "exclusive_group": "single_target_or_lingering_trail",
+      "upgrade_of": "pathkindled:assassin/thousand_cuts"
+    },
+    {
+      "id": "pathkindled:assassin/silent_death",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.silent_death",
+      "description": "skill.pathkindled.assassin.silent_death.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/silent_death.png",
+      "x": -288,
+      "y": -96,
+      "requires": {
+        "any": [
+          "pathkindled:assassin/venom_tip",
+          "pathkindled:assassin/venomous_rhythm",
+          "pathkindled:assassin/venom_dart",
+          "pathkindled:assassin/venomous_weapons",
+          "pathkindled:assassin/plague_cloud"
+        ]
+      },
+      "links": [
+        "pathkindled:assassin/exposed_target",
+        "pathkindled:assassin/venom_2"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/venomous_shadow",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.venomous_shadow",
+      "description": "skill.pathkindled.assassin.venomous_shadow.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venomous_shadow.png",
+      "x": -288,
+      "y": -192,
+      "requires": {
+        "any": [
+          "pathkindled:assassin/smoke_bomb",
+          "pathkindled:assassin/vanish"
+        ]
+      },
+      "links": [
+        "pathkindled:assassin/vanishing_trail"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/phantom_cuts",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.phantom_cuts",
+      "description": "skill.pathkindled.assassin.phantom_cuts.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/phantom_cuts.png",
+      "x": -288,
+      "y": -288,
+      "requires": {
+        "all": [
+          "pathkindled:assassin/shadow_step"
+        ]
+      },
+      "links": [
+        "pathkindled:assassin/vanish",
+        "pathkindled:assassin/venom_4"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/night_hunter",
+      "type": "specialization",
+      "title": "skill.pathkindled.assassin.night_hunter",
+      "description": "skill.pathkindled.assassin.night_hunter.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/night_hunter.png",
+      "x": -384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "night_hunter_or_vanish"
+    },
+    {
+      "id": "pathkindled:assassin/vanish",
+      "type": "specialization",
+      "title": "skill.pathkindled.assassin.vanish",
+      "description": "skill.pathkindled.assassin.vanish.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/vanish.png",
+      "x": -336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "night_hunter_or_vanish",
+      "requires": {
+        "any": [
+          "pathkindled:assassin/venom_tip",
+          "pathkindled:assassin/venomous_rhythm",
+          "pathkindled:assassin/venom_dart",
+          "pathkindled:assassin/venomous_weapons",
+          "pathkindled:assassin/plague_cloud"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:assassin/venom_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.venom_1",
+      "description": "skill.pathkindled.assassin.venom_1.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venom_1.png",
+      "x": 0,
+      "y": 0,
+      "links": [
+        "pathkindled:assassin/venom_tip",
+        "pathkindled:assassin/venom_dart"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:poison_damage",
+            "value": 0.04,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/venom_tip",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.venom_tip",
+      "description": "skill.pathkindled.assassin.venom_tip.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venom_tip.png",
+      "x": 48,
+      "y": -48,
+      "links": [
+        "pathkindled:assassin/venom_2",
+        "pathkindled:assassin/blood_dance"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/venom_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.venom_2",
+      "description": "skill.pathkindled.assassin.venom_2.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venom_2.png",
+      "x": 0,
+      "y": -96,
+      "links": [
+        "pathkindled:assassin/bleeding_cut",
+        "pathkindled:assassin/venomous_weapons"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:bleed_damage",
+            "value": 0.04,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/bleeding_cut",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.bleeding_cut",
+      "description": "skill.pathkindled.assassin.bleeding_cut.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/bleeding_cut.png",
+      "x": 48,
+      "y": -144,
+      "links": [
+        "pathkindled:assassin/venom_3",
+        "pathkindled:assassin/epidemic"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/venom_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.venom_3",
+      "description": "skill.pathkindled.assassin.venom_3.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venom_3.png",
+      "x": 0,
+      "y": -192,
+      "links": [
+        "pathkindled:assassin/venomous_rhythm",
+        "pathkindled:assassin/venom_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/venomous_rhythm",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.venomous_rhythm",
+      "description": "skill.pathkindled.assassin.venomous_rhythm.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venomous_rhythm.png",
+      "x": 48,
+      "y": -240,
+      "links": [
+        "pathkindled:assassin/venom_4",
+        "pathkindled:assassin/venom_harvest"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/venom_harvest",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.venom_harvest",
+      "description": "skill.pathkindled.assassin.venom_harvest.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venom_harvest.png",
+      "x": 96,
+      "y": -288,
+      "requires": {
+        "any": [
+          "pathkindled:assassin/venom_tip",
+          "pathkindled:assassin/venomous_rhythm",
+          "pathkindled:assassin/venom_dart",
+          "pathkindled:assassin/venomous_weapons",
+          "pathkindled:assassin/plague_cloud"
+        ]
+      },
+      "links": [
+        "pathkindled:assassin/chain_epidemic",
+        "pathkindled:assassin/blade_4"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/venom_dart",
+      "type": "active",
+      "title": "skill.pathkindled.assassin.venom_dart",
+      "description": "skill.pathkindled.assassin.venom_dart.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venom_dart.png",
+      "x": -48,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:assassin/venom_2",
+        "pathkindled:assassin/twin_fangs"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/twin_fangs",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.twin_fangs",
+      "description": "skill.pathkindled.assassin.twin_fangs.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/twin_fangs.png",
+      "x": -96,
+      "y": -48,
+      "upgrade_of": "pathkindled:assassin/venom_dart",
+      "links": [
+        "pathkindled:assassin/creeping_toxin"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/creeping_toxin",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.creeping_toxin",
+      "description": "skill.pathkindled.assassin.creeping_toxin.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/creeping_toxin.png",
+      "x": -144,
+      "y": -48,
+      "upgrade_of": "pathkindled:assassin/venom_dart"
+    },
+    {
+      "id": "pathkindled:assassin/venomous_weapons",
+      "type": "active",
+      "title": "skill.pathkindled.assassin.venomous_weapons",
+      "description": "skill.pathkindled.assassin.venomous_weapons.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venomous_weapons.png",
+      "x": -48,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:assassin/venom_3",
+        "pathkindled:assassin/lasting_mixture"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/lasting_mixture",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.lasting_mixture",
+      "description": "skill.pathkindled.assassin.lasting_mixture.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/lasting_mixture.png",
+      "x": -96,
+      "y": -144,
+      "upgrade_of": "pathkindled:assassin/venomous_weapons",
+      "links": [
+        "pathkindled:assassin/double_dose",
+        "pathkindled:assassin/searing_essence"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/double_dose",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.double_dose",
+      "description": "skill.pathkindled.assassin.double_dose.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/double_dose.png",
+      "x": -144,
+      "y": -144,
+      "exclusive_group": "double_dose_or_searing_essence",
+      "upgrade_of": "pathkindled:assassin/venomous_weapons"
+    },
+    {
+      "id": "pathkindled:assassin/searing_essence",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.searing_essence",
+      "description": "skill.pathkindled.assassin.searing_essence.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/searing_essence.png",
+      "x": -96,
+      "y": -192,
+      "exclusive_group": "double_dose_or_searing_essence",
+      "upgrade_of": "pathkindled:assassin/venomous_weapons"
+    },
+    {
+      "id": "pathkindled:assassin/plague_cloud",
+      "type": "ultimate",
+      "title": "skill.pathkindled.assassin.plague_cloud",
+      "description": "skill.pathkindled.assassin.plague_cloud.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/plague_cloud.png",
+      "x": -48,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:assassin/thick_miasma"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/thick_miasma",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.thick_miasma",
+      "description": "skill.pathkindled.assassin.thick_miasma.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/thick_miasma.png",
+      "x": -96,
+      "y": -336,
+      "upgrade_of": "pathkindled:assassin/plague_cloud",
+      "links": [
+        "pathkindled:assassin/virulence",
+        "pathkindled:assassin/lingering_plague"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/virulence",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.virulence",
+      "description": "skill.pathkindled.assassin.virulence.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/virulence.png",
+      "x": -144,
+      "y": -336,
+      "upgrade_of": "pathkindled:assassin/plague_cloud"
+    },
+    {
+      "id": "pathkindled:assassin/lingering_plague",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.lingering_plague",
+      "description": "skill.pathkindled.assassin.lingering_plague.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/lingering_plague.png",
+      "x": -96,
+      "y": -384,
+      "upgrade_of": "pathkindled:assassin/plague_cloud"
+    },
+    {
+      "id": "pathkindled:assassin/blood_dance",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.blood_dance",
+      "description": "skill.pathkindled.assassin.blood_dance.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/blood_dance.png",
+      "x": 96,
+      "y": -96,
+      "requires": {
+        "any": [
+          "pathkindled:assassin/bleeding_cut",
+          "pathkindled:assassin/lingering_trail",
+          "pathkindled:assassin/razor_wake"
+        ]
+      },
+      "links": [
+        "pathkindled:assassin/bleeding_cut",
+        "pathkindled:assassin/cross_cut"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/epidemic",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.epidemic",
+      "description": "skill.pathkindled.assassin.epidemic.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/epidemic.png",
+      "x": 96,
+      "y": -192,
+      "requires": {
+        "any": [
+          "pathkindled:assassin/venom_tip",
+          "pathkindled:assassin/venomous_rhythm",
+          "pathkindled:assassin/venom_dart",
+          "pathkindled:assassin/venomous_weapons",
+          "pathkindled:assassin/plague_cloud"
+        ]
+      },
+      "links": [
+        "pathkindled:assassin/venomous_rhythm"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/venom_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.venom_4",
+      "description": "skill.pathkindled.assassin.venom_4.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/venom_4.png",
+      "x": 0,
+      "y": -288,
+      "links": [
+        "pathkindled:assassin/plague_cloud",
+        "pathkindled:assassin/distillation",
+        "pathkindled:assassin/chain_epidemic"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:resource_regeneration",
+            "value": 0.03,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/distillation",
+      "type": "specialization",
+      "title": "skill.pathkindled.assassin.distillation",
+      "description": "skill.pathkindled.assassin.distillation.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/distillation.png",
+      "x": 0,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "distillation_or_chain_epidemic",
+      "requires": {
+        "all": [
+          "pathkindled:assassin/bleeding_cut",
+          "pathkindled:assassin/venom_tip"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:assassin/chain_epidemic",
+      "type": "specialization",
+      "title": "skill.pathkindled.assassin.chain_epidemic",
+      "description": "skill.pathkindled.assassin.chain_epidemic.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/chain_epidemic.png",
+      "x": 48,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "distillation_or_chain_epidemic",
+      "requires": {
+        "all": [
+          "pathkindled:assassin/epidemic"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:assassin/blade_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.blade_1",
+      "description": "skill.pathkindled.assassin.blade_1.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/blade_1.png",
+      "x": 384,
+      "y": 0,
+      "links": [
+        "pathkindled:assassin/third_strike",
+        "pathkindled:assassin/fan_of_blades"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/third_strike",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.third_strike",
+      "description": "skill.pathkindled.assassin.third_strike.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/third_strike.png",
+      "x": 336,
+      "y": -48,
+      "links": [
+        "pathkindled:assassin/blade_2",
+        "pathkindled:assassin/cross_cut"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/blade_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.blade_2",
+      "description": "skill.pathkindled.assassin.blade_2.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/blade_2.png",
+      "x": 384,
+      "y": -96,
+      "links": [
+        "pathkindled:assassin/deadly_rhythm",
+        "pathkindled:assassin/blade_waltz"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/deadly_rhythm",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.deadly_rhythm",
+      "description": "skill.pathkindled.assassin.deadly_rhythm.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/deadly_rhythm.png",
+      "x": 336,
+      "y": -144,
+      "links": [
+        "pathkindled:assassin/blade_3",
+        "pathkindled:assassin/shadow_dance"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/blade_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.blade_3",
+      "description": "skill.pathkindled.assassin.blade_3.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/blade_3.png",
+      "x": 384,
+      "y": -192,
+      "links": [
+        "pathkindled:assassin/flow",
+        "pathkindled:assassin/unbroken_chain"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/flow",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.flow",
+      "description": "skill.pathkindled.assassin.flow.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/flow.png",
+      "x": 336,
+      "y": -240,
+      "links": [
+        "pathkindled:assassin/unbroken_chain",
+        "pathkindled:assassin/blade_4"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/unbroken_chain",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.unbroken_chain",
+      "description": "skill.pathkindled.assassin.unbroken_chain.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/unbroken_chain.png",
+      "x": 384,
+      "y": -288,
+      "links": [
+        "pathkindled:assassin/death_lotus",
+        "pathkindled:assassin/tempest",
+        "pathkindled:assassin/steel_ring"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/fan_of_blades",
+      "type": "active",
+      "title": "skill.pathkindled.assassin.fan_of_blades",
+      "description": "skill.pathkindled.assassin.fan_of_blades.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/fan_of_blades.png",
+      "x": 432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:assassin/blade_2",
+        "pathkindled:assassin/wide_fan"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/wide_fan",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.wide_fan",
+      "description": "skill.pathkindled.assassin.wide_fan.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/wide_fan.png",
+      "x": 480,
+      "y": -48,
+      "upgrade_of": "pathkindled:assassin/fan_of_blades",
+      "links": [
+        "pathkindled:assassin/ricochet_edge",
+        "pathkindled:assassin/piercing_tip"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/ricochet_edge",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.ricochet_edge",
+      "description": "skill.pathkindled.assassin.ricochet_edge.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/ricochet_edge.png",
+      "x": 528,
+      "y": -48,
+      "exclusive_group": "ricochet_edge_or_piercing_tip",
+      "upgrade_of": "pathkindled:assassin/fan_of_blades"
+    },
+    {
+      "id": "pathkindled:assassin/piercing_tip",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.piercing_tip",
+      "description": "skill.pathkindled.assassin.piercing_tip.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/piercing_tip.png",
+      "x": 480,
+      "y": 0,
+      "exclusive_group": "ricochet_edge_or_piercing_tip",
+      "upgrade_of": "pathkindled:assassin/fan_of_blades"
+    },
+    {
+      "id": "pathkindled:assassin/blade_waltz",
+      "type": "active",
+      "title": "skill.pathkindled.assassin.blade_waltz",
+      "description": "skill.pathkindled.assassin.blade_waltz.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/blade_waltz.png",
+      "x": 432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:assassin/blade_3",
+        "pathkindled:assassin/long_stride"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/long_stride",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.long_stride",
+      "description": "skill.pathkindled.assassin.long_stride.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/long_stride.png",
+      "x": 480,
+      "y": -144,
+      "upgrade_of": "pathkindled:assassin/blade_waltz",
+      "links": [
+        "pathkindled:assassin/razor_wake"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/razor_wake",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.razor_wake",
+      "description": "skill.pathkindled.assassin.razor_wake.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/razor_wake.png",
+      "x": 528,
+      "y": -144,
+      "upgrade_of": "pathkindled:assassin/blade_waltz"
+    },
+    {
+      "id": "pathkindled:assassin/death_lotus",
+      "type": "ultimate",
+      "title": "skill.pathkindled.assassin.death_lotus",
+      "description": "skill.pathkindled.assassin.death_lotus.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/death_lotus.png",
+      "x": 432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:assassin/wide_petals"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/wide_petals",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.wide_petals",
+      "description": "skill.pathkindled.assassin.wide_petals.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/wide_petals.png",
+      "x": 480,
+      "y": -336,
+      "upgrade_of": "pathkindled:assassin/death_lotus",
+      "links": [
+        "pathkindled:assassin/inner_ring",
+        "pathkindled:assassin/outer_ring"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/inner_ring",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.inner_ring",
+      "description": "skill.pathkindled.assassin.inner_ring.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/inner_ring.png",
+      "x": 528,
+      "y": -336,
+      "exclusive_group": "inner_ring_or_outer_ring",
+      "upgrade_of": "pathkindled:assassin/death_lotus"
+    },
+    {
+      "id": "pathkindled:assassin/outer_ring",
+      "type": "upgrade",
+      "title": "skill.pathkindled.assassin.outer_ring",
+      "description": "skill.pathkindled.assassin.outer_ring.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/outer_ring.png",
+      "x": 480,
+      "y": -384,
+      "exclusive_group": "inner_ring_or_outer_ring",
+      "upgrade_of": "pathkindled:assassin/death_lotus"
+    },
+    {
+      "id": "pathkindled:assassin/cross_cut",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.cross_cut",
+      "description": "skill.pathkindled.assassin.cross_cut.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/cross_cut.png",
+      "x": 288,
+      "y": -96,
+      "links": [
+        "pathkindled:assassin/deadly_rhythm"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/shadow_dance",
+      "type": "passive",
+      "title": "skill.pathkindled.assassin.shadow_dance",
+      "description": "skill.pathkindled.assassin.shadow_dance.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/shadow_dance.png",
+      "x": 288,
+      "y": -192,
+      "requires": {
+        "all": [
+          "pathkindled:assassin/shadow_step"
+        ]
+      },
+      "links": [
+        "pathkindled:assassin/flow"
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/blade_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.assassin.blade_4",
+      "description": "skill.pathkindled.assassin.blade_4.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/blade_4.png",
+      "x": 288,
+      "y": -288,
+      "links": [
+        "pathkindled:assassin/steel_ring"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_base"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:assassin/tempest",
+      "type": "specialization",
+      "title": "skill.pathkindled.assassin.tempest",
+      "description": "skill.pathkindled.assassin.tempest.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/tempest.png",
+      "x": 384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "tempest_or_steel_ring",
+      "requires": {
+        "all": [
+          "pathkindled:assassin/third_strike",
+          "pathkindled:assassin/deadly_rhythm"
+        ]
+      }
+    },
+    {
+      "id": "pathkindled:assassin/steel_ring",
+      "type": "specialization",
+      "title": "skill.pathkindled.assassin.steel_ring",
+      "description": "skill.pathkindled.assassin.steel_ring.description",
+      "icon": "pathkindled:textures/gui/skills/assassin/steel_ring.png",
+      "x": 336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "tempest_or_steel_ring",
+      "requires": {
+        "all": [
+          "pathkindled:assassin/cross_cut"
+        ]
+      }
+    }
+  ]
+}

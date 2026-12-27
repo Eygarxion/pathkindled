@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:nightstalker_boots",
+    "pathkindled:vanguard_boots",
+    "pathkindled:wildhide_boots",
+    "pathkindled:trailwarden_boots",
+    "pathkindled:apprentice_boots",
+    "pathkindled:acolyte_boots",
+    "pathkindled:spiritcaller_boots",
+    "pathkindled:shadowweave_boots",
+    "pathkindled:bulwark_boots",
+    "pathkindled:bonebreaker_boots",
+    "pathkindled:falconer_boots",
+    "pathkindled:runeweaver_boots",
+    "pathkindled:lightbearer_boots",
+    "pathkindled:gravekeeper_boots",
+    "pathkindled:eclipse_boots",
+    "pathkindled:aegis_boots",
+    "pathkindled:bloodforged_boots",
+    "pathkindled:galewing_boots",
+    "pathkindled:archmage_boots",
+    "pathkindled:seraph_boots",
+    "pathkindled:lichlord_boots"
+  ]
+}

@@ -1,0 +1,1793 @@
+{
+	"barbarian_thick_hide": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.thick_hide"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.thick_hide.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/thick_hide.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_brute_force": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.brute_force"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.brute_force.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/brute_force.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_restless": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.restless"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.restless.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/restless.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_savage_1": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.savage_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.savage_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/savage_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_rising_fury": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.rising_fury"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.rising_fury.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/rising_fury.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_savage_2": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.savage_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.savage_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/savage_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_third_claw": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.third_claw"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.third_claw.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/third_claw.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_savage_3": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.savage_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.savage_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/savage_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_base"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_scent_of_prey": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.scent_of_prey"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.scent_of_prey.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/scent_of_prey.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_savage_4": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.savage_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.savage_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/savage_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_frenzy": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.frenzy"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.frenzy.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/frenzy.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_endless_claws": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.endless_claws"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.endless_claws.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/endless_claws.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_ragged_cuts": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.ragged_cuts"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.ragged_cuts.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/ragged_cuts.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_predators_rush": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.predators_rush"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.predators_rush.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/predators_rush.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_hot_pursuit": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.hot_pursuit"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.hot_pursuit.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/hot_pursuit.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_on_the_hunt": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.on_the_hunt"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.on_the_hunt.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/on_the_hunt.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_long_charge": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.long_charge"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.long_charge.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/long_charge.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_rampage": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.rampage"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.rampage.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/rampage.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_unending_rage": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.unending_rage"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.unending_rage.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/unending_rage.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_red_haze": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.red_haze"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.red_haze.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/red_haze.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_numb_to_pain": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.numb_to_pain"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.numb_to_pain.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/numb_to_pain.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_adrenaline": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.adrenaline"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.adrenaline.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/adrenaline.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_raw_wounds": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.raw_wounds"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.raw_wounds.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/raw_wounds.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_unstoppable": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.unstoppable"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.unstoppable.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/unstoppable.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_blood_rush": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.blood_rush"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.blood_rush.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/blood_rush.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_throat_biter": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.throat_biter"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.throat_biter.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/throat_biter.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_bloodrager_1": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.bloodrager_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.bloodrager_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/bloodrager_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_pain_to_power": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.pain_to_power"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.pain_to_power.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/pain_to_power.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_bloodrager_2": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.bloodrager_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.bloodrager_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/bloodrager_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_thick_blood": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.thick_blood"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.thick_blood.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/thick_blood.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_bloodrager_3": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.bloodrager_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.bloodrager_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/bloodrager_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_damage",
+					"value": 0.04,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_thirst": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.thirst"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.thirst.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/thirst.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_bloodrager_4": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.bloodrager_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.bloodrager_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/bloodrager_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_blood_cleave": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.blood_cleave"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.blood_cleave.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/blood_cleave.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_deeper_draught": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.deeper_draught"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.deeper_draught.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/deeper_draught.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_cull_the_weak": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.cull_the_weak"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.cull_the_weak.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/cull_the_weak.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_gushing_wounds": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.gushing_wounds"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.gushing_wounds.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/gushing_wounds.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_blood_oath": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.blood_oath"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.blood_oath.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/blood_oath.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_heavier_price": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.heavier_price"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.heavier_price.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/heavier_price.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_blood_ward": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.blood_ward"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.blood_ward.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/blood_ward.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_crimson_harvest": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.crimson_harvest"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.crimson_harvest.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/crimson_harvest.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_red_horizon": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.red_horizon"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.red_horizon.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/red_horizon.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_feast": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.feast"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.feast.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/feast.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_crimson_tide": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.crimson_tide"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.crimson_tide.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/crimson_tide.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_red_mist": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.red_mist"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.red_mist.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/red_mist.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_boiling_blood": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.boiling_blood"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.boiling_blood.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/boiling_blood.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_last_stand": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.last_stand"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.last_stand.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/last_stand.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_death_wish": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.death_wish"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.death_wish.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/death_wish.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_blood_feast": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.blood_feast"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.blood_feast.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/blood_feast.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_devastator_1": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.devastator_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.devastator_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/devastator_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_heavy_hand": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.heavy_hand"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.heavy_hand.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/heavy_hand.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_devastator_2": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.devastator_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.devastator_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/devastator_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_crumbling_plates": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.crumbling_plates"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.crumbling_plates.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/crumbling_plates.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_devastator_3": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.devastator_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.devastator_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/devastator_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_shockwave": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.shockwave"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.shockwave.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/shockwave.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_devastator_4": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.devastator_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.devastator_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/devastator_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_skull_crusher": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.skull_crusher"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.skull_crusher.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/skull_crusher.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_lasting_dent": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.lasting_dent"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.lasting_dent.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/lasting_dent.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_ringing_skull": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.ringing_skull"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.ringing_skull.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/ringing_skull.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_ground_rupture": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.ground_rupture"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.ground_rupture.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/ground_rupture.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_long_rupture": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.long_rupture"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.long_rupture.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/long_rupture.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_jaws_of_earth": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.jaws_of_earth"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.jaws_of_earth.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/jaws_of_earth.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_cataclysm": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.cataclysm"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.cataclysm.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/cataclysm.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_crater": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.crater"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.crater.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/crater.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_broken_world": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.broken_world"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.broken_world.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/broken_world.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_second_impact": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.second_impact"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.second_impact.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/second_impact.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_momentum": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.momentum"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.momentum.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/momentum.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_rooted_stance": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.rooted_stance"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.rooted_stance.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/rooted_stance.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_demolisher": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.demolisher"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.demolisher.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/demolisher.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_rubble_skin": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.rubble_skin"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.rubble_skin.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/rubble_skin.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_titan": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.titan"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.titan.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/titan.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"barbarian_crushing_end": {
+		"title": {
+			"translate": "skill.pathkindled.barbarian.crushing_end"
+		},
+		"description": {
+			"translate": "skill.pathkindled.barbarian.crushing_end.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/barbarian/crushing_end.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	}
+}

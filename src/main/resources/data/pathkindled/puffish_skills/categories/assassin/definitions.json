@@ -1,0 +1,1793 @@
+{
+	"assassin_root_1": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.root_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.root_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/root_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_root_2": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.root_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.root_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/root_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_base"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_root_3": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.root_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.root_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/root_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_shadow_1": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.shadow_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.shadow_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/shadow_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_chance",
+					"value": 0.01,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_ambush": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.ambush"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.ambush.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/ambush.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_shadow_2": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.shadow_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.shadow_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/shadow_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_base"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_exposed_target": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.exposed_target"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.exposed_target.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/exposed_target.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_shadow_3": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.shadow_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.shadow_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/shadow_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:critical_damage",
+					"value": 0.04,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_vanishing_trail": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.vanishing_trail"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.vanishing_trail.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/vanishing_trail.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_shadow_4": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.shadow_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.shadow_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/shadow_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_shadow_step": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.shadow_step"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.shadow_step.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/shadow_step.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_silent_arrival": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.silent_arrival"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.silent_arrival.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/silent_arrival.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_shadow_return": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.shadow_return"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.shadow_return.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/shadow_return.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_executioner": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.executioner"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.executioner.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/executioner.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_smoke_bomb": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.smoke_bomb"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.smoke_bomb.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/smoke_bomb.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_dense_smoke": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.dense_smoke"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.dense_smoke.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/dense_smoke.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_long_night": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.long_night"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.long_night.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/long_night.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_thousand_cuts": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.thousand_cuts"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.thousand_cuts.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/thousand_cuts.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_keen_echo": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.keen_echo"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.keen_echo.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/keen_echo.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_single_target": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.single_target"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.single_target.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/single_target.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_lingering_trail": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.lingering_trail"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.lingering_trail.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/lingering_trail.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_silent_death": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.silent_death"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.silent_death.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/silent_death.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venomous_shadow": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venomous_shadow"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venomous_shadow.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venomous_shadow.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_phantom_cuts": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.phantom_cuts"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.phantom_cuts.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/phantom_cuts.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_night_hunter": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.night_hunter"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.night_hunter.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/night_hunter.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_vanish": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.vanish"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.vanish.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/vanish.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venom_1": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venom_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venom_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venom_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:poison_damage",
+					"value": 0.04,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venom_tip": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venom_tip"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venom_tip.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venom_tip.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venom_2": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venom_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venom_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venom_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:bleed_damage",
+					"value": 0.04,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_bleeding_cut": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.bleeding_cut"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.bleeding_cut.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/bleeding_cut.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venom_3": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venom_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venom_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venom_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venomous_rhythm": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venomous_rhythm"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venomous_rhythm.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venomous_rhythm.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venom_harvest": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venom_harvest"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venom_harvest.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venom_harvest.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venom_dart": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venom_dart"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venom_dart.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venom_dart.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_twin_fangs": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.twin_fangs"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.twin_fangs.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/twin_fangs.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_creeping_toxin": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.creeping_toxin"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.creeping_toxin.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/creeping_toxin.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venomous_weapons": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venomous_weapons"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venomous_weapons.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venomous_weapons.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_lasting_mixture": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.lasting_mixture"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.lasting_mixture.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/lasting_mixture.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_double_dose": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.double_dose"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.double_dose.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/double_dose.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_searing_essence": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.searing_essence"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.searing_essence.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/searing_essence.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_plague_cloud": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.plague_cloud"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.plague_cloud.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/plague_cloud.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_thick_miasma": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.thick_miasma"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.thick_miasma.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/thick_miasma.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_virulence": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.virulence"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.virulence.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/virulence.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_lingering_plague": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.lingering_plague"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.lingering_plague.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/lingering_plague.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_blood_dance": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.blood_dance"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.blood_dance.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/blood_dance.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_epidemic": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.epidemic"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.epidemic.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/epidemic.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_venom_4": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.venom_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.venom_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/venom_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:resource_regeneration",
+					"value": 0.03,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_distillation": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.distillation"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.distillation.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/distillation.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_chain_epidemic": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.chain_epidemic"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.chain_epidemic.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/chain_epidemic.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_blade_1": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.blade_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.blade_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/blade_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_third_strike": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.third_strike"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.third_strike.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/third_strike.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_blade_2": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.blade_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.blade_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/blade_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_deadly_rhythm": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.deadly_rhythm"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.deadly_rhythm.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/deadly_rhythm.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_blade_3": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.blade_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.blade_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/blade_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_flow": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.flow"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.flow.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/flow.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_unbroken_chain": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.unbroken_chain"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.unbroken_chain.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/unbroken_chain.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_fan_of_blades": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.fan_of_blades"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.fan_of_blades.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/fan_of_blades.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_wide_fan": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.wide_fan"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.wide_fan.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/wide_fan.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_ricochet_edge": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.ricochet_edge"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.ricochet_edge.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/ricochet_edge.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_piercing_tip": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.piercing_tip"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.piercing_tip.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/piercing_tip.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_blade_waltz": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.blade_waltz"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.blade_waltz.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/blade_waltz.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_long_stride": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.long_stride"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.long_stride.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/long_stride.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_razor_wake": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.razor_wake"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.razor_wake.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/razor_wake.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_death_lotus": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.death_lotus"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.death_lotus.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/death_lotus.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_wide_petals": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.wide_petals"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.wide_petals.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/wide_petals.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_inner_ring": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.inner_ring"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.inner_ring.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/inner_ring.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_outer_ring": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.outer_ring"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.outer_ring.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/outer_ring.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_cross_cut": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.cross_cut"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.cross_cut.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/cross_cut.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_shadow_dance": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.shadow_dance"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.shadow_dance.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/shadow_dance.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_blade_4": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.blade_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.blade_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/blade_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "add_multiplied_base"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_tempest": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.tempest"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.tempest.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/tempest.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"assassin_steel_ring": {
+		"title": {
+			"translate": "skill.pathkindled.assassin.steel_ring"
+		},
+		"description": {
+			"translate": "skill.pathkindled.assassin.steel_ring.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/assassin/steel_ring.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	}
+}

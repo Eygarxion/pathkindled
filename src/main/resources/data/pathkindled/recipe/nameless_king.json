@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "undying_crown:mote_of_ash"
+  },
+  "base": {
+    "item": "pathkindled:netherite_magic_skull"
+  },
+  "addition": {
+    "item": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "pathkindled:nameless_king",
+    "count": 1
+  }
+}

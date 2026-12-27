@@ -1,0 +1,117 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "pathkindled:item/diamond_shield"
+  },
+  "base": {
+    "loader": "neoforge:obj",
+    "model": "pathkindled:models/item/weapon/diamond_shield.obj",
+    "flip_v": false,
+    "automatic_culling": false,
+    "shade_quads": true,
+    "emissive_ambient": true,
+    "textures": {
+      "skin": "pathkindled:item/weapon/diamond_shield",
+      "particle": "pathkindled:item/weapon/diamond_shield"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          72,
+          6.8,
+          0
+        ],
+        "translation": [
+          1.43,
+          -2.46,
+          2.31
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          -108,
+          -6.8,
+          180
+        ],
+        "translation": [
+          1.43,
+          -2.46,
+          2.31
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          0,
+          90,
+          0
+        ],
+        "translation": [
+          1.4,
+          1,
+          1.5
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          0,
+          -90,
+          0
+        ],
+        "translation": [
+          1.4,
+          1,
+          1.5
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/diamond_shield"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/diamond_shield"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/diamond_shield"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "pathkindled:blocking": 1
+      },
+      "model": "pathkindled:item/diamond_shield_blocking"
+    }
+  ]
+}

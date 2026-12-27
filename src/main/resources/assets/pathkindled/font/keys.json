@@ -1,0 +1,20 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "pathkindled:font/keys.png",
+      "height": 13,
+      "ascent": 10,
+      "chars": [
+        "ABCDEFGHIJKLMNOP",
+        "QRSTUVWXYZ012345",
+        "6789\u00dc\u00d6\u00c4\u011e\u0130\u00c7\u015e\u00c9\u00c8\u00c0\u00d9\u00d1",
+        "\u00c5\u00d8\u00df,.;'\"-=/\\[]`<",
+        "*?\ue100\ue101\ue102\ue103\ue104\ue105\ue106\ue107\ue108\ue109\ue10a\ue10b\ue10c\ue10d",
+        "\ue118\ue119\ue11a\ue11b\ue11c\ue020\ue14a\ue14b\ue14c\ue14d\ue14e\ue154\ue155\ue156\ue157\ue158",
+        "\ue159\ue15a\ue15b\ue15c\ue122\ue123\ue124\ue125\ue126\ue127\ue128\ue129\ue12a\ue12b\ue12c\ue12d",
+        "\ue140\ue141\ue142\ue143\ue144\ue145\ue146\ue147\ue148\ue149\ue200\ue201\ue202\ue203\ue204\u0000"
+      ]
+    }
+  ]
+}

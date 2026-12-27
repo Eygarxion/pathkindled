@@ -1,0 +1,30 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "pathkindled:item/stone_gauntlet"
+  },
+  "base": {
+    "parent": "pathkindled:item/weapon/none"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/stone_gauntlet"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/stone_gauntlet"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/stone_gauntlet"
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "pathkindled:item/wooden_shield"
+  },
+  "base": {
+    "loader": "neoforge:obj",
+    "model": "pathkindled:models/item/weapon/wooden_shield.obj",
+    "flip_v": false,
+    "automatic_culling": false,
+    "shade_quads": true,
+    "emissive_ambient": true,
+    "textures": {
+      "skin": "pathkindled:item/weapon/wooden_shield",
+      "particle": "pathkindled:item/weapon/wooden_shield"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          32.6,
+          35.7,
+          2
+        ],
+        "translation": [
+          1.26,
+          -2.14,
+          1.24
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          -147.4,
+          -35.7,
+          178
+        ],
+        "translation": [
+          1.26,
+          -2.14,
+          1.24
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          0,
+          78,
+          6
+        ],
+        "translation": [
+          -3.4,
+          3.4,
+          1
+        ],
+        "scale": [
+          0.56,
+          0.56,
+          0.56
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          0,
+          -78,
+          -6
+        ],
+        "translation": [
+          -3.4,
+          3.4,
+          1
+        ],
+        "scale": [
+          0.56,
+          0.56,
+          0.56
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/wooden_shield"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/wooden_shield"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/wooden_shield"
+      }
+    }
+  }
+}

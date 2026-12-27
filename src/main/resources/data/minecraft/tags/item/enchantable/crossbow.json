@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:wooden_repeating_crossbow",
+    "pathkindled:stone_repeating_crossbow",
+    "pathkindled:iron_repeating_crossbow",
+    "pathkindled:golden_repeating_crossbow",
+    "pathkindled:diamond_repeating_crossbow",
+    "pathkindled:netherite_repeating_crossbow",
+    "pathkindled:wooden_heavy_crossbow",
+    "pathkindled:stone_heavy_crossbow",
+    "pathkindled:iron_heavy_crossbow",
+    "pathkindled:golden_heavy_crossbow",
+    "pathkindled:diamond_heavy_crossbow",
+    "pathkindled:netherite_heavy_crossbow",
+    "pathkindled:brass_swarm",
+    "pathkindled:wrath_of_the_siege"
+  ]
+}

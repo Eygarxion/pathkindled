@@ -1,0 +1,1098 @@
+{
+  "class": "healer",
+  "schema": 2,
+  "regions": [
+    {
+      "title": "skill.pathkindled.healer.region.holy_light",
+      "left": -552,
+      "right": -216,
+      "color": 15913835
+    },
+    {
+      "title": "skill.pathkindled.healer.region.protector",
+      "left": -168,
+      "right": 168,
+      "color": 8369384
+    },
+    {
+      "title": "skill.pathkindled.healer.region.judgment",
+      "left": 216,
+      "right": 552,
+      "color": 15768138
+    }
+  ],
+  "skills": [
+    {
+      "id": "pathkindled:healer/first_vows",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.first_vows",
+      "description": "skill.pathkindled.healer.first_vows.description",
+      "icon": "pathkindled:textures/gui/skills/healer/first_vows.png",
+      "x": 0,
+      "y": 144,
+      "root": true,
+      "links": [
+        "pathkindled:healer/open_heart"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:healing_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/open_heart",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.open_heart",
+      "description": "skill.pathkindled.healer.open_heart.description",
+      "icon": "pathkindled:textures/gui/skills/healer/open_heart.png",
+      "x": 0,
+      "y": 96,
+      "links": [
+        "pathkindled:healer/quiet_mind"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/quiet_mind",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.quiet_mind",
+      "description": "skill.pathkindled.healer.quiet_mind.description",
+      "icon": "pathkindled:textures/gui/skills/healer/quiet_mind.png",
+      "x": 0,
+      "y": 48,
+      "links": [
+        "pathkindled:healer/holy_light_1",
+        "pathkindled:healer/protector_1",
+        "pathkindled:healer/judgment_1"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:resource_regeneration",
+            "value": 0.03,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/holy_light_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.holy_light_1",
+      "description": "skill.pathkindled.healer.holy_light_1.description",
+      "icon": "pathkindled:textures/gui/skills/healer/holy_light_1.png",
+      "x": -384,
+      "y": 0,
+      "links": [
+        "pathkindled:healer/kindness",
+        "pathkindled:healer/healing_touch"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:healing_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/kindness",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.kindness",
+      "description": "skill.pathkindled.healer.kindness.description",
+      "icon": "pathkindled:textures/gui/skills/healer/kindness.png",
+      "x": -336,
+      "y": -48,
+      "links": [
+        "pathkindled:healer/holy_light_2",
+        "pathkindled:healer/shared_warmth"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/holy_light_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.holy_light_2",
+      "description": "skill.pathkindled.healer.holy_light_2.description",
+      "icon": "pathkindled:textures/gui/skills/healer/holy_light_2.png",
+      "x": -384,
+      "y": -96,
+      "links": [
+        "pathkindled:healer/wellspring",
+        "pathkindled:healer/circle_of_light"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/wellspring",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.wellspring",
+      "description": "skill.pathkindled.healer.wellspring.description",
+      "icon": "pathkindled:textures/gui/skills/healer/wellspring.png",
+      "x": -336,
+      "y": -144,
+      "links": [
+        "pathkindled:healer/holy_light_3",
+        "pathkindled:healer/light_steps"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/holy_light_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.holy_light_3",
+      "description": "skill.pathkindled.healer.holy_light_3.description",
+      "icon": "pathkindled:textures/gui/skills/healer/holy_light_3.png",
+      "x": -384,
+      "y": -192,
+      "links": [
+        "pathkindled:healer/serenity",
+        "pathkindled:healer/holy_light_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:healing_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/serenity",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.serenity",
+      "description": "skill.pathkindled.healer.serenity.description",
+      "icon": "pathkindled:textures/gui/skills/healer/serenity.png",
+      "x": -336,
+      "y": -240,
+      "links": [
+        "pathkindled:healer/holy_light_4",
+        "pathkindled:healer/radiant_strike"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/holy_light_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.holy_light_4",
+      "description": "skill.pathkindled.healer.holy_light_4.description",
+      "icon": "pathkindled:textures/gui/skills/healer/holy_light_4.png",
+      "x": -384,
+      "y": -288,
+      "links": [
+        "pathkindled:healer/miracle",
+        "pathkindled:healer/saint",
+        "pathkindled:healer/second_dawn"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:resource_regeneration",
+            "value": 0.03,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/healing_touch",
+      "type": "active",
+      "title": "skill.pathkindled.healer.healing_touch",
+      "description": "skill.pathkindled.healer.healing_touch.description",
+      "icon": "pathkindled:textures/gui/skills/healer/healing_touch.png",
+      "x": -432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:healer/holy_light_2",
+        "pathkindled:healer/warm_hands"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/warm_hands",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.warm_hands",
+      "description": "skill.pathkindled.healer.warm_hands.description",
+      "icon": "pathkindled:textures/gui/skills/healer/warm_hands.png",
+      "x": -480,
+      "y": -48,
+      "upgrade_of": "pathkindled:healer/healing_touch",
+      "links": [
+        "pathkindled:healer/renewal"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/renewal",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.renewal",
+      "description": "skill.pathkindled.healer.renewal.description",
+      "icon": "pathkindled:textures/gui/skills/healer/renewal.png",
+      "x": -528,
+      "y": -48,
+      "upgrade_of": "pathkindled:healer/healing_touch"
+    },
+    {
+      "id": "pathkindled:healer/circle_of_light",
+      "type": "active",
+      "title": "skill.pathkindled.healer.circle_of_light",
+      "description": "skill.pathkindled.healer.circle_of_light.description",
+      "icon": "pathkindled:textures/gui/skills/healer/circle_of_light.png",
+      "x": -432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:healer/holy_light_3",
+        "pathkindled:healer/wide_light"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/wide_light",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.wide_light",
+      "description": "skill.pathkindled.healer.wide_light.description",
+      "icon": "pathkindled:textures/gui/skills/healer/wide_light.png",
+      "x": -480,
+      "y": -144,
+      "upgrade_of": "pathkindled:healer/circle_of_light",
+      "links": [
+        "pathkindled:healer/bright_light",
+        "pathkindled:healer/gentle_light"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/bright_light",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.bright_light",
+      "description": "skill.pathkindled.healer.bright_light.description",
+      "icon": "pathkindled:textures/gui/skills/healer/bright_light.png",
+      "x": -528,
+      "y": -144,
+      "exclusive_group": "bright_light_or_gentle_light",
+      "upgrade_of": "pathkindled:healer/circle_of_light"
+    },
+    {
+      "id": "pathkindled:healer/gentle_light",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.gentle_light",
+      "description": "skill.pathkindled.healer.gentle_light.description",
+      "icon": "pathkindled:textures/gui/skills/healer/gentle_light.png",
+      "x": -480,
+      "y": -192,
+      "exclusive_group": "bright_light_or_gentle_light",
+      "upgrade_of": "pathkindled:healer/circle_of_light"
+    },
+    {
+      "id": "pathkindled:healer/miracle",
+      "type": "ultimate",
+      "title": "skill.pathkindled.healer.miracle",
+      "description": "skill.pathkindled.healer.miracle.description",
+      "icon": "pathkindled:textures/gui/skills/healer/miracle.png",
+      "x": -432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:healer/sacred_ground"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/sacred_ground",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.sacred_ground",
+      "description": "skill.pathkindled.healer.sacred_ground.description",
+      "icon": "pathkindled:textures/gui/skills/healer/sacred_ground.png",
+      "x": -480,
+      "y": -336,
+      "upgrade_of": "pathkindled:healer/miracle",
+      "links": [
+        "pathkindled:healer/lasting_miracle",
+        "pathkindled:healer/embrace_of_light"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/lasting_miracle",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.lasting_miracle",
+      "description": "skill.pathkindled.healer.lasting_miracle.description",
+      "icon": "pathkindled:textures/gui/skills/healer/lasting_miracle.png",
+      "x": -528,
+      "y": -336,
+      "exclusive_group": "lasting_miracle_or_embrace_of_light",
+      "upgrade_of": "pathkindled:healer/miracle"
+    },
+    {
+      "id": "pathkindled:healer/embrace_of_light",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.embrace_of_light",
+      "description": "skill.pathkindled.healer.embrace_of_light.description",
+      "icon": "pathkindled:textures/gui/skills/healer/embrace_of_light.png",
+      "x": -480,
+      "y": -384,
+      "exclusive_group": "lasting_miracle_or_embrace_of_light",
+      "upgrade_of": "pathkindled:healer/miracle"
+    },
+    {
+      "id": "pathkindled:healer/shared_warmth",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.shared_warmth",
+      "description": "skill.pathkindled.healer.shared_warmth.description",
+      "icon": "pathkindled:textures/gui/skills/healer/shared_warmth.png",
+      "x": -288,
+      "y": -96,
+      "links": [
+        "pathkindled:healer/wellspring",
+        "pathkindled:healer/protector_2"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/light_steps",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.light_steps",
+      "description": "skill.pathkindled.healer.light_steps.description",
+      "icon": "pathkindled:textures/gui/skills/healer/light_steps.png",
+      "x": -288,
+      "y": -192,
+      "links": [
+        "pathkindled:healer/serenity"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/radiant_strike",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.radiant_strike",
+      "description": "skill.pathkindled.healer.radiant_strike.description",
+      "icon": "pathkindled:textures/gui/skills/healer/radiant_strike.png",
+      "x": -288,
+      "y": -288,
+      "links": [
+        "pathkindled:healer/second_dawn",
+        "pathkindled:healer/protector_4"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/saint",
+      "type": "specialization",
+      "title": "skill.pathkindled.healer.saint",
+      "description": "skill.pathkindled.healer.saint.description",
+      "icon": "pathkindled:textures/gui/skills/healer/saint.png",
+      "x": -384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "saint_or_second_dawn"
+    },
+    {
+      "id": "pathkindled:healer/second_dawn",
+      "type": "specialization",
+      "title": "skill.pathkindled.healer.second_dawn",
+      "description": "skill.pathkindled.healer.second_dawn.description",
+      "icon": "pathkindled:textures/gui/skills/healer/second_dawn.png",
+      "x": -336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "saint_or_second_dawn"
+    },
+    {
+      "id": "pathkindled:healer/protector_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.protector_1",
+      "description": "skill.pathkindled.healer.protector_1.description",
+      "icon": "pathkindled:textures/gui/skills/healer/protector_1.png",
+      "x": 0,
+      "y": 0,
+      "links": [
+        "pathkindled:healer/calm_presence",
+        "pathkindled:healer/holy_ward"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/calm_presence",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.calm_presence",
+      "description": "skill.pathkindled.healer.calm_presence.description",
+      "icon": "pathkindled:textures/gui/skills/healer/calm_presence.png",
+      "x": 48,
+      "y": -48,
+      "links": [
+        "pathkindled:healer/protector_2",
+        "pathkindled:healer/patience"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/protector_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.protector_2",
+      "description": "skill.pathkindled.healer.protector_2.description",
+      "icon": "pathkindled:textures/gui/skills/healer/protector_2.png",
+      "x": 0,
+      "y": -96,
+      "links": [
+        "pathkindled:healer/answered_prayer",
+        "pathkindled:healer/sanctuary"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:magic_resistance",
+            "value": 1,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/answered_prayer",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.answered_prayer",
+      "description": "skill.pathkindled.healer.answered_prayer.description",
+      "icon": "pathkindled:textures/gui/skills/healer/answered_prayer.png",
+      "x": 48,
+      "y": -144,
+      "links": [
+        "pathkindled:healer/protector_3",
+        "pathkindled:healer/shaming_light"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/protector_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.protector_3",
+      "description": "skill.pathkindled.healer.protector_3.description",
+      "icon": "pathkindled:textures/gui/skills/healer/protector_3.png",
+      "x": 0,
+      "y": -192,
+      "links": [
+        "pathkindled:healer/inner_shield",
+        "pathkindled:healer/protector_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/inner_shield",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.inner_shield",
+      "description": "skill.pathkindled.healer.inner_shield.description",
+      "icon": "pathkindled:textures/gui/skills/healer/inner_shield.png",
+      "x": 48,
+      "y": -240,
+      "links": [
+        "pathkindled:healer/protector_4",
+        "pathkindled:healer/purity"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/protector_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.protector_4",
+      "description": "skill.pathkindled.healer.protector_4.description",
+      "icon": "pathkindled:textures/gui/skills/healer/protector_4.png",
+      "x": 0,
+      "y": -288,
+      "links": [
+        "pathkindled:healer/guardian_angel",
+        "pathkindled:healer/martyr",
+        "pathkindled:healer/shield_of_faith"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:healing_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/holy_ward",
+      "type": "active",
+      "title": "skill.pathkindled.healer.holy_ward",
+      "description": "skill.pathkindled.healer.holy_ward.description",
+      "icon": "pathkindled:textures/gui/skills/healer/holy_ward.png",
+      "x": -48,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:healer/protector_2",
+        "pathkindled:healer/thick_ward"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/thick_ward",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.thick_ward",
+      "description": "skill.pathkindled.healer.thick_ward.description",
+      "icon": "pathkindled:textures/gui/skills/healer/thick_ward.png",
+      "x": -96,
+      "y": -48,
+      "upgrade_of": "pathkindled:healer/holy_ward",
+      "links": [
+        "pathkindled:healer/lasting_ward"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/lasting_ward",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.lasting_ward",
+      "description": "skill.pathkindled.healer.lasting_ward.description",
+      "icon": "pathkindled:textures/gui/skills/healer/lasting_ward.png",
+      "x": -144,
+      "y": -48,
+      "upgrade_of": "pathkindled:healer/holy_ward"
+    },
+    {
+      "id": "pathkindled:healer/sanctuary",
+      "type": "active",
+      "title": "skill.pathkindled.healer.sanctuary",
+      "description": "skill.pathkindled.healer.sanctuary.description",
+      "icon": "pathkindled:textures/gui/skills/healer/sanctuary.png",
+      "x": -48,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:healer/protector_3",
+        "pathkindled:healer/open_gates"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/open_gates",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.open_gates",
+      "description": "skill.pathkindled.healer.open_gates.description",
+      "icon": "pathkindled:textures/gui/skills/healer/open_gates.png",
+      "x": -96,
+      "y": -144,
+      "upgrade_of": "pathkindled:healer/sanctuary",
+      "links": [
+        "pathkindled:healer/steadfast_walls",
+        "pathkindled:healer/holy_soil"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/steadfast_walls",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.steadfast_walls",
+      "description": "skill.pathkindled.healer.steadfast_walls.description",
+      "icon": "pathkindled:textures/gui/skills/healer/steadfast_walls.png",
+      "x": -144,
+      "y": -144,
+      "exclusive_group": "steadfast_walls_or_holy_soil",
+      "upgrade_of": "pathkindled:healer/sanctuary"
+    },
+    {
+      "id": "pathkindled:healer/holy_soil",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.holy_soil",
+      "description": "skill.pathkindled.healer.holy_soil.description",
+      "icon": "pathkindled:textures/gui/skills/healer/holy_soil.png",
+      "x": -96,
+      "y": -192,
+      "exclusive_group": "steadfast_walls_or_holy_soil",
+      "upgrade_of": "pathkindled:healer/sanctuary"
+    },
+    {
+      "id": "pathkindled:healer/guardian_angel",
+      "type": "ultimate",
+      "title": "skill.pathkindled.healer.guardian_angel",
+      "description": "skill.pathkindled.healer.guardian_angel.description",
+      "icon": "pathkindled:textures/gui/skills/healer/guardian_angel.png",
+      "x": -48,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:healer/silver_wings"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/silver_wings",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.silver_wings",
+      "description": "skill.pathkindled.healer.silver_wings.description",
+      "icon": "pathkindled:textures/gui/skills/healer/silver_wings.png",
+      "x": -96,
+      "y": -336,
+      "upgrade_of": "pathkindled:healer/guardian_angel",
+      "links": [
+        "pathkindled:healer/long_vigil",
+        "pathkindled:healer/healing_wings"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/long_vigil",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.long_vigil",
+      "description": "skill.pathkindled.healer.long_vigil.description",
+      "icon": "pathkindled:textures/gui/skills/healer/long_vigil.png",
+      "x": -144,
+      "y": -336,
+      "exclusive_group": "long_vigil_or_healing_wings",
+      "upgrade_of": "pathkindled:healer/guardian_angel"
+    },
+    {
+      "id": "pathkindled:healer/healing_wings",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.healing_wings",
+      "description": "skill.pathkindled.healer.healing_wings.description",
+      "icon": "pathkindled:textures/gui/skills/healer/healing_wings.png",
+      "x": -96,
+      "y": -384,
+      "exclusive_group": "long_vigil_or_healing_wings",
+      "upgrade_of": "pathkindled:healer/guardian_angel"
+    },
+    {
+      "id": "pathkindled:healer/patience",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.patience",
+      "description": "skill.pathkindled.healer.patience.description",
+      "icon": "pathkindled:textures/gui/skills/healer/patience.png",
+      "x": 96,
+      "y": -96,
+      "links": [
+        "pathkindled:healer/answered_prayer",
+        "pathkindled:healer/no_excuses"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/shaming_light",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.shaming_light",
+      "description": "skill.pathkindled.healer.shaming_light.description",
+      "icon": "pathkindled:textures/gui/skills/healer/shaming_light.png",
+      "x": 96,
+      "y": -192,
+      "links": [
+        "pathkindled:healer/inner_shield"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/purity",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.purity",
+      "description": "skill.pathkindled.healer.purity.description",
+      "icon": "pathkindled:textures/gui/skills/healer/purity.png",
+      "x": 96,
+      "y": -288,
+      "links": [
+        "pathkindled:healer/shield_of_faith",
+        "pathkindled:healer/battle_prayer"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/martyr",
+      "type": "specialization",
+      "title": "skill.pathkindled.healer.martyr",
+      "description": "skill.pathkindled.healer.martyr.description",
+      "icon": "pathkindled:textures/gui/skills/healer/martyr.png",
+      "x": 0,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "martyr_or_shield_of_faith"
+    },
+    {
+      "id": "pathkindled:healer/shield_of_faith",
+      "type": "specialization",
+      "title": "skill.pathkindled.healer.shield_of_faith",
+      "description": "skill.pathkindled.healer.shield_of_faith.description",
+      "icon": "pathkindled:textures/gui/skills/healer/shield_of_faith.png",
+      "x": 48,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "martyr_or_shield_of_faith"
+    },
+    {
+      "id": "pathkindled:healer/judgment_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.judgment_1",
+      "description": "skill.pathkindled.healer.judgment_1.description",
+      "icon": "pathkindled:textures/gui/skills/healer/judgment_1.png",
+      "x": 384,
+      "y": 0,
+      "links": [
+        "pathkindled:healer/zeal",
+        "pathkindled:healer/smite"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/zeal",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.zeal",
+      "description": "skill.pathkindled.healer.zeal.description",
+      "icon": "pathkindled:textures/gui/skills/healer/zeal.png",
+      "x": 336,
+      "y": -48,
+      "links": [
+        "pathkindled:healer/judgment_2",
+        "pathkindled:healer/no_excuses"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/judgment_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.judgment_2",
+      "description": "skill.pathkindled.healer.judgment_2.description",
+      "icon": "pathkindled:textures/gui/skills/healer/judgment_2.png",
+      "x": 384,
+      "y": -96,
+      "links": [
+        "pathkindled:healer/searing_light",
+        "pathkindled:healer/hammer_of_justice"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_chance",
+            "value": 0.01,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/searing_light",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.searing_light",
+      "description": "skill.pathkindled.healer.searing_light.description",
+      "icon": "pathkindled:textures/gui/skills/healer/searing_light.png",
+      "x": 336,
+      "y": -144,
+      "links": [
+        "pathkindled:healer/judgment_3",
+        "pathkindled:healer/stern_words"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/judgment_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.judgment_3",
+      "description": "skill.pathkindled.healer.judgment_3.description",
+      "icon": "pathkindled:textures/gui/skills/healer/judgment_3.png",
+      "x": 384,
+      "y": -192,
+      "links": [
+        "pathkindled:healer/righteous_fire",
+        "pathkindled:healer/judgment_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:spell_power",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/righteous_fire",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.righteous_fire",
+      "description": "skill.pathkindled.healer.righteous_fire.description",
+      "icon": "pathkindled:textures/gui/skills/healer/righteous_fire.png",
+      "x": 336,
+      "y": -240,
+      "links": [
+        "pathkindled:healer/judgment_4",
+        "pathkindled:healer/battle_prayer"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/judgment_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.healer.judgment_4",
+      "description": "skill.pathkindled.healer.judgment_4.description",
+      "icon": "pathkindled:textures/gui/skills/healer/judgment_4.png",
+      "x": 384,
+      "y": -288,
+      "links": [
+        "pathkindled:healer/day_of_judgment",
+        "pathkindled:healer/final_sentence",
+        "pathkindled:healer/inquisitor"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:healer/smite",
+      "type": "active",
+      "title": "skill.pathkindled.healer.smite",
+      "description": "skill.pathkindled.healer.smite.description",
+      "icon": "pathkindled:textures/gui/skills/healer/smite.png",
+      "x": 432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:healer/judgment_2",
+        "pathkindled:healer/spreading_light"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/spreading_light",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.spreading_light",
+      "description": "skill.pathkindled.healer.spreading_light.description",
+      "icon": "pathkindled:textures/gui/skills/healer/spreading_light.png",
+      "x": 480,
+      "y": -48,
+      "upgrade_of": "pathkindled:healer/smite",
+      "links": [
+        "pathkindled:healer/rebuke",
+        "pathkindled:healer/grace"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/rebuke",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.rebuke",
+      "description": "skill.pathkindled.healer.rebuke.description",
+      "icon": "pathkindled:textures/gui/skills/healer/rebuke.png",
+      "x": 528,
+      "y": -48,
+      "exclusive_group": "rebuke_or_grace",
+      "upgrade_of": "pathkindled:healer/smite"
+    },
+    {
+      "id": "pathkindled:healer/grace",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.grace",
+      "description": "skill.pathkindled.healer.grace.description",
+      "icon": "pathkindled:textures/gui/skills/healer/grace.png",
+      "x": 480,
+      "y": 0,
+      "exclusive_group": "rebuke_or_grace",
+      "upgrade_of": "pathkindled:healer/smite"
+    },
+    {
+      "id": "pathkindled:healer/hammer_of_justice",
+      "type": "active",
+      "title": "skill.pathkindled.healer.hammer_of_justice",
+      "description": "skill.pathkindled.healer.hammer_of_justice.description",
+      "icon": "pathkindled:textures/gui/skills/healer/hammer_of_justice.png",
+      "x": 432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:healer/judgment_3",
+        "pathkindled:healer/heavy_verdict"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/heavy_verdict",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.heavy_verdict",
+      "description": "skill.pathkindled.healer.heavy_verdict.description",
+      "icon": "pathkindled:textures/gui/skills/healer/heavy_verdict.png",
+      "x": 480,
+      "y": -144,
+      "upgrade_of": "pathkindled:healer/hammer_of_justice",
+      "links": [
+        "pathkindled:healer/rolling_justice"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/rolling_justice",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.rolling_justice",
+      "description": "skill.pathkindled.healer.rolling_justice.description",
+      "icon": "pathkindled:textures/gui/skills/healer/rolling_justice.png",
+      "x": 528,
+      "y": -144,
+      "upgrade_of": "pathkindled:healer/hammer_of_justice"
+    },
+    {
+      "id": "pathkindled:healer/day_of_judgment",
+      "type": "ultimate",
+      "title": "skill.pathkindled.healer.day_of_judgment",
+      "description": "skill.pathkindled.healer.day_of_judgment.description",
+      "icon": "pathkindled:textures/gui/skills/healer/day_of_judgment.png",
+      "x": 432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:healer/seven_seals"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/seven_seals",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.seven_seals",
+      "description": "skill.pathkindled.healer.seven_seals.description",
+      "icon": "pathkindled:textures/gui/skills/healer/seven_seals.png",
+      "x": 480,
+      "y": -336,
+      "upgrade_of": "pathkindled:healer/day_of_judgment",
+      "links": [
+        "pathkindled:healer/mercy_and_wrath",
+        "pathkindled:healer/bared_sins"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/mercy_and_wrath",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.mercy_and_wrath",
+      "description": "skill.pathkindled.healer.mercy_and_wrath.description",
+      "icon": "pathkindled:textures/gui/skills/healer/mercy_and_wrath.png",
+      "x": 528,
+      "y": -336,
+      "exclusive_group": "mercy_and_wrath_or_bared_sins",
+      "upgrade_of": "pathkindled:healer/day_of_judgment"
+    },
+    {
+      "id": "pathkindled:healer/bared_sins",
+      "type": "upgrade",
+      "title": "skill.pathkindled.healer.bared_sins",
+      "description": "skill.pathkindled.healer.bared_sins.description",
+      "icon": "pathkindled:textures/gui/skills/healer/bared_sins.png",
+      "x": 480,
+      "y": -384,
+      "exclusive_group": "mercy_and_wrath_or_bared_sins",
+      "upgrade_of": "pathkindled:healer/day_of_judgment"
+    },
+    {
+      "id": "pathkindled:healer/no_excuses",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.no_excuses",
+      "description": "skill.pathkindled.healer.no_excuses.description",
+      "icon": "pathkindled:textures/gui/skills/healer/no_excuses.png",
+      "x": 288,
+      "y": -96,
+      "requires": {
+        "any": [
+          "pathkindled:healer/rebuke",
+          "pathkindled:healer/stern_words"
+        ]
+      },
+      "links": [
+        "pathkindled:healer/searing_light"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/stern_words",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.stern_words",
+      "description": "skill.pathkindled.healer.stern_words.description",
+      "icon": "pathkindled:textures/gui/skills/healer/stern_words.png",
+      "x": 288,
+      "y": -192,
+      "links": [
+        "pathkindled:healer/righteous_fire"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/battle_prayer",
+      "type": "passive",
+      "title": "skill.pathkindled.healer.battle_prayer",
+      "description": "skill.pathkindled.healer.battle_prayer.description",
+      "icon": "pathkindled:textures/gui/skills/healer/battle_prayer.png",
+      "x": 288,
+      "y": -288,
+      "links": [
+        "pathkindled:healer/inquisitor"
+      ]
+    },
+    {
+      "id": "pathkindled:healer/final_sentence",
+      "type": "specialization",
+      "title": "skill.pathkindled.healer.final_sentence",
+      "description": "skill.pathkindled.healer.final_sentence.description",
+      "icon": "pathkindled:textures/gui/skills/healer/final_sentence.png",
+      "x": 384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "final_sentence_or_inquisitor"
+    },
+    {
+      "id": "pathkindled:healer/inquisitor",
+      "type": "specialization",
+      "title": "skill.pathkindled.healer.inquisitor",
+      "description": "skill.pathkindled.healer.inquisitor.description",
+      "icon": "pathkindled:textures/gui/skills/healer/inquisitor.png",
+      "x": 336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "final_sentence_or_inquisitor"
+    }
+  ]
+}

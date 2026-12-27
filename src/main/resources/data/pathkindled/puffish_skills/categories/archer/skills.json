@@ -1,0 +1,434 @@
+{
+	"archer_trained_eye_r1": {
+		"x": 0,
+		"y": 144,
+		"definition": "archer_trained_eye",
+		"root": true
+	},
+	"archer_light_step_r1": {
+		"x": 0,
+		"y": 96,
+		"definition": "archer_light_step",
+		"root": true
+	},
+	"archer_strong_draw_r1": {
+		"x": 0,
+		"y": 48,
+		"definition": "archer_strong_draw",
+		"root": true
+	},
+	"archer_sharpshooter_1_r1": {
+		"x": -384,
+		"y": 0,
+		"definition": "archer_sharpshooter_1",
+		"root": true
+	},
+	"archer_long_shot_r1": {
+		"x": -336,
+		"y": -48,
+		"definition": "archer_long_shot",
+		"root": true
+	},
+	"archer_sharpshooter_2_r1": {
+		"x": -384,
+		"y": -96,
+		"definition": "archer_sharpshooter_2",
+		"root": true
+	},
+	"archer_steady_breath_r1": {
+		"x": -336,
+		"y": -144,
+		"definition": "archer_steady_breath",
+		"root": true
+	},
+	"archer_sharpshooter_3_r1": {
+		"x": -384,
+		"y": -192,
+		"definition": "archer_sharpshooter_3",
+		"root": true
+	},
+	"archer_weak_spot_r1": {
+		"x": -336,
+		"y": -240,
+		"definition": "archer_weak_spot",
+		"root": true
+	},
+	"archer_sharpshooter_4_r1": {
+		"x": -384,
+		"y": -288,
+		"definition": "archer_sharpshooter_4",
+		"root": true
+	},
+	"archer_piercing_shot_r1": {
+		"x": -432,
+		"y": -48,
+		"definition": "archer_piercing_shot",
+		"root": true
+	},
+	"archer_run_through_r1": {
+		"x": -480,
+		"y": -48,
+		"definition": "archer_run_through",
+		"root": true
+	},
+	"archer_bodkin_point_r1": {
+		"x": -528,
+		"y": -48,
+		"definition": "archer_bodkin_point",
+		"root": true
+	},
+	"archer_merciful_end_r1": {
+		"x": -480,
+		"y": 0,
+		"definition": "archer_merciful_end",
+		"root": true
+	},
+	"archer_hold_breath_r1": {
+		"x": -432,
+		"y": -144,
+		"definition": "archer_hold_breath",
+		"root": true
+	},
+	"archer_absolute_calm_r1": {
+		"x": -480,
+		"y": -144,
+		"definition": "archer_absolute_calm",
+		"root": true
+	},
+	"archer_new_position_r1": {
+		"x": -528,
+		"y": -144,
+		"definition": "archer_new_position",
+		"root": true
+	},
+	"archer_deadeye_r1": {
+		"x": -432,
+		"y": -336,
+		"definition": "archer_deadeye",
+		"root": true
+	},
+	"archer_heartseeker_r1": {
+		"x": -480,
+		"y": -336,
+		"definition": "archer_heartseeker",
+		"root": true
+	},
+	"archer_ricochet_r1": {
+		"x": -528,
+		"y": -336,
+		"definition": "archer_ricochet",
+		"root": true
+	},
+	"archer_patient_hunter_r1": {
+		"x": -480,
+		"y": -384,
+		"definition": "archer_patient_hunter",
+		"root": true
+	},
+	"archer_flawless_r1": {
+		"x": -288,
+		"y": -96,
+		"definition": "archer_flawless",
+		"root": true
+	},
+	"archer_opening_shot_r1": {
+		"x": -288,
+		"y": -192,
+		"definition": "archer_opening_shot",
+		"root": true
+	},
+	"archer_reposition_r1": {
+		"x": -288,
+		"y": -288,
+		"definition": "archer_reposition",
+		"root": true
+	},
+	"archer_rapid_judgment_r1": {
+		"x": -384,
+		"y": -336,
+		"definition": "archer_rapid_judgment",
+		"root": true
+	},
+	"archer_last_arrow_r1": {
+		"x": -336,
+		"y": -336,
+		"definition": "archer_last_arrow",
+		"root": true
+	},
+	"archer_hunter_1_r1": {
+		"x": 0,
+		"y": 0,
+		"definition": "archer_hunter_1",
+		"root": true
+	},
+	"archer_cornered_prey_r1": {
+		"x": 48,
+		"y": -48,
+		"definition": "archer_cornered_prey",
+		"root": true
+	},
+	"archer_hunter_2_r1": {
+		"x": 0,
+		"y": -96,
+		"definition": "archer_hunter_2",
+		"root": true
+	},
+	"archer_barbed_arrows_r1": {
+		"x": 48,
+		"y": -144,
+		"definition": "archer_barbed_arrows",
+		"root": true
+	},
+	"archer_hunter_3_r1": {
+		"x": 0,
+		"y": -192,
+		"definition": "archer_hunter_3",
+		"root": true
+	},
+	"archer_crippling_shot_r1": {
+		"x": 48,
+		"y": -240,
+		"definition": "archer_crippling_shot",
+		"root": true
+	},
+	"archer_hunter_4_r1": {
+		"x": 0,
+		"y": -288,
+		"definition": "archer_hunter_4",
+		"root": true
+	},
+	"archer_snare_trap_r1": {
+		"x": -48,
+		"y": -48,
+		"definition": "archer_snare_trap",
+		"root": true
+	},
+	"archer_iron_jaws_r1": {
+		"x": -96,
+		"y": -48,
+		"definition": "archer_iron_jaws",
+		"root": true
+	},
+	"archer_serrated_jaws_r1": {
+		"x": -144,
+		"y": -48,
+		"definition": "archer_serrated_jaws",
+		"root": true
+	},
+	"archer_hunters_mark_r1": {
+		"x": -48,
+		"y": -144,
+		"definition": "archer_hunters_mark",
+		"root": true
+	},
+	"archer_marked_for_death_r1": {
+		"x": -96,
+		"y": -144,
+		"definition": "archer_marked_for_death",
+		"root": true
+	},
+	"archer_nowhere_to_run_r1": {
+		"x": -144,
+		"y": -144,
+		"definition": "archer_nowhere_to_run",
+		"root": true
+	},
+	"archer_whole_herd_r1": {
+		"x": -96,
+		"y": -192,
+		"definition": "archer_whole_herd",
+		"root": true
+	},
+	"archer_arrow_rain_r1": {
+		"x": -48,
+		"y": -336,
+		"definition": "archer_arrow_rain",
+		"root": true
+	},
+	"archer_darkened_sky_r1": {
+		"x": -96,
+		"y": -336,
+		"definition": "archer_darkened_sky",
+		"root": true
+	},
+	"archer_endless_quiver_r1": {
+		"x": -144,
+		"y": -336,
+		"definition": "archer_endless_quiver",
+		"root": true
+	},
+	"archer_broadheads_r1": {
+		"x": -96,
+		"y": -384,
+		"definition": "archer_broadheads",
+		"root": true
+	},
+	"archer_tracker_r1": {
+		"x": 96,
+		"y": -96,
+		"definition": "archer_tracker",
+		"root": true
+	},
+	"archer_quarry_r1": {
+		"x": 96,
+		"y": -192,
+		"definition": "archer_quarry",
+		"root": true
+	},
+	"archer_trophy_r1": {
+		"x": 96,
+		"y": -288,
+		"definition": "archer_trophy",
+		"root": true
+	},
+	"archer_apex_hunter_r1": {
+		"x": 0,
+		"y": -336,
+		"definition": "archer_apex_hunter",
+		"root": true
+	},
+	"archer_master_trapper_r1": {
+		"x": 48,
+		"y": -336,
+		"definition": "archer_master_trapper",
+		"root": true
+	},
+	"archer_wind_archer_1_r1": {
+		"x": 384,
+		"y": 0,
+		"definition": "archer_wind_archer_1",
+		"root": true
+	},
+	"archer_tailwind_r1": {
+		"x": 336,
+		"y": -48,
+		"definition": "archer_tailwind",
+		"root": true
+	},
+	"archer_wind_archer_2_r1": {
+		"x": 384,
+		"y": -96,
+		"definition": "archer_wind_archer_2",
+		"root": true
+	},
+	"archer_whistling_arrow_r1": {
+		"x": 336,
+		"y": -144,
+		"definition": "archer_whistling_arrow",
+		"root": true
+	},
+	"archer_wind_archer_3_r1": {
+		"x": 384,
+		"y": -192,
+		"definition": "archer_wind_archer_3",
+		"root": true
+	},
+	"archer_featherlight_r1": {
+		"x": 336,
+		"y": -240,
+		"definition": "archer_featherlight",
+		"root": true
+	},
+	"archer_wind_archer_4_r1": {
+		"x": 384,
+		"y": -288,
+		"definition": "archer_wind_archer_4",
+		"root": true
+	},
+	"archer_gale_arrows_r1": {
+		"x": 432,
+		"y": -48,
+		"definition": "archer_gale_arrows",
+		"root": true
+	},
+	"archer_full_quiver_r1": {
+		"x": 480,
+		"y": -48,
+		"definition": "archer_full_quiver",
+		"root": true
+	},
+	"archer_buffeting_wind_r1": {
+		"x": 528,
+		"y": -48,
+		"definition": "archer_buffeting_wind",
+		"root": true
+	},
+	"archer_windstep_r1": {
+		"x": 432,
+		"y": -144,
+		"definition": "archer_windstep",
+		"root": true
+	},
+	"archer_far_wind_r1": {
+		"x": 480,
+		"y": -144,
+		"definition": "archer_far_wind",
+		"root": true
+	},
+	"archer_gathered_breath_r1": {
+		"x": 528,
+		"y": -144,
+		"definition": "archer_gathered_breath",
+		"root": true
+	},
+	"archer_parting_air_r1": {
+		"x": 480,
+		"y": -192,
+		"definition": "archer_parting_air",
+		"root": true
+	},
+	"archer_tempest_r1": {
+		"x": 432,
+		"y": -336,
+		"definition": "archer_tempest",
+		"root": true
+	},
+	"archer_great_tempest_r1": {
+		"x": 480,
+		"y": -336,
+		"definition": "archer_great_tempest",
+		"root": true
+	},
+	"archer_biting_wind_r1": {
+		"x": 528,
+		"y": -336,
+		"definition": "archer_biting_wind",
+		"root": true
+	},
+	"archer_lasting_storm_r1": {
+		"x": 480,
+		"y": -384,
+		"definition": "archer_lasting_storm",
+		"root": true
+	},
+	"archer_second_gust_r1": {
+		"x": 288,
+		"y": -96,
+		"definition": "archer_second_gust",
+		"root": true
+	},
+	"archer_wind_wall_r1": {
+		"x": 288,
+		"y": -192,
+		"definition": "archer_wind_wall",
+		"root": true
+	},
+	"archer_slipstream_r1": {
+		"x": 288,
+		"y": -288,
+		"definition": "archer_slipstream",
+		"root": true
+	},
+	"archer_eye_of_the_storm_r1": {
+		"x": 384,
+		"y": -336,
+		"definition": "archer_eye_of_the_storm",
+		"root": true
+	},
+	"archer_skirmisher_r1": {
+		"x": 336,
+		"y": -336,
+		"definition": "archer_skirmisher",
+		"root": true
+	}
+}

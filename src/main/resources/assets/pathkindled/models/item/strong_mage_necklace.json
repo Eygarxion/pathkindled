@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "pathkindled:item/strong_mage_necklace"
+  }
+}

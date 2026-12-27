@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PQP",
+    "Q Q",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:green_wool"
+    },
+    "Q": {
+      "item": "minecraft:bone"
+    }
+  },
+  "result": {
+    "id": "pathkindled:spiritcaller_leggings",
+    "count": 1
+  }
+}

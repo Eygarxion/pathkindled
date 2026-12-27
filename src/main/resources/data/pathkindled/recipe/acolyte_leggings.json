@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PQP",
+    "Q Q",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:white_wool"
+    },
+    "Q": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "id": "pathkindled:acolyte_leggings",
+    "count": 1
+  }
+}

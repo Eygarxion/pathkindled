@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "pathkindled:warrior_ring",
+    "pathkindled:strong_warrior_ring",
+    "pathkindled:barbarian_ring",
+    "pathkindled:strong_barbarian_ring",
+    "pathkindled:archer_ring",
+    "pathkindled:strong_archer_ring",
+    "pathkindled:mage_ring",
+    "pathkindled:strong_mage_ring",
+    "pathkindled:assassin_ring",
+    "pathkindled:strong_assassin_ring",
+    "pathkindled:healer_ring",
+    "pathkindled:strong_healer_ring",
+    "pathkindled:summoner_ring",
+    "pathkindled:strong_summoner_ring",
+    "pathkindled:ring_of_the_devoured",
+    "pathkindled:riftglass_ring",
+    "pathkindled:imperial_signet"
+  ]
+}

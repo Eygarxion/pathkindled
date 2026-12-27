@@ -1,0 +1,434 @@
+{
+	"healer_first_vows_r1": {
+		"x": 0,
+		"y": 144,
+		"definition": "healer_first_vows",
+		"root": true
+	},
+	"healer_open_heart_r1": {
+		"x": 0,
+		"y": 96,
+		"definition": "healer_open_heart",
+		"root": true
+	},
+	"healer_quiet_mind_r1": {
+		"x": 0,
+		"y": 48,
+		"definition": "healer_quiet_mind",
+		"root": true
+	},
+	"healer_holy_light_1_r1": {
+		"x": -384,
+		"y": 0,
+		"definition": "healer_holy_light_1",
+		"root": true
+	},
+	"healer_kindness_r1": {
+		"x": -336,
+		"y": -48,
+		"definition": "healer_kindness",
+		"root": true
+	},
+	"healer_holy_light_2_r1": {
+		"x": -384,
+		"y": -96,
+		"definition": "healer_holy_light_2",
+		"root": true
+	},
+	"healer_wellspring_r1": {
+		"x": -336,
+		"y": -144,
+		"definition": "healer_wellspring",
+		"root": true
+	},
+	"healer_holy_light_3_r1": {
+		"x": -384,
+		"y": -192,
+		"definition": "healer_holy_light_3",
+		"root": true
+	},
+	"healer_serenity_r1": {
+		"x": -336,
+		"y": -240,
+		"definition": "healer_serenity",
+		"root": true
+	},
+	"healer_holy_light_4_r1": {
+		"x": -384,
+		"y": -288,
+		"definition": "healer_holy_light_4",
+		"root": true
+	},
+	"healer_healing_touch_r1": {
+		"x": -432,
+		"y": -48,
+		"definition": "healer_healing_touch",
+		"root": true
+	},
+	"healer_warm_hands_r1": {
+		"x": -480,
+		"y": -48,
+		"definition": "healer_warm_hands",
+		"root": true
+	},
+	"healer_renewal_r1": {
+		"x": -528,
+		"y": -48,
+		"definition": "healer_renewal",
+		"root": true
+	},
+	"healer_circle_of_light_r1": {
+		"x": -432,
+		"y": -144,
+		"definition": "healer_circle_of_light",
+		"root": true
+	},
+	"healer_wide_light_r1": {
+		"x": -480,
+		"y": -144,
+		"definition": "healer_wide_light",
+		"root": true
+	},
+	"healer_bright_light_r1": {
+		"x": -528,
+		"y": -144,
+		"definition": "healer_bright_light",
+		"root": true
+	},
+	"healer_gentle_light_r1": {
+		"x": -480,
+		"y": -192,
+		"definition": "healer_gentle_light",
+		"root": true
+	},
+	"healer_miracle_r1": {
+		"x": -432,
+		"y": -336,
+		"definition": "healer_miracle",
+		"root": true
+	},
+	"healer_sacred_ground_r1": {
+		"x": -480,
+		"y": -336,
+		"definition": "healer_sacred_ground",
+		"root": true
+	},
+	"healer_lasting_miracle_r1": {
+		"x": -528,
+		"y": -336,
+		"definition": "healer_lasting_miracle",
+		"root": true
+	},
+	"healer_embrace_of_light_r1": {
+		"x": -480,
+		"y": -384,
+		"definition": "healer_embrace_of_light",
+		"root": true
+	},
+	"healer_shared_warmth_r1": {
+		"x": -288,
+		"y": -96,
+		"definition": "healer_shared_warmth",
+		"root": true
+	},
+	"healer_light_steps_r1": {
+		"x": -288,
+		"y": -192,
+		"definition": "healer_light_steps",
+		"root": true
+	},
+	"healer_radiant_strike_r1": {
+		"x": -288,
+		"y": -288,
+		"definition": "healer_radiant_strike",
+		"root": true
+	},
+	"healer_saint_r1": {
+		"x": -384,
+		"y": -336,
+		"definition": "healer_saint",
+		"root": true
+	},
+	"healer_second_dawn_r1": {
+		"x": -336,
+		"y": -336,
+		"definition": "healer_second_dawn",
+		"root": true
+	},
+	"healer_protector_1_r1": {
+		"x": 0,
+		"y": 0,
+		"definition": "healer_protector_1",
+		"root": true
+	},
+	"healer_calm_presence_r1": {
+		"x": 48,
+		"y": -48,
+		"definition": "healer_calm_presence",
+		"root": true
+	},
+	"healer_protector_2_r1": {
+		"x": 0,
+		"y": -96,
+		"definition": "healer_protector_2",
+		"root": true
+	},
+	"healer_answered_prayer_r1": {
+		"x": 48,
+		"y": -144,
+		"definition": "healer_answered_prayer",
+		"root": true
+	},
+	"healer_protector_3_r1": {
+		"x": 0,
+		"y": -192,
+		"definition": "healer_protector_3",
+		"root": true
+	},
+	"healer_inner_shield_r1": {
+		"x": 48,
+		"y": -240,
+		"definition": "healer_inner_shield",
+		"root": true
+	},
+	"healer_protector_4_r1": {
+		"x": 0,
+		"y": -288,
+		"definition": "healer_protector_4",
+		"root": true
+	},
+	"healer_holy_ward_r1": {
+		"x": -48,
+		"y": -48,
+		"definition": "healer_holy_ward",
+		"root": true
+	},
+	"healer_thick_ward_r1": {
+		"x": -96,
+		"y": -48,
+		"definition": "healer_thick_ward",
+		"root": true
+	},
+	"healer_lasting_ward_r1": {
+		"x": -144,
+		"y": -48,
+		"definition": "healer_lasting_ward",
+		"root": true
+	},
+	"healer_sanctuary_r1": {
+		"x": -48,
+		"y": -144,
+		"definition": "healer_sanctuary",
+		"root": true
+	},
+	"healer_open_gates_r1": {
+		"x": -96,
+		"y": -144,
+		"definition": "healer_open_gates",
+		"root": true
+	},
+	"healer_steadfast_walls_r1": {
+		"x": -144,
+		"y": -144,
+		"definition": "healer_steadfast_walls",
+		"root": true
+	},
+	"healer_holy_soil_r1": {
+		"x": -96,
+		"y": -192,
+		"definition": "healer_holy_soil",
+		"root": true
+	},
+	"healer_guardian_angel_r1": {
+		"x": -48,
+		"y": -336,
+		"definition": "healer_guardian_angel",
+		"root": true
+	},
+	"healer_silver_wings_r1": {
+		"x": -96,
+		"y": -336,
+		"definition": "healer_silver_wings",
+		"root": true
+	},
+	"healer_long_vigil_r1": {
+		"x": -144,
+		"y": -336,
+		"definition": "healer_long_vigil",
+		"root": true
+	},
+	"healer_healing_wings_r1": {
+		"x": -96,
+		"y": -384,
+		"definition": "healer_healing_wings",
+		"root": true
+	},
+	"healer_patience_r1": {
+		"x": 96,
+		"y": -96,
+		"definition": "healer_patience",
+		"root": true
+	},
+	"healer_shaming_light_r1": {
+		"x": 96,
+		"y": -192,
+		"definition": "healer_shaming_light",
+		"root": true
+	},
+	"healer_purity_r1": {
+		"x": 96,
+		"y": -288,
+		"definition": "healer_purity",
+		"root": true
+	},
+	"healer_martyr_r1": {
+		"x": 0,
+		"y": -336,
+		"definition": "healer_martyr",
+		"root": true
+	},
+	"healer_shield_of_faith_r1": {
+		"x": 48,
+		"y": -336,
+		"definition": "healer_shield_of_faith",
+		"root": true
+	},
+	"healer_judgment_1_r1": {
+		"x": 384,
+		"y": 0,
+		"definition": "healer_judgment_1",
+		"root": true
+	},
+	"healer_zeal_r1": {
+		"x": 336,
+		"y": -48,
+		"definition": "healer_zeal",
+		"root": true
+	},
+	"healer_judgment_2_r1": {
+		"x": 384,
+		"y": -96,
+		"definition": "healer_judgment_2",
+		"root": true
+	},
+	"healer_searing_light_r1": {
+		"x": 336,
+		"y": -144,
+		"definition": "healer_searing_light",
+		"root": true
+	},
+	"healer_judgment_3_r1": {
+		"x": 384,
+		"y": -192,
+		"definition": "healer_judgment_3",
+		"root": true
+	},
+	"healer_righteous_fire_r1": {
+		"x": 336,
+		"y": -240,
+		"definition": "healer_righteous_fire",
+		"root": true
+	},
+	"healer_judgment_4_r1": {
+		"x": 384,
+		"y": -288,
+		"definition": "healer_judgment_4",
+		"root": true
+	},
+	"healer_smite_r1": {
+		"x": 432,
+		"y": -48,
+		"definition": "healer_smite",
+		"root": true
+	},
+	"healer_spreading_light_r1": {
+		"x": 480,
+		"y": -48,
+		"definition": "healer_spreading_light",
+		"root": true
+	},
+	"healer_rebuke_r1": {
+		"x": 528,
+		"y": -48,
+		"definition": "healer_rebuke",
+		"root": true
+	},
+	"healer_grace_r1": {
+		"x": 480,
+		"y": 0,
+		"definition": "healer_grace",
+		"root": true
+	},
+	"healer_hammer_of_justice_r1": {
+		"x": 432,
+		"y": -144,
+		"definition": "healer_hammer_of_justice",
+		"root": true
+	},
+	"healer_heavy_verdict_r1": {
+		"x": 480,
+		"y": -144,
+		"definition": "healer_heavy_verdict",
+		"root": true
+	},
+	"healer_rolling_justice_r1": {
+		"x": 528,
+		"y": -144,
+		"definition": "healer_rolling_justice",
+		"root": true
+	},
+	"healer_day_of_judgment_r1": {
+		"x": 432,
+		"y": -336,
+		"definition": "healer_day_of_judgment",
+		"root": true
+	},
+	"healer_seven_seals_r1": {
+		"x": 480,
+		"y": -336,
+		"definition": "healer_seven_seals",
+		"root": true
+	},
+	"healer_mercy_and_wrath_r1": {
+		"x": 528,
+		"y": -336,
+		"definition": "healer_mercy_and_wrath",
+		"root": true
+	},
+	"healer_bared_sins_r1": {
+		"x": 480,
+		"y": -384,
+		"definition": "healer_bared_sins",
+		"root": true
+	},
+	"healer_no_excuses_r1": {
+		"x": 288,
+		"y": -96,
+		"definition": "healer_no_excuses",
+		"root": true
+	},
+	"healer_stern_words_r1": {
+		"x": 288,
+		"y": -192,
+		"definition": "healer_stern_words",
+		"root": true
+	},
+	"healer_battle_prayer_r1": {
+		"x": 288,
+		"y": -288,
+		"definition": "healer_battle_prayer",
+		"root": true
+	},
+	"healer_final_sentence_r1": {
+		"x": 384,
+		"y": -336,
+		"definition": "healer_final_sentence",
+		"root": true
+	},
+	"healer_inquisitor_r1": {
+		"x": 336,
+		"y": -336,
+		"definition": "healer_inquisitor",
+		"root": true
+	}
+}

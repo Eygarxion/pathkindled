@@ -1,0 +1,8 @@
+newmtl base
+Kd 1 1 1
+map_Kd #skin
+
+newmtl glow
+Ka 1 1 1
+Kd 1 1 1
+map_Kd #skin

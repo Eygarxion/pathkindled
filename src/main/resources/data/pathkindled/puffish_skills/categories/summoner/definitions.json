@@ -1,0 +1,1793 @@
+{
+	"summoner_first_bond": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.first_bond"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.first_bond.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/first_bond.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_deep_well": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.deep_well"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.deep_well.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/deep_well.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_firm_will": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.firm_will"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.firm_will.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/firm_will.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_spirit_calling_1": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.spirit_calling_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.spirit_calling_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/spirit_calling_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_trailblazer": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.trailblazer"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.trailblazer.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/trailblazer.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_spirit_calling_2": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.spirit_calling_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.spirit_calling_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/spirit_calling_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_spirit_feast": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.spirit_feast"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.spirit_feast.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/spirit_feast.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_spirit_calling_3": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.spirit_calling_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.spirit_calling_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/spirit_calling_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_echoing_call": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.echoing_call"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.echoing_call.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/echoing_call.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_spirit_calling_4": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.spirit_calling_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.spirit_calling_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/spirit_calling_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_call_wolf": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.call_wolf"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.call_wolf.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/call_wolf.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_thick_pelt": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.thick_pelt"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.thick_pelt.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/thick_pelt.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_sharp_fangs": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.sharp_fangs"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.sharp_fangs.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/sharp_fangs.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_hunting_howl": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.hunting_howl"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.hunting_howl.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/hunting_howl.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_long_hunt": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.long_hunt"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.long_hunt.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/long_hunt.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_chill_of_the_wild": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.chill_of_the_wild"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.chill_of_the_wild.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/chill_of_the_wild.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_one_with_the_pack": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.one_with_the_pack"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.one_with_the_pack.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/one_with_the_pack.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_great_bear": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.great_bear"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.great_bear.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/great_bear.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_ancient_oath": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.ancient_oath"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.ancient_oath.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/ancient_oath.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_stone_hide": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.stone_hide"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.stone_hide.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/stone_hide.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_mountains_wrath": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.mountains_wrath"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.mountains_wrath.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/mountains_wrath.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_pack_hunter": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.pack_hunter"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.pack_hunter.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/pack_hunter.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_watchful_pack": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.watchful_pack"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.watchful_pack.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/watchful_pack.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_life_bond": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.life_bond"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.life_bond.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/life_bond.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_alpha": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.alpha"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.alpha.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/alpha.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_wild_heart": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.wild_heart"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.wild_heart.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/wild_heart.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_curse_1": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.curse_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.curse_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/curse_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_ill_omen": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.ill_omen"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.ill_omen.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/ill_omen.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_curse_2": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.curse_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.curse_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/curse_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_evil_eye": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.evil_eye"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.evil_eye.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/evil_eye.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_curse_3": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.curse_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.curse_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/curse_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:resource_regeneration",
+					"value": 0.03,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_soul_sip": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.soul_sip"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.soul_sip.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/soul_sip.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_curse_4": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.curse_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.curse_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/curse_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_curse_bolt": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.curse_bolt"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.curse_bolt.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/curse_bolt.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_lingering_curse": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.lingering_curse"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.lingering_curse.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/lingering_curse.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_hungry_curse": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.hungry_curse"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.hungry_curse.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/hungry_curse.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_enfeeble": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.enfeeble"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.enfeeble.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/enfeeble.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_spreading_dread": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.spreading_dread"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.spreading_dread.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/spreading_dread.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_cracked_shell": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.cracked_shell"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.cracked_shell.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/cracked_shell.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_grasping_shades": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.grasping_shades"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.grasping_shades.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/grasping_shades.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_abyss": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.abyss"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.abyss.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/abyss.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_yawning_dark": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.yawning_dark"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.yawning_dark.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/yawning_dark.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_endless_night": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.endless_night"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.endless_night.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/endless_night.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_rotting_depths": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.rotting_depths"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.rotting_depths.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/rotting_depths.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_feeding_rot": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.feeding_rot"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.feeding_rot.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/feeding_rot.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_prey_on_weakness": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.prey_on_weakness"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.prey_on_weakness.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/prey_on_weakness.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_dark_harvest": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.dark_harvest"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.dark_harvest.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/dark_harvest.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_plague_bearer": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.plague_bearer"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.plague_bearer.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/plague_bearer.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_hex": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.hex"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.hex.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/hex.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_necromancer_1": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.necromancer_1"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.necromancer_1.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/necromancer_1.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_grave_rot": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.grave_rot"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.grave_rot.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/grave_rot.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_necromancer_2": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.necromancer_2"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.necromancer_2.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/necromancer_2.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:spell_power",
+					"value": 0.02,
+					"operation": "add_multiplied_total"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_dark_ritual": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.dark_ritual"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.dark_ritual.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/dark_ritual.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_necromancer_3": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.necromancer_3"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.necromancer_3.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/necromancer_3.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:magic_resistance",
+					"value": 1,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_gravekeepers_due": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.gravekeepers_due"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.gravekeepers_due.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/gravekeepers_due.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_necromancer_4": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.necromancer_4"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.necromancer_4.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/necromancer_4.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "pathkindled:max_resource",
+					"value": 6,
+					"operation": "add_value"
+				}
+			}
+		],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_raise_archer": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.raise_archer"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.raise_archer.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/raise_archer.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_hardened_bones": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.hardened_bones"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.hardened_bones.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/hardened_bones.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_grave_chill": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.grave_chill"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.grave_chill.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/grave_chill.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_bone_spikes": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.bone_spikes"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.bone_spikes.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/bone_spikes.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_field_of_bones": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.field_of_bones"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.field_of_bones.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/field_of_bones.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_splintered_bones": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.splintered_bones"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.splintered_bones.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/splintered_bones.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_army_of_the_dead": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.army_of_the_dead"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.army_of_the_dead.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/army_of_the_dead.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_open_graves": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.open_graves"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.open_graves.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/open_graves.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_restless_dead": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.restless_dead"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.restless_dead.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/restless_dead.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_iron_coffins": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.iron_coffins"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.iron_coffins.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/iron_coffins.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_cold_presence": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.cold_presence"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.cold_presence.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/cold_presence.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_bone_wall": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.bone_wall"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.bone_wall.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/bone_wall.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_ribcage": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.ribcage"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.ribcage.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/ribcage.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_marrow": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.marrow"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.marrow.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/marrow.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_lord_of_the_dead": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.lord_of_the_dead"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.lord_of_the_dead.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/lord_of_the_dead.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	},
+	"summoner_reaper": {
+		"title": {
+			"translate": "skill.pathkindled.summoner.reaper"
+		},
+		"description": {
+			"translate": "skill.pathkindled.summoner.reaper.description"
+		},
+		"icon": {
+			"type": "texture",
+			"data": {
+				"texture": "pathkindled:textures/gui/skills/summoner/reaper.png"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"rewards": [],
+		"cost": 0,
+		"required_spent_points": 1000000
+	}
+}

@@ -1,0 +1,109 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "pathkindled:item/dawnbringer"
+  },
+  "base": {
+    "loader": "neoforge:obj",
+    "model": "pathkindled:models/item/weapon/dawnbringer_casting.obj",
+    "flip_v": false,
+    "automatic_culling": false,
+    "shade_quads": true,
+    "emissive_ambient": true,
+    "textures": {
+      "skin": "pathkindled:item/weapon/dawnbringer",
+      "particle": "pathkindled:item/weapon/dawnbringer"
+    },
+    "display": {
+      "thirdperson_righthand": {
+        "rotation": [
+          36,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          -2,
+          1.8
+        ],
+        "scale": [
+          0.84,
+          0.84,
+          0.84
+        ]
+      },
+      "thirdperson_lefthand": {
+        "rotation": [
+          36,
+          0,
+          0
+        ],
+        "translation": [
+          0,
+          -2,
+          1.8
+        ],
+        "scale": [
+          0.84,
+          0.84,
+          0.84
+        ]
+      },
+      "firstperson_righthand": {
+        "rotation": [
+          -10,
+          0,
+          5
+        ],
+        "translation": [
+          1.13,
+          0.6,
+          0.3
+        ],
+        "scale": [
+          0.56,
+          0.56,
+          0.56
+        ]
+      },
+      "firstperson_lefthand": {
+        "rotation": [
+          -10,
+          0,
+          -5
+        ],
+        "translation": [
+          1.13,
+          0.6,
+          0.3
+        ],
+        "scale": [
+          0.56,
+          0.56,
+          0.56
+        ]
+      }
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/dawnbringer"
+      }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/dawnbringer"
+      }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+      "textures": {
+        "layer0": "pathkindled:item/dawnbringer"
+      }
+    }
+  }
+}

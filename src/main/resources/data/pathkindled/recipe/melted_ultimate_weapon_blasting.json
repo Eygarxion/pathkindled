@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "tag": "pathkindled:ultimate_weapons"
+  },
+  "result": {
+    "id": "undying_crown:mote_of_ash"
+  },
+  "experience": 0.0,
+  "cookingtime": 200
+}

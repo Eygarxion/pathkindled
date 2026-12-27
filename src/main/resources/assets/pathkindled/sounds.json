@@ -1,0 +1,1811 @@
+{
+ "fx.abyss": {
+  "subtitle": "skill.pathkindled.summoner.abyss",
+  "sounds": [
+   "pathkindled:fx/abyss"
+  ]
+ },
+ "fx.abyss_pull": {
+  "subtitle": "skill.pathkindled.summoner.abyss",
+  "sounds": [
+   "pathkindled:fx/abyss_pull"
+  ]
+ },
+ "fx.angel_called": {
+  "subtitle": "skill.pathkindled.healer.guardian_angel",
+  "sounds": [
+   "pathkindled:fx/angel_called"
+  ]
+ },
+ "fx.angel_falls": {
+  "subtitle": "skill.pathkindled.healer.guardian_angel",
+  "sounds": [
+   "pathkindled:fx/angel_falls"
+  ]
+ },
+ "fx.angel_leaves": {
+  "subtitle": "skill.pathkindled.healer.guardian_angel",
+  "sounds": [
+   "pathkindled:fx/angel_leaves"
+  ]
+ },
+ "fx.angel_wings": {
+  "subtitle": "skill.pathkindled.healer.guardian_angel",
+  "sounds": [
+   "pathkindled:fx/angel_wings"
+  ]
+ },
+ "fx.arcane_burst": {
+  "subtitle": "ability.pathkindled.arcane_burst",
+  "sounds": [
+   "pathkindled:fx/arcane_burst"
+  ]
+ },
+ "fx.arcane_gather": {
+  "subtitle": "ability.pathkindled.arcane_burst",
+  "sounds": [
+   "pathkindled:fx/arcane_gather"
+  ]
+ },
+ "fx.arcane_hit": {
+  "subtitle": "item.pathkindled.iron_spell_staff",
+  "sounds": [
+   "pathkindled:fx/arcane_hit_1",
+   "pathkindled:fx/arcane_hit_2"
+  ]
+ },
+ "fx.army_called": {
+  "subtitle": "skill.pathkindled.summoner.army_of_the_dead",
+  "sounds": [
+   "pathkindled:fx/army_called"
+  ]
+ },
+ "fx.arrow_rain": {
+  "subtitle": "skill.pathkindled.archer.arrow_rain",
+  "sounds": [
+   "pathkindled:fx/arrow_rain"
+  ]
+ },
+ "fx.arrow_rain_shot": {
+  "subtitle": "skill.pathkindled.archer.arrow_rain",
+  "sounds": [
+   "pathkindled:fx/arrow_rain_shot"
+  ]
+ },
+ "fx.axe_hit": {
+  "subtitle": "ability.pathkindled.axe_throw",
+  "sounds": [
+   "pathkindled:fx/axe_hit"
+  ]
+ },
+ "fx.axe_returns": {
+  "subtitle": "ability.pathkindled.axe_throw",
+  "sounds": [
+   "pathkindled:fx/axe_returns"
+  ]
+ },
+ "fx.axe_throw": {
+  "subtitle": "ability.pathkindled.axe_throw",
+  "sounds": [
+   "pathkindled:fx/axe_throw"
+  ]
+ },
+ "fx.banner_planted": {
+  "subtitle": "skill.pathkindled.warrior.warlords_onslaught",
+  "sounds": [
+   "pathkindled:fx/banner_planted"
+  ]
+ },
+ "fx.bastion_called": {
+  "subtitle": "skill.pathkindled.warrior.last_bastion",
+  "sounds": [
+   "pathkindled:fx/bastion_called"
+  ]
+ },
+ "fx.bear_called": {
+  "subtitle": "skill.pathkindled.summoner.great_bear",
+  "sounds": [
+   "pathkindled:fx/bear_called"
+  ]
+ },
+ "fx.bear_rises": {
+  "subtitle": "skill.pathkindled.summoner.great_bear",
+  "sounds": [
+   "pathkindled:fx/bear_rises"
+  ]
+ },
+ "fx.bell_tolls": {
+  "subtitle": "subtitles.pathkindled.bell_tolls",
+  "sounds": [
+   "pathkindled:fx/bell_tolls"
+  ]
+ },
+ "fx.blade_strike": {
+  "subtitle": "ability.pathkindled.blade_volley",
+  "sounds": [
+   "pathkindled:fx/blade_strike_1",
+   "pathkindled:fx/blade_strike_2"
+  ]
+ },
+ "fx.blade_waltz": {
+  "subtitle": "skill.pathkindled.assassin.blade_waltz",
+  "sounds": [
+   "pathkindled:fx/blade_waltz"
+  ]
+ },
+ "fx.blast": {
+  "subtitle": "ability.pathkindled.blasting_bolt",
+  "sounds": [
+   "pathkindled:fx/blast"
+  ]
+ },
+ "fx.blasting_shot": {
+  "subtitle": "ability.pathkindled.blasting_bolt",
+  "sounds": [
+   "pathkindled:fx/blasting_shot"
+  ]
+ },
+ "fx.blizzard": {
+  "subtitle": "skill.pathkindled.mage.blizzard",
+  "sounds": [
+   "pathkindled:fx/blizzard"
+  ]
+ },
+ "fx.blood_cleave": {
+  "subtitle": "skill.pathkindled.barbarian.blood_cleave",
+  "sounds": [
+   "pathkindled:fx/blood_cleave"
+  ]
+ },
+ "fx.blood_hit": {
+  "subtitle": "skill.pathkindled.barbarian.blood_cleave",
+  "sounds": [
+   "pathkindled:fx/blood_hit"
+  ]
+ },
+ "fx.blood_oath": {
+  "subtitle": "skill.pathkindled.barbarian.blood_oath",
+  "sounds": [
+   "pathkindled:fx/blood_oath"
+  ]
+ },
+ "fx.blood_price": {
+  "subtitle": "subtitles.pathkindled.blood_price",
+  "sounds": [
+   "pathkindled:fx/blood_price"
+  ]
+ },
+ "fx.bone_bite": {
+  "subtitle": "skill.pathkindled.summoner.bone_spikes",
+  "sounds": [
+   "pathkindled:fx/bone_bite_1",
+   "pathkindled:fx/bone_bite_2"
+  ]
+ },
+ "fx.bone_spikes": {
+  "subtitle": "skill.pathkindled.summoner.bone_spikes",
+  "sounds": [
+   "pathkindled:fx/bone_spikes"
+  ]
+ },
+ "fx.bone_wall": {
+  "subtitle": "skill.pathkindled.summoner.bone_wall",
+  "sounds": [
+   "pathkindled:fx/bone_wall"
+  ]
+ },
+ "fx.book_cast": {
+  "subtitle": "item.pathkindled.iron_spell_book",
+  "sounds": [
+   "pathkindled:fx/book_cast_1",
+   "pathkindled:fx/book_cast_2"
+  ]
+ },
+ "fx.brand_answers": {
+  "subtitle": "subtitles.pathkindled.brand_answers",
+  "sounds": [
+   "pathkindled:fx/brand_answers_1",
+   "pathkindled:fx/brand_answers_2",
+   "pathkindled:fx/brand_answers_3"
+  ]
+ },
+ "fx.breath_spent": {
+  "subtitle": "skill.pathkindled.archer.hold_breath",
+  "sounds": [
+   "pathkindled:fx/breath_spent"
+  ]
+ },
+ "fx.cataclysm": {
+  "subtitle": "skill.pathkindled.barbarian.cataclysm",
+  "sounds": [
+   "pathkindled:fx/cataclysm"
+  ]
+ },
+ "fx.cataclysm_land": {
+  "subtitle": "skill.pathkindled.barbarian.cataclysm",
+  "sounds": [
+   "pathkindled:fx/cataclysm_land"
+  ]
+ },
+ "fx.chain_arc": {
+  "subtitle": "skill.pathkindled.mage.chain_lightning",
+  "sounds": [
+   "pathkindled:fx/chain_arc"
+  ]
+ },
+ "fx.circle_of_light": {
+  "subtitle": "skill.pathkindled.healer.circle_of_light",
+  "sounds": [
+   "pathkindled:fx/circle_of_light"
+  ]
+ },
+ "fx.circle_touch": {
+  "subtitle": "skill.pathkindled.healer.circle_of_light",
+  "sounds": [
+   "pathkindled:fx/circle_touch"
+  ]
+ },
+ "fx.crescent_cut": {
+  "subtitle": "ability.pathkindled.crescent_cut",
+  "sounds": [
+   "pathkindled:fx/crescent_cut"
+  ]
+ },
+ "fx.crescent_hit": {
+  "subtitle": "ability.pathkindled.crescent_cut",
+  "sounds": [
+   "pathkindled:fx/crescent_hit_1",
+   "pathkindled:fx/crescent_hit_2"
+  ]
+ },
+ "fx.crimson_harvest": {
+  "subtitle": "skill.pathkindled.barbarian.crimson_harvest",
+  "sounds": [
+   "pathkindled:fx/crimson_harvest"
+  ]
+ },
+ "fx.crown_falls": {
+  "subtitle": "ability.pathkindled.fall_of_the_crown",
+  "sounds": [
+   "pathkindled:fx/crown_falls"
+  ]
+ },
+ "fx.curse_breaks": {
+  "subtitle": "skill.pathkindled.summoner.curse_bolt",
+  "sounds": [
+   "pathkindled:fx/curse_breaks"
+  ]
+ },
+ "fx.curse_gathers": {
+  "subtitle": "skill.pathkindled.summoner.curse_bolt",
+  "sounds": [
+   "pathkindled:fx/curse_gathers"
+  ]
+ },
+ "fx.curse_leaps": {
+  "subtitle": "skill.pathkindled.summoner.dark_harvest",
+  "sounds": [
+   "pathkindled:fx/curse_leaps"
+  ]
+ },
+ "fx.cut": {
+  "subtitle": "skill.pathkindled.assassin.thousand_cuts",
+  "sounds": [
+   "pathkindled:fx/cut"
+  ]
+ },
+ "fx.cuts_lost": {
+  "subtitle": "skill.pathkindled.assassin.thousand_cuts",
+  "sounds": [
+   "pathkindled:fx/cuts_lost"
+  ]
+ },
+ "fx.dark_gathers": {
+  "subtitle": "skill.pathkindled.summoner.abyss",
+  "sounds": [
+   "pathkindled:fx/dark_gathers"
+  ]
+ },
+ "fx.dawn_hit": {
+  "subtitle": "item.pathkindled.iron_holy_staff",
+  "sounds": [
+   "pathkindled:fx/dawn_hit_1",
+   "pathkindled:fx/dawn_hit_2"
+  ]
+ },
+ "fx.dawn_rises": {
+  "subtitle": "ability.pathkindled.daybreak",
+  "sounds": [
+   "pathkindled:fx/dawn_rises"
+  ]
+ },
+ "fx.deadeye_aim": {
+  "subtitle": "skill.pathkindled.archer.deadeye",
+  "sounds": [
+   "pathkindled:fx/deadeye_aim"
+  ]
+ },
+ "fx.deadeye_drawn": {
+  "subtitle": "skill.pathkindled.archer.deadeye",
+  "sounds": [
+   "pathkindled:fx/deadeye_drawn"
+  ]
+ },
+ "fx.deadeye_hit": {
+  "subtitle": "skill.pathkindled.archer.deadeye",
+  "sounds": [
+   "pathkindled:fx/deadeye_hit"
+  ]
+ },
+ "fx.decree": {
+  "subtitle": "subtitles.pathkindled.decree",
+  "sounds": [
+   "pathkindled:fx/decree"
+  ]
+ },
+ "fx.demons_wrath": {
+  "subtitle": "power.pathkindled.demons_wrath",
+  "sounds": [
+   "pathkindled:fx/demons_wrath"
+  ]
+ },
+ "fx.dusted": {
+  "subtitle": "power.pathkindled.fairy_dust",
+  "sounds": [
+   "pathkindled:fx/dusted"
+  ]
+ },
+ "fx.earthshake": {
+  "subtitle": "power.pathkindled.earthshake",
+  "sounds": [
+   "pathkindled:fx/earthshake"
+  ]
+ },
+ "fx.earthshaker": {
+  "subtitle": "skill.pathkindled.warrior.earthshaker",
+  "sounds": [
+   "pathkindled:fx/earthshaker"
+  ]
+ },
+ "fx.earthshaker_land": {
+  "subtitle": "skill.pathkindled.warrior.earthshaker",
+  "sounds": [
+   "pathkindled:fx/earthshaker_land"
+  ]
+ },
+ "fx.echoing_call": {
+  "subtitle": "skill.pathkindled.summoner.echoing_call",
+  "sounds": [
+   "pathkindled:fx/echoing_call"
+  ]
+ },
+ "fx.enfeeble": {
+  "subtitle": "skill.pathkindled.summoner.enfeeble",
+  "sounds": [
+   "pathkindled:fx/enfeeble"
+  ]
+ },
+ "fx.enfeebled": {
+  "subtitle": "skill.pathkindled.summoner.enfeeble",
+  "sounds": [
+   "pathkindled:fx/enfeebled"
+  ]
+ },
+ "fx.executioner": {
+  "subtitle": "ability.pathkindled.executioner",
+  "sounds": [
+   "pathkindled:fx/executioner"
+  ]
+ },
+ "fx.executioner_hit": {
+  "subtitle": "ability.pathkindled.executioner",
+  "sounds": [
+   "pathkindled:fx/executioner_hit_1",
+   "pathkindled:fx/executioner_hit_2"
+  ]
+ },
+ "fx.fairy_dust": {
+  "subtitle": "power.pathkindled.fairy_dust",
+  "sounds": [
+   "pathkindled:fx/fairy_dust"
+  ]
+ },
+ "fx.fan_loose": {
+  "subtitle": "skill.pathkindled.assassin.fan_of_blades",
+  "sounds": [
+   "pathkindled:fx/fan_loose"
+  ]
+ },
+ "fx.fan_shot": {
+  "subtitle": "ability.pathkindled.fan_shot",
+  "sounds": [
+   "pathkindled:fx/fan_shot"
+  ]
+ },
+ "fx.fan_spread": {
+  "subtitle": "skill.pathkindled.assassin.fan_of_blades",
+  "sounds": [
+   "pathkindled:fx/fan_spread"
+  ]
+ },
+ "fx.far_shot": {
+  "subtitle": "ability.pathkindled.far_shot",
+  "sounds": [
+   "pathkindled:fx/far_shot"
+  ]
+ },
+ "fx.far_shot_hit": {
+  "subtitle": "ability.pathkindled.far_shot",
+  "sounds": [
+   "pathkindled:fx/far_shot_hit_1",
+   "pathkindled:fx/far_shot_hit_2"
+  ]
+ },
+ "fx.fireball_burst": {
+  "subtitle": "skill.pathkindled.mage.fireball",
+  "sounds": [
+   "pathkindled:fx/fireball_burst"
+  ]
+ },
+ "fx.fireball_form": {
+  "subtitle": "skill.pathkindled.mage.fireball",
+  "sounds": [
+   "pathkindled:fx/fireball_form"
+  ]
+ },
+ "fx.fist_flies": {
+  "subtitle": "ability.pathkindled.rushing_fist",
+  "sounds": [
+   "pathkindled:fx/fist_flies"
+  ]
+ },
+ "fx.fist_hit": {
+  "subtitle": "ability.pathkindled.rushing_fist",
+  "sounds": [
+   "pathkindled:fx/fist_hit_1",
+   "pathkindled:fx/fist_hit_2"
+  ]
+ },
+ "fx.flame_wave": {
+  "subtitle": "skill.pathkindled.mage.flame_wave",
+  "sounds": [
+   "pathkindled:fx/flame_wave"
+  ]
+ },
+ "fx.forge_eruption": {
+  "subtitle": "ability.pathkindled.eruption",
+  "sounds": [
+   "pathkindled:fx/forge_eruption"
+  ]
+ },
+ "fx.frenzy_claw": {
+  "subtitle": "skill.pathkindled.barbarian.frenzy",
+  "sounds": [
+   "pathkindled:fx/frenzy_claw"
+  ]
+ },
+ "fx.frenzy_hit": {
+  "subtitle": "skill.pathkindled.barbarian.frenzy",
+  "sounds": [
+   "pathkindled:fx/frenzy_hit_1",
+   "pathkindled:fx/frenzy_hit_2"
+  ]
+ },
+ "fx.frost_gathers": {
+  "subtitle": "skill.pathkindled.mage.blizzard",
+  "sounds": [
+   "pathkindled:fx/frost_gathers"
+  ]
+ },
+ "fx.frost_hold": {
+  "subtitle": "skill.pathkindled.mage.frost_nova",
+  "sounds": [
+   "pathkindled:fx/frost_hold"
+  ]
+ },
+ "fx.frost_lance_break": {
+  "subtitle": "skill.pathkindled.mage.frost_lance",
+  "sounds": [
+   "pathkindled:fx/frost_lance_break"
+  ]
+ },
+ "fx.frost_lance_form": {
+  "subtitle": "skill.pathkindled.mage.frost_lance",
+  "sounds": [
+   "pathkindled:fx/frost_lance_form"
+  ]
+ },
+ "fx.frost_nova": {
+  "subtitle": "skill.pathkindled.mage.frost_nova",
+  "sounds": [
+   "pathkindled:fx/frost_nova"
+  ]
+ },
+ "fx.gale_arrows": {
+  "subtitle": "skill.pathkindled.archer.gale_arrows",
+  "sounds": [
+   "pathkindled:fx/gale_arrows"
+  ]
+ },
+ "fx.gate_stands": {
+  "subtitle": "ability.pathkindled.the_gate_stands",
+  "sounds": [
+   "pathkindled:fx/gate_stands"
+  ]
+ },
+ "fx.glyph_hit": {
+  "subtitle": "item.pathkindled.iron_spell_book",
+  "sounds": [
+   "pathkindled:fx/glyph_hit_1",
+   "pathkindled:fx/glyph_hit_2"
+  ]
+ },
+ "fx.grave_called": {
+  "subtitle": "skill.pathkindled.summoner.raise_archer",
+  "sounds": [
+   "pathkindled:fx/grave_called"
+  ]
+ },
+ "fx.grave_opens_archer": {
+  "subtitle": "skill.pathkindled.summoner.raise_archer",
+  "sounds": [
+   "pathkindled:fx/grave_opens_archer"
+  ]
+ },
+ "fx.grave_opens_ghoul": {
+  "subtitle": "skill.pathkindled.summoner.army_of_the_dead",
+  "sounds": [
+   "pathkindled:fx/grave_opens_ghoul"
+  ]
+ },
+ "fx.grave_opens_guard": {
+  "subtitle": "skill.pathkindled.summoner.army_of_the_dead",
+  "sounds": [
+   "pathkindled:fx/grave_opens_guard"
+  ]
+ },
+ "fx.great_sweep": {
+  "subtitle": "ability.pathkindled.great_sweep",
+  "sounds": [
+   "pathkindled:fx/great_sweep"
+  ]
+ },
+ "fx.ground_rupture": {
+  "subtitle": "skill.pathkindled.barbarian.ground_rupture",
+  "sounds": [
+   "pathkindled:fx/ground_rupture"
+  ]
+ },
+ "fx.ground_slam": {
+  "subtitle": "ability.pathkindled.ground_slam",
+  "sounds": [
+   "pathkindled:fx/ground_slam"
+  ]
+ },
+ "fx.hammer_forms": {
+  "subtitle": "skill.pathkindled.healer.hammer_of_justice",
+  "sounds": [
+   "pathkindled:fx/hammer_forms"
+  ]
+ },
+ "fx.hammer_strike": {
+  "subtitle": "skill.pathkindled.healer.hammer_of_justice",
+  "sounds": [
+   "pathkindled:fx/hammer_strike"
+  ]
+ },
+ "fx.harvest_hit": {
+  "subtitle": "skill.pathkindled.barbarian.crimson_harvest",
+  "sounds": [
+   "pathkindled:fx/harvest_hit_1",
+   "pathkindled:fx/harvest_hit_2"
+  ]
+ },
+ "fx.heal_bloom": {
+  "subtitle": "skill.pathkindled.healer.healing_touch",
+  "sounds": [
+   "pathkindled:fx/heal_bloom"
+  ]
+ },
+ "fx.heal_spark": {
+  "subtitle": "skill.pathkindled.healer.healing_touch",
+  "sounds": [
+   "pathkindled:fx/heal_spark"
+  ]
+ },
+ "fx.heaven_thrust": {
+  "subtitle": "subtitles.pathkindled.heaven_thrust",
+  "sounds": [
+   "pathkindled:fx/heaven_thrust_1",
+   "pathkindled:fx/heaven_thrust_2",
+   "pathkindled:fx/heaven_thrust_3"
+  ]
+ },
+ "fx.helper_ghoul_strikes": {
+  "subtitle": "entity.pathkindled.ghoul",
+  "sounds": [
+   "pathkindled:fx/helper_ghoul_strikes_1",
+   "pathkindled:fx/helper_ghoul_strikes_2"
+  ]
+ },
+ "fx.helper_goes_dead": {
+  "subtitle": "skill.pathkindled.summoner.raise_archer",
+  "sounds": [
+   "pathkindled:fx/helper_goes_dead"
+  ]
+ },
+ "fx.helper_goes_spirit": {
+  "subtitle": "skill.pathkindled.summoner.call_wolf",
+  "sounds": [
+   "pathkindled:fx/helper_goes_spirit"
+  ]
+ },
+ "fx.helper_grave_guard_shove": {
+  "subtitle": "entity.pathkindled.grave_guard",
+  "sounds": [
+   "pathkindled:fx/helper_grave_guard_shove"
+  ]
+ },
+ "fx.helper_grave_guard_strikes": {
+  "subtitle": "entity.pathkindled.grave_guard",
+  "sounds": [
+   "pathkindled:fx/helper_grave_guard_strikes"
+  ]
+ },
+ "fx.helper_grave_guard_taunt": {
+  "subtitle": "entity.pathkindled.grave_guard",
+  "sounds": [
+   "pathkindled:fx/helper_grave_guard_taunt"
+  ]
+ },
+ "fx.helper_hits_bone_archer": {
+  "subtitle": "entity.pathkindled.bone_archer",
+  "sounds": [
+   "pathkindled:fx/helper_hits_bone_archer_1",
+   "pathkindled:fx/helper_hits_bone_archer_2"
+  ]
+ },
+ "fx.helper_hits_ghoul": {
+  "subtitle": "entity.pathkindled.ghoul",
+  "sounds": [
+   "pathkindled:fx/helper_hits_ghoul_1",
+   "pathkindled:fx/helper_hits_ghoul_2"
+  ]
+ },
+ "fx.helper_hits_grave_guard": {
+  "subtitle": "entity.pathkindled.grave_guard",
+  "sounds": [
+   "pathkindled:fx/helper_hits_grave_guard_1",
+   "pathkindled:fx/helper_hits_grave_guard_2"
+  ]
+ },
+ "fx.helper_hits_spirit_bear": {
+  "subtitle": "entity.pathkindled.spirit_bear",
+  "sounds": [
+   "pathkindled:fx/helper_hits_spirit_bear_1",
+   "pathkindled:fx/helper_hits_spirit_bear_2"
+  ]
+ },
+ "fx.helper_hits_spirit_wolf": {
+  "subtitle": "entity.pathkindled.spirit_wolf",
+  "sounds": [
+   "pathkindled:fx/helper_hits_spirit_wolf_1",
+   "pathkindled:fx/helper_hits_spirit_wolf_2"
+  ]
+ },
+ "fx.helper_loose": {
+  "subtitle": "entity.pathkindled.bone_archer",
+  "sounds": [
+   "pathkindled:fx/helper_loose"
+  ]
+ },
+ "fx.helper_spirit_bear_slam": {
+  "subtitle": "entity.pathkindled.spirit_bear",
+  "sounds": [
+   "pathkindled:fx/helper_spirit_bear_slam"
+  ]
+ },
+ "fx.helper_spirit_bear_strikes": {
+  "subtitle": "entity.pathkindled.spirit_bear",
+  "sounds": [
+   "pathkindled:fx/helper_spirit_bear_strikes_1",
+   "pathkindled:fx/helper_spirit_bear_strikes_2"
+  ]
+ },
+ "fx.helper_spirit_wolf_howl": {
+  "subtitle": "entity.pathkindled.spirit_wolf",
+  "sounds": [
+   "pathkindled:fx/helper_spirit_wolf_howl"
+  ]
+ },
+ "fx.helper_spirit_wolf_strikes": {
+  "subtitle": "entity.pathkindled.spirit_wolf",
+  "sounds": [
+   "pathkindled:fx/helper_spirit_wolf_strikes_1",
+   "pathkindled:fx/helper_spirit_wolf_strikes_2"
+  ]
+ },
+ "fx.hidden": {
+  "subtitle": "skill.pathkindled.assassin.smoke_bomb",
+  "sounds": [
+   "pathkindled:fx/hidden"
+  ]
+ },
+ "fx.hold_breath": {
+  "subtitle": "skill.pathkindled.archer.hold_breath",
+  "sounds": [
+   "pathkindled:fx/hold_breath"
+  ]
+ },
+ "fx.holy_cast": {
+  "subtitle": "item.pathkindled.iron_holy_staff",
+  "sounds": [
+   "pathkindled:fx/holy_cast_1",
+   "pathkindled:fx/holy_cast_2"
+  ]
+ },
+ "fx.holy_ward": {
+  "subtitle": "skill.pathkindled.healer.holy_ward",
+  "sounds": [
+   "pathkindled:fx/holy_ward"
+  ]
+ },
+ "fx.hunted_mark": {
+  "subtitle": "skill.pathkindled.summoner.hunting_howl",
+  "sounds": [
+   "pathkindled:fx/hunted_mark"
+  ]
+ },
+ "fx.hunters_mark": {
+  "subtitle": "skill.pathkindled.archer.hunters_mark",
+  "sounds": [
+   "pathkindled:fx/hunters_mark"
+  ]
+ },
+ "fx.hunting_howl": {
+  "subtitle": "skill.pathkindled.summoner.hunting_howl",
+  "sounds": [
+   "pathkindled:fx/hunting_howl"
+  ]
+ },
+ "fx.hunting_howl_answer": {
+  "subtitle": "skill.pathkindled.summoner.hunting_howl",
+  "sounds": [
+   "pathkindled:fx/hunting_howl_answer"
+  ]
+ },
+ "fx.ice_breaks": {
+  "subtitle": "skill.pathkindled.mage.ice_barrier",
+  "sounds": [
+   "pathkindled:fx/ice_breaks"
+  ]
+ },
+ "fx.impale_hit": {
+  "subtitle": "ability.pathkindled.impale",
+  "sounds": [
+   "pathkindled:fx/impale_hit_1",
+   "pathkindled:fx/impale_hit_2"
+  ]
+ },
+ "fx.impale_thrust": {
+  "subtitle": "ability.pathkindled.impale",
+  "sounds": [
+   "pathkindled:fx/impale_thrust"
+  ]
+ },
+ "fx.iron_stance": {
+  "subtitle": "skill.pathkindled.warrior.iron_stance",
+  "sounds": [
+   "pathkindled:fx/iron_stance"
+  ]
+ },
+ "fx.jade_skin": {
+  "subtitle": "subtitles.pathkindled.jade_skin",
+  "sounds": [
+   "pathkindled:fx/jade_skin"
+  ]
+ },
+ "fx.judgment_call": {
+  "subtitle": "skill.pathkindled.healer.day_of_judgment",
+  "sounds": [
+   "pathkindled:fx/judgment_call"
+  ]
+ },
+ "fx.judgment_hit": {
+  "subtitle": "skill.pathkindled.healer.day_of_judgment",
+  "sounds": [
+   "pathkindled:fx/judgment_hit_1",
+   "pathkindled:fx/judgment_hit_2"
+  ]
+ },
+ "fx.judgment_ray": {
+  "subtitle": "skill.pathkindled.healer.day_of_judgment",
+  "sounds": [
+   "pathkindled:fx/judgment_ray"
+  ]
+ },
+ "fx.king_rises": {
+  "subtitle": "ability.pathkindled.kings_tribute",
+  "sounds": [
+   "pathkindled:fx/king_rises"
+  ]
+ },
+ "fx.kunai_hit": {
+  "subtitle": "skill.pathkindled.assassin.venom_dart",
+  "sounds": [
+   "pathkindled:fx/kunai_hit"
+  ]
+ },
+ "fx.kunai_ready": {
+  "subtitle": "skill.pathkindled.assassin.venom_dart",
+  "sounds": [
+   "pathkindled:fx/kunai_ready"
+  ]
+ },
+ "fx.last_bastion": {
+  "subtitle": "skill.pathkindled.warrior.last_bastion",
+  "sounds": [
+   "pathkindled:fx/last_bastion"
+  ]
+ },
+ "fx.light_gathers": {
+  "subtitle": "skill.pathkindled.healer.circle_of_light",
+  "sounds": [
+   "pathkindled:fx/light_gathers"
+  ]
+ },
+ "fx.lightning_step": {
+  "subtitle": "skill.pathkindled.mage.lightning_step",
+  "sounds": [
+   "pathkindled:fx/lightning_step"
+  ]
+ },
+ "fx.lotus_bloom": {
+  "subtitle": "skill.pathkindled.assassin.death_lotus",
+  "sounds": [
+   "pathkindled:fx/lotus_bloom"
+  ]
+ },
+ "fx.lotus_dagger": {
+  "subtitle": "skill.pathkindled.assassin.death_lotus",
+  "sounds": [
+   "pathkindled:fx/lotus_dagger_1",
+   "pathkindled:fx/lotus_dagger_2"
+  ]
+ },
+ "fx.lotus_hit": {
+  "subtitle": "skill.pathkindled.assassin.death_lotus",
+  "sounds": [
+   "pathkindled:fx/lotus_hit_1",
+   "pathkindled:fx/lotus_hit_2",
+   "pathkindled:fx/lotus_hit_3"
+  ]
+ },
+ "fx.lunge": {
+  "subtitle": "skill.pathkindled.warrior.lunge",
+  "sounds": [
+   "pathkindled:fx/lunge"
+  ]
+ },
+ "fx.lunge_hit": {
+  "subtitle": "skill.pathkindled.warrior.lunge",
+  "sounds": [
+   "pathkindled:fx/lunge_hit"
+  ]
+ },
+ "fx.magma_mail": {
+  "subtitle": "subtitles.pathkindled.magma_mail",
+  "sounds": [
+   "pathkindled:fx/magma_mail"
+  ]
+ },
+ "fx.mana_spark": {
+  "subtitle": "power.pathkindled.mana_spark",
+  "sounds": [
+   "pathkindled:fx/mana_spark"
+  ]
+ },
+ "fx.mended": {
+  "subtitle": "ability.pathkindled.mending_light",
+  "sounds": [
+   "pathkindled:fx/mended"
+  ]
+ },
+ "fx.mending_light": {
+  "subtitle": "ability.pathkindled.mending_light",
+  "sounds": [
+   "pathkindled:fx/mending_light"
+  ]
+ },
+ "fx.meteor_call": {
+  "subtitle": "skill.pathkindled.mage.meteor",
+  "sounds": [
+   "pathkindled:fx/meteor_call"
+  ]
+ },
+ "fx.meteor_fall": {
+  "subtitle": "skill.pathkindled.mage.meteor",
+  "sounds": [
+   "pathkindled:fx/meteor_fall"
+  ]
+ },
+ "fx.meteor_impact": {
+  "subtitle": "skill.pathkindled.mage.meteor",
+  "sounds": [
+   "pathkindled:fx/meteor_impact"
+  ]
+ },
+ "fx.miracle": {
+  "subtitle": "skill.pathkindled.healer.miracle",
+  "sounds": [
+   "pathkindled:fx/miracle"
+  ]
+ },
+ "fx.miracle_bloom": {
+  "subtitle": "skill.pathkindled.healer.miracle",
+  "sounds": [
+   "pathkindled:fx/miracle_bloom_1",
+   "pathkindled:fx/miracle_bloom_2",
+   "pathkindled:fx/miracle_bloom_3"
+  ]
+ },
+ "fx.miracle_call": {
+  "subtitle": "skill.pathkindled.healer.miracle",
+  "sounds": [
+   "pathkindled:fx/miracle_call"
+  ]
+ },
+ "fx.moonrise": {
+  "subtitle": "ability.pathkindled.moonrise",
+  "sounds": [
+   "pathkindled:fx/moonrise"
+  ]
+ },
+ "fx.night_gathers": {
+  "subtitle": "ability.pathkindled.night_of_blades",
+  "sounds": [
+   "pathkindled:fx/night_gathers"
+  ]
+ },
+ "fx.night_step": {
+  "subtitle": "subtitles.pathkindled.night_step",
+  "sounds": [
+   "pathkindled:fx/night_step"
+  ]
+ },
+ "fx.not_yet": {
+  "subtitle": "subtitles.pathkindled.not_yet",
+  "sounds": [
+   "pathkindled:fx/not_yet"
+  ]
+ },
+ "fx.oath_guard": {
+  "subtitle": "subtitles.pathkindled.oath_guard",
+  "sounds": [
+   "pathkindled:fx/oath_guard"
+  ]
+ },
+ "fx.oath_judgement": {
+  "subtitle": "ability.pathkindled.judgement_of_the_oath",
+  "sounds": [
+   "pathkindled:fx/oath_judgement"
+  ]
+ },
+ "fx.onslaught": {
+  "subtitle": "skill.pathkindled.warrior.warlords_onslaught",
+  "sounds": [
+   "pathkindled:fx/onslaught"
+  ]
+ },
+ "fx.onslaught_wave": {
+  "subtitle": "skill.pathkindled.warrior.warlords_onslaught",
+  "sounds": [
+   "pathkindled:fx/onslaught_wave"
+  ]
+ },
+ "fx.page_hit": {
+  "subtitle": "ability.pathkindled.page_storm",
+  "sounds": [
+   "pathkindled:fx/page_hit_1",
+   "pathkindled:fx/page_hit_2"
+  ]
+ },
+ "fx.page_storm": {
+  "subtitle": "ability.pathkindled.page_storm",
+  "sounds": [
+   "pathkindled:fx/page_storm"
+  ]
+ },
+ "fx.parry": {
+  "subtitle": "ability.pathkindled.shield_parry",
+  "sounds": [
+   "pathkindled:fx/parry"
+  ]
+ },
+ "fx.piercing_hit": {
+  "subtitle": "skill.pathkindled.archer.piercing_shot",
+  "sounds": [
+   "pathkindled:fx/piercing_hit_1",
+   "pathkindled:fx/piercing_hit_2"
+  ]
+ },
+ "fx.piercing_shot": {
+  "subtitle": "skill.pathkindled.archer.piercing_shot",
+  "sounds": [
+   "pathkindled:fx/piercing_shot"
+  ]
+ },
+ "fx.plague_cloud": {
+  "subtitle": "skill.pathkindled.assassin.plague_cloud",
+  "sounds": [
+   "pathkindled:fx/plague_cloud"
+  ]
+ },
+ "fx.predators_rush": {
+  "subtitle": "skill.pathkindled.barbarian.predators_rush",
+  "sounds": [
+   "pathkindled:fx/predators_rush"
+  ]
+ },
+ "fx.radiant_strike": {
+  "subtitle": "skill.pathkindled.healer.radiant_strike",
+  "sounds": [
+   "pathkindled:fx/radiant_strike"
+  ]
+ },
+ "fx.rage_gathers": {
+  "subtitle": "skill.pathkindled.barbarian.rampage",
+  "sounds": [
+   "pathkindled:fx/rage_gathers"
+  ]
+ },
+ "fx.rain_drawn": {
+  "subtitle": "skill.pathkindled.archer.arrow_rain",
+  "sounds": [
+   "pathkindled:fx/rain_drawn"
+  ]
+ },
+ "fx.rampage": {
+  "subtitle": "skill.pathkindled.barbarian.rampage",
+  "sounds": [
+   "pathkindled:fx/rampage"
+  ]
+ },
+ "fx.rapid_shot": {
+  "subtitle": "ability.pathkindled.bolt_storm",
+  "sounds": [
+   "pathkindled:fx/rapid_shot_1",
+   "pathkindled:fx/rapid_shot_2",
+   "pathkindled:fx/rapid_shot_3"
+  ]
+ },
+ "fx.reap": {
+  "subtitle": "ability.pathkindled.reap",
+  "sounds": [
+   "pathkindled:fx/reap"
+  ]
+ },
+ "fx.reap_hit": {
+  "subtitle": "ability.pathkindled.reap",
+  "sounds": [
+   "pathkindled:fx/reap_hit"
+  ]
+ },
+ "fx.renewal": {
+  "subtitle": "skill.pathkindled.healer.healing_touch",
+  "sounds": [
+   "pathkindled:fx/renewal"
+  ]
+ },
+ "fx.rib_breaks": {
+  "subtitle": "skill.pathkindled.summoner.ribcage",
+  "sounds": [
+   "pathkindled:fx/rib_breaks_1",
+   "pathkindled:fx/rib_breaks_2"
+  ]
+ },
+ "fx.ribcage": {
+  "subtitle": "skill.pathkindled.summoner.ribcage",
+  "sounds": [
+   "pathkindled:fx/ribcage"
+  ]
+ },
+ "fx.riposte": {
+  "subtitle": "skill.pathkindled.warrior.riposte",
+  "sounds": [
+   "pathkindled:fx/riposte"
+  ]
+ },
+ "fx.riposte_hit": {
+  "subtitle": "skill.pathkindled.warrior.riposte",
+  "sounds": [
+   "pathkindled:fx/riposte_hit"
+  ]
+ },
+ "fx.rock_breaks": {
+  "subtitle": "power.pathkindled.rock_throw",
+  "sounds": [
+   "pathkindled:fx/rock_breaks"
+  ]
+ },
+ "fx.rock_torn": {
+  "subtitle": "power.pathkindled.rock_throw",
+  "sounds": [
+   "pathkindled:fx/rock_torn"
+  ]
+ },
+ "fx.rolling_assault": {
+  "subtitle": "skill.pathkindled.warrior.rolling_assault",
+  "sounds": [
+   "pathkindled:fx/rolling_assault"
+  ]
+ },
+ "fx.roots_give": {
+  "subtitle": "subtitles.pathkindled.roots_give",
+  "sounds": [
+   "pathkindled:fx/roots_give_1",
+   "pathkindled:fx/roots_give_2"
+  ]
+ },
+ "fx.rush_step": {
+  "subtitle": "skill.pathkindled.barbarian.predators_rush",
+  "sounds": [
+   "pathkindled:fx/rush_step_1",
+   "pathkindled:fx/rush_step_2"
+  ]
+ },
+ "fx.rush_stop": {
+  "subtitle": "skill.pathkindled.barbarian.predators_rush",
+  "sounds": [
+   "pathkindled:fx/rush_stop"
+  ]
+ },
+ "fx.rushing_fist": {
+  "subtitle": "ability.pathkindled.rushing_fist",
+  "sounds": [
+   "pathkindled:fx/rushing_fist"
+  ]
+ },
+ "fx.sanctuary": {
+  "subtitle": "skill.pathkindled.healer.sanctuary",
+  "sounds": [
+   "pathkindled:fx/sanctuary"
+  ]
+ },
+ "fx.scamper": {
+  "subtitle": "power.pathkindled.scamper",
+  "sounds": [
+   "pathkindled:fx/scamper"
+  ]
+ },
+ "fx.scarab_bursts": {
+  "subtitle": "subtitles.pathkindled.scarab_bursts",
+  "sounds": [
+   "pathkindled:fx/scarab_bursts_1",
+   "pathkindled:fx/scarab_bursts_2"
+  ]
+ },
+ "fx.scorched_earth": {
+  "subtitle": "skill.pathkindled.mage.meteor",
+  "sounds": [
+   "pathkindled:fx/scorched_earth"
+  ]
+ },
+ "fx.searing": {
+  "subtitle": "subtitles.pathkindled.searing",
+  "sounds": [
+   "pathkindled:fx/searing_1",
+   "pathkindled:fx/searing_2"
+  ]
+ },
+ "fx.shadow_arrive": {
+  "subtitle": "skill.pathkindled.assassin.shadow_step",
+  "sounds": [
+   "pathkindled:fx/shadow_arrive"
+  ]
+ },
+ "fx.shadow_step": {
+  "subtitle": "skill.pathkindled.assassin.shadow_step",
+  "sounds": [
+   "pathkindled:fx/shadow_step"
+  ]
+ },
+ "fx.shadow_veil": {
+  "subtitle": "power.pathkindled.shadow_veil",
+  "sounds": [
+   "pathkindled:fx/shadow_veil"
+  ]
+ },
+ "fx.shockwave": {
+  "subtitle": "skill.pathkindled.barbarian.shockwave",
+  "sounds": [
+   "pathkindled:fx/shockwave"
+  ]
+ },
+ "fx.shoulder_bash": {
+  "subtitle": "skill.pathkindled.warrior.shield_bash",
+  "sounds": [
+   "pathkindled:fx/shoulder_bash"
+  ]
+ },
+ "fx.shoulder_hit": {
+  "subtitle": "skill.pathkindled.warrior.shield_bash",
+  "sounds": [
+   "pathkindled:fx/shoulder_hit_1",
+   "pathkindled:fx/shoulder_hit_2"
+  ]
+ },
+ "fx.siege_blast": {
+  "subtitle": "subtitles.pathkindled.siege_blast",
+  "sounds": [
+   "pathkindled:fx/siege_blast"
+  ]
+ },
+ "fx.siege_pull": {
+  "subtitle": "subtitles.pathkindled.siege_pull",
+  "sounds": [
+   "pathkindled:fx/siege_pull"
+  ]
+ },
+ "fx.siege_shot": {
+  "subtitle": "ability.pathkindled.siege_shot",
+  "sounds": [
+   "pathkindled:fx/siege_shot"
+  ]
+ },
+ "fx.skull_cast": {
+  "subtitle": "item.pathkindled.iron_magic_skull",
+  "sounds": [
+   "pathkindled:fx/skull_cast_1",
+   "pathkindled:fx/skull_cast_2"
+  ]
+ },
+ "fx.skull_crusher": {
+  "subtitle": "skill.pathkindled.barbarian.skull_crusher",
+  "sounds": [
+   "pathkindled:fx/skull_crusher"
+  ]
+ },
+ "fx.skull_hit": {
+  "subtitle": "skill.pathkindled.barbarian.skull_crusher",
+  "sounds": [
+   "pathkindled:fx/skull_hit"
+  ]
+ },
+ "fx.sky_falls": {
+  "subtitle": "subtitles.pathkindled.sky_falls",
+  "sounds": [
+   "pathkindled:fx/sky_falls"
+  ]
+ },
+ "fx.sky_lance": {
+  "subtitle": "ability.pathkindled.heavens_lance",
+  "sounds": [
+   "pathkindled:fx/sky_lance"
+  ]
+ },
+ "fx.slips_away": {
+  "subtitle": "subtitles.pathkindled.slips_away",
+  "sounds": [
+   "pathkindled:fx/slips_away_1",
+   "pathkindled:fx/slips_away_2"
+  ]
+ },
+ "fx.smite": {
+  "subtitle": "skill.pathkindled.healer.smite",
+  "sounds": [
+   "pathkindled:fx/smite"
+  ]
+ },
+ "fx.smite_call": {
+  "subtitle": "skill.pathkindled.healer.smite",
+  "sounds": [
+   "pathkindled:fx/smite_call"
+  ]
+ },
+ "fx.smoke_capsule": {
+  "subtitle": "skill.pathkindled.assassin.smoke_bomb",
+  "sounds": [
+   "pathkindled:fx/smoke_capsule"
+  ]
+ },
+ "fx.smoke_cloud": {
+  "subtitle": "skill.pathkindled.assassin.smoke_bomb",
+  "sounds": [
+   "pathkindled:fx/smoke_cloud"
+  ]
+ },
+ "fx.soul_drain": {
+  "subtitle": "ability.pathkindled.soul_drain",
+  "sounds": [
+   "pathkindled:fx/soul_drain"
+  ]
+ },
+ "fx.soul_harvest": {
+  "subtitle": "ability.pathkindled.harvest_of_souls",
+  "sounds": [
+   "pathkindled:fx/soul_harvest"
+  ]
+ },
+ "fx.soul_returns": {
+  "subtitle": "subtitles.pathkindled.soul_returns",
+  "sounds": [
+   "pathkindled:fx/soul_returns_1",
+   "pathkindled:fx/soul_returns_2",
+   "pathkindled:fx/soul_returns_3"
+  ]
+ },
+ "fx.soul_wisp": {
+  "subtitle": "subtitles.pathkindled.soul_wisp",
+  "sounds": [
+   "pathkindled:fx/soul_wisp"
+  ]
+ },
+ "fx.spell_blunted": {
+  "subtitle": "subtitle.pathkindled.spell_blunted",
+  "sounds": [
+   "pathkindled:fx/spell_blunted_1",
+   "pathkindled:fx/spell_blunted_2"
+  ]
+ },
+ "fx.staff_cast": {
+  "subtitle": "item.pathkindled.iron_spell_staff",
+  "sounds": [
+   "pathkindled:fx/staff_cast_1",
+   "pathkindled:fx/staff_cast_2"
+  ]
+ },
+ "fx.star_fall": {
+  "subtitle": "subtitles.pathkindled.star_fall",
+  "sounds": [
+   "pathkindled:fx/star_fall_1",
+   "pathkindled:fx/star_fall_2",
+   "pathkindled:fx/star_fall_3"
+  ]
+ },
+ "fx.static_charge": {
+  "subtitle": "skill.pathkindled.mage.static_charge",
+  "sounds": [
+   "pathkindled:fx/static_charge"
+  ]
+ },
+ "fx.swarm_rises": {
+  "subtitle": "ability.pathkindled.the_swarm",
+  "sounds": [
+   "pathkindled:fx/swarm_rises"
+  ]
+ },
+ "fx.sweep_hit": {
+  "subtitle": "ability.pathkindled.great_sweep",
+  "sounds": [
+   "pathkindled:fx/sweep_hit_1",
+   "pathkindled:fx/sweep_hit_2"
+  ]
+ },
+ "fx.sweeping_cleave": {
+  "subtitle": "skill.pathkindled.warrior.sweeping_cleave",
+  "sounds": [
+   "pathkindled:fx/sweeping_cleave"
+  ]
+ },
+ "fx.sword_answer": {
+  "subtitle": "ability.pathkindled.sword_riposte",
+  "sounds": [
+   "pathkindled:fx/sword_answer"
+  ]
+ },
+ "fx.sword_answer_hit": {
+  "subtitle": "ability.pathkindled.sword_riposte",
+  "sounds": [
+   "pathkindled:fx/sword_answer_hit"
+  ]
+ },
+ "fx.sword_guard": {
+  "subtitle": "ability.pathkindled.sword_riposte",
+  "sounds": [
+   "pathkindled:fx/sword_guard"
+  ]
+ },
+ "fx.sword_ready": {
+  "subtitle": "ability.pathkindled.sword_riposte",
+  "sounds": [
+   "pathkindled:fx/sword_ready"
+  ]
+ },
+ "fx.sword_turns": {
+  "subtitle": "ability.pathkindled.sword_riposte",
+  "sounds": [
+   "pathkindled:fx/sword_turns_1",
+   "pathkindled:fx/sword_turns_2"
+  ]
+ },
+ "fx.tempest": {
+  "subtitle": "skill.pathkindled.archer.tempest",
+  "sounds": [
+   "pathkindled:fx/tempest"
+  ]
+ },
+ "fx.tempest_breaks": {
+  "subtitle": "skill.pathkindled.archer.tempest",
+  "sounds": [
+   "pathkindled:fx/tempest_breaks"
+  ]
+ },
+ "fx.thorn_burst": {
+  "subtitle": "subtitles.pathkindled.thorn_burst",
+  "sounds": [
+   "pathkindled:fx/thorn_burst"
+  ]
+ },
+ "fx.thorn_roots": {
+  "subtitle": "subtitles.pathkindled.thorn_roots",
+  "sounds": [
+   "pathkindled:fx/thorn_roots_1",
+   "pathkindled:fx/thorn_roots_2"
+  ]
+ },
+ "fx.thorn_song": {
+  "subtitle": "ability.pathkindled.song_of_thorns",
+  "sounds": [
+   "pathkindled:fx/thorn_song"
+  ]
+ },
+ "fx.thousand_cuts": {
+  "subtitle": "skill.pathkindled.assassin.thousand_cuts",
+  "sounds": [
+   "pathkindled:fx/thousand_cuts"
+  ]
+ },
+ "fx.thunder_strike": {
+  "subtitle": "subtitles.pathkindled.thunder_strike",
+  "sounds": [
+   "pathkindled:fx/thunder_strike_1",
+   "pathkindled:fx/thunder_strike_2"
+  ]
+ },
+ "fx.titan_fist": {
+  "subtitle": "ability.pathkindled.titans_fist",
+  "sounds": [
+   "pathkindled:fx/titan_fist"
+  ]
+ },
+ "fx.titan_slam": {
+  "subtitle": "subtitles.pathkindled.titan_slam",
+  "sounds": [
+   "pathkindled:fx/titan_slam"
+  ]
+ },
+ "fx.trap_set": {
+  "subtitle": "skill.pathkindled.archer.snare_trap",
+  "sounds": [
+   "pathkindled:fx/trap_set"
+  ]
+ },
+ "fx.trap_snap": {
+  "subtitle": "skill.pathkindled.archer.snare_trap",
+  "sounds": [
+   "pathkindled:fx/trap_snap"
+  ]
+ },
+ "fx.tribute_paid": {
+  "subtitle": "subtitles.pathkindled.tribute_paid",
+  "sounds": [
+   "pathkindled:fx/tribute_paid_1",
+   "pathkindled:fx/tribute_paid_2",
+   "pathkindled:fx/tribute_paid_3"
+  ]
+ },
+ "fx.ultimate_burst": {
+  "subtitle": "subtitles.pathkindled.ultimate_burst",
+  "sounds": [
+   "pathkindled:fx/ultimate_burst"
+  ]
+ },
+ "fx.ultimate_chain": {
+  "subtitle": "subtitles.pathkindled.ultimate_chain",
+  "sounds": [
+   "pathkindled:fx/ultimate_chain_1",
+   "pathkindled:fx/ultimate_chain_2"
+  ]
+ },
+ "fx.ultimate_echo": {
+  "subtitle": "subtitles.pathkindled.ultimate_echo",
+  "sounds": [
+   "pathkindled:fx/ultimate_echo_1",
+   "pathkindled:fx/ultimate_echo_2"
+  ]
+ },
+ "fx.ultimate_feeds": {
+  "subtitle": "subtitles.pathkindled.ultimate_feeds",
+  "sounds": [
+   "pathkindled:fx/ultimate_feeds_1",
+   "pathkindled:fx/ultimate_feeds_2",
+   "pathkindled:fx/ultimate_feeds_3"
+  ]
+ },
+ "fx.ultimate_grows": {
+  "subtitle": "subtitles.pathkindled.ultimate_grows",
+  "sounds": [
+   "pathkindled:fx/ultimate_grows"
+  ]
+ },
+ "fx.venom_coat": {
+  "subtitle": "skill.pathkindled.assassin.venomous_weapons",
+  "sounds": [
+   "pathkindled:fx/venom_coat"
+  ]
+ },
+ "fx.verdict_blow": {
+  "subtitle": "skill.pathkindled.warrior.final_verdict",
+  "sounds": [
+   "pathkindled:fx/verdict_blow"
+  ]
+ },
+ "fx.verdict_cut": {
+  "subtitle": "skill.pathkindled.warrior.final_verdict",
+  "sounds": [
+   "pathkindled:fx/verdict_cut"
+  ]
+ },
+ "fx.verdict_fades": {
+  "subtitle": "skill.pathkindled.warrior.final_verdict",
+  "sounds": [
+   "pathkindled:fx/verdict_fades"
+  ]
+ },
+ "fx.verdict_opens": {
+  "subtitle": "ability.pathkindled.unwritten_verdict",
+  "sounds": [
+   "pathkindled:fx/verdict_opens"
+  ]
+ },
+ "fx.verdict_seal": {
+  "subtitle": "subtitles.pathkindled.verdict_seal",
+  "sounds": [
+   "pathkindled:fx/verdict_seal_1",
+   "pathkindled:fx/verdict_seal_2"
+  ]
+ },
+ "fx.verdict_spoken": {
+  "subtitle": "skill.pathkindled.warrior.final_verdict",
+  "sounds": [
+   "pathkindled:fx/verdict_spoken"
+  ]
+ },
+ "fx.volley_draw": {
+  "subtitle": "ability.pathkindled.blade_volley",
+  "sounds": [
+   "pathkindled:fx/volley_draw"
+  ]
+ },
+ "fx.waltz_dash": {
+  "subtitle": "skill.pathkindled.assassin.blade_waltz",
+  "sounds": [
+   "pathkindled:fx/waltz_dash"
+  ]
+ },
+ "fx.waltz_hit": {
+  "subtitle": "skill.pathkindled.assassin.blade_waltz",
+  "sounds": [
+   "pathkindled:fx/waltz_hit"
+  ]
+ },
+ "fx.ward_weave": {
+  "subtitle": "skill.pathkindled.healer.holy_ward",
+  "sounds": [
+   "pathkindled:fx/ward_weave"
+  ]
+ },
+ "fx.whistling_arrow": {
+  "subtitle": "skill.pathkindled.archer.whistling_arrow",
+  "sounds": [
+   "pathkindled:fx/whistling_arrow"
+  ]
+ },
+ "fx.wind_drawn": {
+  "subtitle": "skill.pathkindled.archer.tempest",
+  "sounds": [
+   "pathkindled:fx/wind_drawn"
+  ]
+ },
+ "fx.windstep": {
+  "subtitle": "skill.pathkindled.archer.windstep",
+  "sounds": [
+   "pathkindled:fx/windstep"
+  ]
+ },
+ "fx.wisp_hit": {
+  "subtitle": "item.pathkindled.iron_magic_skull",
+  "sounds": [
+   "pathkindled:fx/wisp_hit_1",
+   "pathkindled:fx/wisp_hit_2"
+  ]
+ },
+ "fx.wolf_called": {
+  "subtitle": "skill.pathkindled.summoner.call_wolf",
+  "sounds": [
+   "pathkindled:fx/wolf_called"
+  ]
+ },
+ "fx.wolf_forms": {
+  "subtitle": "skill.pathkindled.summoner.call_wolf",
+  "sounds": [
+   "pathkindled:fx/wolf_forms"
+  ]
+ },
+ "fx.world_split": {
+  "subtitle": "ability.pathkindled.sundered_earth",
+  "sounds": [
+   "pathkindled:fx/world_split"
+  ]
+ },
+ "fx.world_turns": {
+  "subtitle": "ability.pathkindled.turn_of_the_world",
+  "sounds": [
+   "pathkindled:fx/world_turns"
+  ]
+ },
+ "fx.wrath_bolt": {
+  "subtitle": "skill.pathkindled.mage.wrath_of_the_sky",
+  "sounds": [
+   "pathkindled:fx/wrath_bolt_1",
+   "pathkindled:fx/wrath_bolt_2"
+  ]
+ },
+ "fx.wrath_call": {
+  "subtitle": "skill.pathkindled.mage.wrath_of_the_sky",
+  "sounds": [
+   "pathkindled:fx/wrath_call"
+  ]
+ },
+ "fx.wrath_wakes": {
+  "subtitle": "power.pathkindled.demons_wrath",
+  "sounds": [
+   "pathkindled:fx/wrath_wakes"
+  ]
+ },
+ "fx.wyrm_breath": {
+  "subtitle": "subtitles.pathkindled.wyrm_breath",
+  "sounds": [
+   "pathkindled:fx/wyrm_breath"
+  ]
+ },
+ "fx.wyrm_embers": {
+  "subtitle": "subtitles.pathkindled.wyrm_embers",
+  "sounds": [
+   "pathkindled:fx/wyrm_embers"
+  ]
+ },
+ "fx.wyrm_sweep": {
+  "subtitle": "ability.pathkindled.wyrmfire",
+  "sounds": [
+   "pathkindled:fx/wyrm_sweep"
+  ]
+ },
+ "motion.arrow_rain": {
+  "subtitle": "skill.pathkindled.archer.arrow_rain",
+  "sounds": [
+   "pathkindled:motion/arrow_rain"
+  ]
+ },
+ "motion.axe_throw": {
+  "subtitle": "ability.pathkindled.axe_throw",
+  "sounds": [
+   "pathkindled:motion/axe_throw"
+  ]
+ },
+ "motion.blasting_bolt": {
+  "subtitle": "ability.pathkindled.blasting_bolt",
+  "sounds": [
+   "pathkindled:motion/blasting_bolt"
+  ]
+ },
+ "motion.deadeye": {
+  "subtitle": "skill.pathkindled.archer.deadeye",
+  "sounds": [
+   "pathkindled:motion/deadeye"
+  ]
+ },
+ "motion.executioner": {
+  "subtitle": "ability.pathkindled.executioner",
+  "sounds": [
+   "pathkindled:motion/executioner"
+  ]
+ },
+ "motion.fan_shot": {
+  "subtitle": "ability.pathkindled.fan_shot",
+  "sounds": [
+   "pathkindled:motion/fan_shot"
+  ]
+ },
+ "motion.far_shot": {
+  "subtitle": "ability.pathkindled.far_shot",
+  "sounds": [
+   "pathkindled:motion/far_shot"
+  ]
+ },
+ "motion.gale_arrows": {
+  "subtitle": "skill.pathkindled.archer.gale_arrows",
+  "sounds": [
+   "pathkindled:motion/gale_arrows"
+  ]
+ },
+ "motion.great_sweep": {
+  "subtitle": "ability.pathkindled.great_sweep",
+  "sounds": [
+   "pathkindled:motion/great_sweep"
+  ]
+ },
+ "motion.ground_rupture": {
+  "subtitle": "skill.pathkindled.barbarian.ground_rupture",
+  "sounds": [
+   "pathkindled:motion/ground_rupture"
+  ]
+ },
+ "motion.ground_slam": {
+  "subtitle": "ability.pathkindled.ground_slam",
+  "sounds": [
+   "pathkindled:motion/ground_slam"
+  ]
+ },
+ "motion.hunters_mark": {
+  "subtitle": "skill.pathkindled.archer.hunters_mark",
+  "sounds": [
+   "pathkindled:motion/hunters_mark"
+  ]
+ },
+ "motion.last_bastion": {
+  "subtitle": "skill.pathkindled.warrior.last_bastion",
+  "sounds": [
+   "pathkindled:motion/last_bastion"
+  ]
+ },
+ "motion.piercing_shot": {
+  "subtitle": "skill.pathkindled.archer.piercing_shot",
+  "sounds": [
+   "pathkindled:motion/piercing_shot"
+  ]
+ },
+ "motion.reap": {
+  "subtitle": "ability.pathkindled.reap",
+  "sounds": [
+   "pathkindled:motion/reap"
+  ]
+ },
+ "motion.shield_bash": {
+  "subtitle": "skill.pathkindled.warrior.shield_bash",
+  "sounds": [
+   "pathkindled:motion/shield_bash"
+  ]
+ },
+ "motion.skull_crusher": {
+  "subtitle": "skill.pathkindled.barbarian.skull_crusher",
+  "sounds": [
+   "pathkindled:motion/skull_crusher"
+  ]
+ },
+ "motion.snare_trap": {
+  "subtitle": "skill.pathkindled.archer.snare_trap",
+  "sounds": [
+   "pathkindled:motion/snare_trap"
+  ]
+ },
+ "motion.soul_drain": {
+  "subtitle": "ability.pathkindled.soul_drain",
+  "sounds": [
+   "pathkindled:motion/soul_drain"
+  ]
+ },
+ "motion.tempest": {
+  "subtitle": "skill.pathkindled.archer.tempest",
+  "sounds": [
+   "pathkindled:motion/tempest"
+  ]
+ },
+ "motion.warlords_onslaught": {
+  "subtitle": "skill.pathkindled.warrior.warlords_onslaught",
+  "sounds": [
+   "pathkindled:motion/warlords_onslaught"
+  ]
+ }
+}

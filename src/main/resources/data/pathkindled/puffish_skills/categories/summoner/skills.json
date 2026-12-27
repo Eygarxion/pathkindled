@@ -1,0 +1,434 @@
+{
+	"summoner_first_bond_r1": {
+		"x": 0,
+		"y": 144,
+		"definition": "summoner_first_bond",
+		"root": true
+	},
+	"summoner_deep_well_r1": {
+		"x": 0,
+		"y": 96,
+		"definition": "summoner_deep_well",
+		"root": true
+	},
+	"summoner_firm_will_r1": {
+		"x": 0,
+		"y": 48,
+		"definition": "summoner_firm_will",
+		"root": true
+	},
+	"summoner_spirit_calling_1_r1": {
+		"x": -384,
+		"y": 0,
+		"definition": "summoner_spirit_calling_1",
+		"root": true
+	},
+	"summoner_trailblazer_r1": {
+		"x": -336,
+		"y": -48,
+		"definition": "summoner_trailblazer",
+		"root": true
+	},
+	"summoner_spirit_calling_2_r1": {
+		"x": -384,
+		"y": -96,
+		"definition": "summoner_spirit_calling_2",
+		"root": true
+	},
+	"summoner_spirit_feast_r1": {
+		"x": -336,
+		"y": -144,
+		"definition": "summoner_spirit_feast",
+		"root": true
+	},
+	"summoner_spirit_calling_3_r1": {
+		"x": -384,
+		"y": -192,
+		"definition": "summoner_spirit_calling_3",
+		"root": true
+	},
+	"summoner_echoing_call_r1": {
+		"x": -336,
+		"y": -240,
+		"definition": "summoner_echoing_call",
+		"root": true
+	},
+	"summoner_spirit_calling_4_r1": {
+		"x": -384,
+		"y": -288,
+		"definition": "summoner_spirit_calling_4",
+		"root": true
+	},
+	"summoner_call_wolf_r1": {
+		"x": -432,
+		"y": -48,
+		"definition": "summoner_call_wolf",
+		"root": true
+	},
+	"summoner_thick_pelt_r1": {
+		"x": -480,
+		"y": -48,
+		"definition": "summoner_thick_pelt",
+		"root": true
+	},
+	"summoner_sharp_fangs_r1": {
+		"x": -528,
+		"y": -48,
+		"definition": "summoner_sharp_fangs",
+		"root": true
+	},
+	"summoner_hunting_howl_r1": {
+		"x": -432,
+		"y": -144,
+		"definition": "summoner_hunting_howl",
+		"root": true
+	},
+	"summoner_long_hunt_r1": {
+		"x": -480,
+		"y": -144,
+		"definition": "summoner_long_hunt",
+		"root": true
+	},
+	"summoner_chill_of_the_wild_r1": {
+		"x": -528,
+		"y": -144,
+		"definition": "summoner_chill_of_the_wild",
+		"root": true
+	},
+	"summoner_one_with_the_pack_r1": {
+		"x": -480,
+		"y": -192,
+		"definition": "summoner_one_with_the_pack",
+		"root": true
+	},
+	"summoner_great_bear_r1": {
+		"x": -432,
+		"y": -336,
+		"definition": "summoner_great_bear",
+		"root": true
+	},
+	"summoner_ancient_oath_r1": {
+		"x": -480,
+		"y": -336,
+		"definition": "summoner_ancient_oath",
+		"root": true
+	},
+	"summoner_stone_hide_r1": {
+		"x": -528,
+		"y": -336,
+		"definition": "summoner_stone_hide",
+		"root": true
+	},
+	"summoner_mountains_wrath_r1": {
+		"x": -480,
+		"y": -384,
+		"definition": "summoner_mountains_wrath",
+		"root": true
+	},
+	"summoner_pack_hunter_r1": {
+		"x": -288,
+		"y": -96,
+		"definition": "summoner_pack_hunter",
+		"root": true
+	},
+	"summoner_watchful_pack_r1": {
+		"x": -288,
+		"y": -192,
+		"definition": "summoner_watchful_pack",
+		"root": true
+	},
+	"summoner_life_bond_r1": {
+		"x": -288,
+		"y": -288,
+		"definition": "summoner_life_bond",
+		"root": true
+	},
+	"summoner_alpha_r1": {
+		"x": -384,
+		"y": -336,
+		"definition": "summoner_alpha",
+		"root": true
+	},
+	"summoner_wild_heart_r1": {
+		"x": -336,
+		"y": -336,
+		"definition": "summoner_wild_heart",
+		"root": true
+	},
+	"summoner_curse_1_r1": {
+		"x": 0,
+		"y": 0,
+		"definition": "summoner_curse_1",
+		"root": true
+	},
+	"summoner_ill_omen_r1": {
+		"x": 48,
+		"y": -48,
+		"definition": "summoner_ill_omen",
+		"root": true
+	},
+	"summoner_curse_2_r1": {
+		"x": 0,
+		"y": -96,
+		"definition": "summoner_curse_2",
+		"root": true
+	},
+	"summoner_evil_eye_r1": {
+		"x": 48,
+		"y": -144,
+		"definition": "summoner_evil_eye",
+		"root": true
+	},
+	"summoner_curse_3_r1": {
+		"x": 0,
+		"y": -192,
+		"definition": "summoner_curse_3",
+		"root": true
+	},
+	"summoner_soul_sip_r1": {
+		"x": 48,
+		"y": -240,
+		"definition": "summoner_soul_sip",
+		"root": true
+	},
+	"summoner_curse_4_r1": {
+		"x": 0,
+		"y": -288,
+		"definition": "summoner_curse_4",
+		"root": true
+	},
+	"summoner_curse_bolt_r1": {
+		"x": -48,
+		"y": -48,
+		"definition": "summoner_curse_bolt",
+		"root": true
+	},
+	"summoner_lingering_curse_r1": {
+		"x": -96,
+		"y": -48,
+		"definition": "summoner_lingering_curse",
+		"root": true
+	},
+	"summoner_hungry_curse_r1": {
+		"x": -144,
+		"y": -48,
+		"definition": "summoner_hungry_curse",
+		"root": true
+	},
+	"summoner_enfeeble_r1": {
+		"x": -48,
+		"y": -144,
+		"definition": "summoner_enfeeble",
+		"root": true
+	},
+	"summoner_spreading_dread_r1": {
+		"x": -96,
+		"y": -144,
+		"definition": "summoner_spreading_dread",
+		"root": true
+	},
+	"summoner_cracked_shell_r1": {
+		"x": -144,
+		"y": -144,
+		"definition": "summoner_cracked_shell",
+		"root": true
+	},
+	"summoner_grasping_shades_r1": {
+		"x": -96,
+		"y": -192,
+		"definition": "summoner_grasping_shades",
+		"root": true
+	},
+	"summoner_abyss_r1": {
+		"x": -48,
+		"y": -336,
+		"definition": "summoner_abyss",
+		"root": true
+	},
+	"summoner_yawning_dark_r1": {
+		"x": -96,
+		"y": -336,
+		"definition": "summoner_yawning_dark",
+		"root": true
+	},
+	"summoner_endless_night_r1": {
+		"x": -144,
+		"y": -336,
+		"definition": "summoner_endless_night",
+		"root": true
+	},
+	"summoner_rotting_depths_r1": {
+		"x": -96,
+		"y": -384,
+		"definition": "summoner_rotting_depths",
+		"root": true
+	},
+	"summoner_feeding_rot_r1": {
+		"x": 96,
+		"y": -96,
+		"definition": "summoner_feeding_rot",
+		"root": true
+	},
+	"summoner_prey_on_weakness_r1": {
+		"x": 96,
+		"y": -192,
+		"definition": "summoner_prey_on_weakness",
+		"root": true
+	},
+	"summoner_dark_harvest_r1": {
+		"x": 96,
+		"y": -288,
+		"definition": "summoner_dark_harvest",
+		"root": true
+	},
+	"summoner_plague_bearer_r1": {
+		"x": 0,
+		"y": -336,
+		"definition": "summoner_plague_bearer",
+		"root": true
+	},
+	"summoner_hex_r1": {
+		"x": 48,
+		"y": -336,
+		"definition": "summoner_hex",
+		"root": true
+	},
+	"summoner_necromancer_1_r1": {
+		"x": 384,
+		"y": 0,
+		"definition": "summoner_necromancer_1",
+		"root": true
+	},
+	"summoner_grave_rot_r1": {
+		"x": 336,
+		"y": -48,
+		"definition": "summoner_grave_rot",
+		"root": true
+	},
+	"summoner_necromancer_2_r1": {
+		"x": 384,
+		"y": -96,
+		"definition": "summoner_necromancer_2",
+		"root": true
+	},
+	"summoner_dark_ritual_r1": {
+		"x": 336,
+		"y": -144,
+		"definition": "summoner_dark_ritual",
+		"root": true
+	},
+	"summoner_necromancer_3_r1": {
+		"x": 384,
+		"y": -192,
+		"definition": "summoner_necromancer_3",
+		"root": true
+	},
+	"summoner_gravekeepers_due_r1": {
+		"x": 336,
+		"y": -240,
+		"definition": "summoner_gravekeepers_due",
+		"root": true
+	},
+	"summoner_necromancer_4_r1": {
+		"x": 384,
+		"y": -288,
+		"definition": "summoner_necromancer_4",
+		"root": true
+	},
+	"summoner_raise_archer_r1": {
+		"x": 432,
+		"y": -48,
+		"definition": "summoner_raise_archer",
+		"root": true
+	},
+	"summoner_hardened_bones_r1": {
+		"x": 480,
+		"y": -48,
+		"definition": "summoner_hardened_bones",
+		"root": true
+	},
+	"summoner_grave_chill_r1": {
+		"x": 528,
+		"y": -48,
+		"definition": "summoner_grave_chill",
+		"root": true
+	},
+	"summoner_bone_spikes_r1": {
+		"x": 432,
+		"y": -144,
+		"definition": "summoner_bone_spikes",
+		"root": true
+	},
+	"summoner_field_of_bones_r1": {
+		"x": 480,
+		"y": -144,
+		"definition": "summoner_field_of_bones",
+		"root": true
+	},
+	"summoner_splintered_bones_r1": {
+		"x": 528,
+		"y": -144,
+		"definition": "summoner_splintered_bones",
+		"root": true
+	},
+	"summoner_army_of_the_dead_r1": {
+		"x": 432,
+		"y": -336,
+		"definition": "summoner_army_of_the_dead",
+		"root": true
+	},
+	"summoner_open_graves_r1": {
+		"x": 480,
+		"y": -336,
+		"definition": "summoner_open_graves",
+		"root": true
+	},
+	"summoner_restless_dead_r1": {
+		"x": 528,
+		"y": -336,
+		"definition": "summoner_restless_dead",
+		"root": true
+	},
+	"summoner_iron_coffins_r1": {
+		"x": 480,
+		"y": -384,
+		"definition": "summoner_iron_coffins",
+		"root": true
+	},
+	"summoner_cold_presence_r1": {
+		"x": 240,
+		"y": -144,
+		"definition": "summoner_cold_presence",
+		"root": true
+	},
+	"summoner_bone_wall_r1": {
+		"x": 288,
+		"y": -192,
+		"definition": "summoner_bone_wall",
+		"root": true
+	},
+	"summoner_ribcage_r1": {
+		"x": 288,
+		"y": -288,
+		"definition": "summoner_ribcage",
+		"root": true
+	},
+	"summoner_marrow_r1": {
+		"x": 288,
+		"y": -96,
+		"definition": "summoner_marrow",
+		"root": true
+	},
+	"summoner_lord_of_the_dead_r1": {
+		"x": 384,
+		"y": -336,
+		"definition": "summoner_lord_of_the_dead",
+		"root": true
+	},
+	"summoner_reaper_r1": {
+		"x": 336,
+		"y": -336,
+		"definition": "summoner_reaper",
+		"root": true
+	}
+}

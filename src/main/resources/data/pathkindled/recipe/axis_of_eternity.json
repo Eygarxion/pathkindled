@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "undying_crown:mote_of_ash"
+  },
+  "base": {
+    "item": "pathkindled:netherite_spell_staff"
+  },
+  "addition": {
+    "item": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "pathkindled:axis_of_eternity",
+    "count": 1
+  }
+}

@@ -1,0 +1,434 @@
+{
+	"barbarian_thick_hide_r1": {
+		"x": 0,
+		"y": 144,
+		"definition": "barbarian_thick_hide",
+		"root": true
+	},
+	"barbarian_brute_force_r1": {
+		"x": 0,
+		"y": 96,
+		"definition": "barbarian_brute_force",
+		"root": true
+	},
+	"barbarian_restless_r1": {
+		"x": 0,
+		"y": 48,
+		"definition": "barbarian_restless",
+		"root": true
+	},
+	"barbarian_savage_1_r1": {
+		"x": -384,
+		"y": 0,
+		"definition": "barbarian_savage_1",
+		"root": true
+	},
+	"barbarian_rising_fury_r1": {
+		"x": -336,
+		"y": -48,
+		"definition": "barbarian_rising_fury",
+		"root": true
+	},
+	"barbarian_savage_2_r1": {
+		"x": -384,
+		"y": -96,
+		"definition": "barbarian_savage_2",
+		"root": true
+	},
+	"barbarian_third_claw_r1": {
+		"x": -336,
+		"y": -144,
+		"definition": "barbarian_third_claw",
+		"root": true
+	},
+	"barbarian_savage_3_r1": {
+		"x": -384,
+		"y": -192,
+		"definition": "barbarian_savage_3",
+		"root": true
+	},
+	"barbarian_scent_of_prey_r1": {
+		"x": -336,
+		"y": -240,
+		"definition": "barbarian_scent_of_prey",
+		"root": true
+	},
+	"barbarian_savage_4_r1": {
+		"x": -384,
+		"y": -288,
+		"definition": "barbarian_savage_4",
+		"root": true
+	},
+	"barbarian_frenzy_r1": {
+		"x": -432,
+		"y": -48,
+		"definition": "barbarian_frenzy",
+		"root": true
+	},
+	"barbarian_endless_claws_r1": {
+		"x": -480,
+		"y": -48,
+		"definition": "barbarian_endless_claws",
+		"root": true
+	},
+	"barbarian_ragged_cuts_r1": {
+		"x": -528,
+		"y": -48,
+		"definition": "barbarian_ragged_cuts",
+		"root": true
+	},
+	"barbarian_predators_rush_r1": {
+		"x": -432,
+		"y": -144,
+		"definition": "barbarian_predators_rush",
+		"root": true
+	},
+	"barbarian_hot_pursuit_r1": {
+		"x": -480,
+		"y": -144,
+		"definition": "barbarian_hot_pursuit",
+		"root": true
+	},
+	"barbarian_on_the_hunt_r1": {
+		"x": -528,
+		"y": -144,
+		"definition": "barbarian_on_the_hunt",
+		"root": true
+	},
+	"barbarian_long_charge_r1": {
+		"x": -480,
+		"y": -192,
+		"definition": "barbarian_long_charge",
+		"root": true
+	},
+	"barbarian_rampage_r1": {
+		"x": -432,
+		"y": -336,
+		"definition": "barbarian_rampage",
+		"root": true
+	},
+	"barbarian_unending_rage_r1": {
+		"x": -480,
+		"y": -336,
+		"definition": "barbarian_unending_rage",
+		"root": true
+	},
+	"barbarian_red_haze_r1": {
+		"x": -528,
+		"y": -336,
+		"definition": "barbarian_red_haze",
+		"root": true
+	},
+	"barbarian_numb_to_pain_r1": {
+		"x": -480,
+		"y": -384,
+		"definition": "barbarian_numb_to_pain",
+		"root": true
+	},
+	"barbarian_adrenaline_r1": {
+		"x": -288,
+		"y": -96,
+		"definition": "barbarian_adrenaline",
+		"root": true
+	},
+	"barbarian_raw_wounds_r1": {
+		"x": -288,
+		"y": -192,
+		"definition": "barbarian_raw_wounds",
+		"root": true
+	},
+	"barbarian_unstoppable_r1": {
+		"x": -288,
+		"y": -288,
+		"definition": "barbarian_unstoppable",
+		"root": true
+	},
+	"barbarian_blood_rush_r1": {
+		"x": -384,
+		"y": -336,
+		"definition": "barbarian_blood_rush",
+		"root": true
+	},
+	"barbarian_throat_biter_r1": {
+		"x": -336,
+		"y": -336,
+		"definition": "barbarian_throat_biter",
+		"root": true
+	},
+	"barbarian_bloodrager_1_r1": {
+		"x": 0,
+		"y": 0,
+		"definition": "barbarian_bloodrager_1",
+		"root": true
+	},
+	"barbarian_pain_to_power_r1": {
+		"x": 48,
+		"y": -48,
+		"definition": "barbarian_pain_to_power",
+		"root": true
+	},
+	"barbarian_bloodrager_2_r1": {
+		"x": 0,
+		"y": -96,
+		"definition": "barbarian_bloodrager_2",
+		"root": true
+	},
+	"barbarian_thick_blood_r1": {
+		"x": 48,
+		"y": -144,
+		"definition": "barbarian_thick_blood",
+		"root": true
+	},
+	"barbarian_bloodrager_3_r1": {
+		"x": 0,
+		"y": -192,
+		"definition": "barbarian_bloodrager_3",
+		"root": true
+	},
+	"barbarian_thirst_r1": {
+		"x": 48,
+		"y": -240,
+		"definition": "barbarian_thirst",
+		"root": true
+	},
+	"barbarian_bloodrager_4_r1": {
+		"x": 0,
+		"y": -288,
+		"definition": "barbarian_bloodrager_4",
+		"root": true
+	},
+	"barbarian_blood_cleave_r1": {
+		"x": -48,
+		"y": -48,
+		"definition": "barbarian_blood_cleave",
+		"root": true
+	},
+	"barbarian_deeper_draught_r1": {
+		"x": -96,
+		"y": -48,
+		"definition": "barbarian_deeper_draught",
+		"root": true
+	},
+	"barbarian_cull_the_weak_r1": {
+		"x": -144,
+		"y": -48,
+		"definition": "barbarian_cull_the_weak",
+		"root": true
+	},
+	"barbarian_gushing_wounds_r1": {
+		"x": -96,
+		"y": 0,
+		"definition": "barbarian_gushing_wounds",
+		"root": true
+	},
+	"barbarian_blood_oath_r1": {
+		"x": -48,
+		"y": -144,
+		"definition": "barbarian_blood_oath",
+		"root": true
+	},
+	"barbarian_heavier_price_r1": {
+		"x": -96,
+		"y": -144,
+		"definition": "barbarian_heavier_price",
+		"root": true
+	},
+	"barbarian_blood_ward_r1": {
+		"x": -144,
+		"y": -144,
+		"definition": "barbarian_blood_ward",
+		"root": true
+	},
+	"barbarian_crimson_harvest_r1": {
+		"x": -48,
+		"y": -336,
+		"definition": "barbarian_crimson_harvest",
+		"root": true
+	},
+	"barbarian_red_horizon_r1": {
+		"x": -96,
+		"y": -336,
+		"definition": "barbarian_red_horizon",
+		"root": true
+	},
+	"barbarian_feast_r1": {
+		"x": -144,
+		"y": -336,
+		"definition": "barbarian_feast",
+		"root": true
+	},
+	"barbarian_crimson_tide_r1": {
+		"x": -96,
+		"y": -384,
+		"definition": "barbarian_crimson_tide",
+		"root": true
+	},
+	"barbarian_red_mist_r1": {
+		"x": 96,
+		"y": -96,
+		"definition": "barbarian_red_mist",
+		"root": true
+	},
+	"barbarian_boiling_blood_r1": {
+		"x": 96,
+		"y": -192,
+		"definition": "barbarian_boiling_blood",
+		"root": true
+	},
+	"barbarian_last_stand_r1": {
+		"x": 96,
+		"y": -288,
+		"definition": "barbarian_last_stand",
+		"root": true
+	},
+	"barbarian_death_wish_r1": {
+		"x": 0,
+		"y": -336,
+		"definition": "barbarian_death_wish",
+		"root": true
+	},
+	"barbarian_blood_feast_r1": {
+		"x": 48,
+		"y": -336,
+		"definition": "barbarian_blood_feast",
+		"root": true
+	},
+	"barbarian_devastator_1_r1": {
+		"x": 384,
+		"y": 0,
+		"definition": "barbarian_devastator_1",
+		"root": true
+	},
+	"barbarian_heavy_hand_r1": {
+		"x": 336,
+		"y": -48,
+		"definition": "barbarian_heavy_hand",
+		"root": true
+	},
+	"barbarian_devastator_2_r1": {
+		"x": 384,
+		"y": -96,
+		"definition": "barbarian_devastator_2",
+		"root": true
+	},
+	"barbarian_crumbling_plates_r1": {
+		"x": 336,
+		"y": -144,
+		"definition": "barbarian_crumbling_plates",
+		"root": true
+	},
+	"barbarian_devastator_3_r1": {
+		"x": 384,
+		"y": -192,
+		"definition": "barbarian_devastator_3",
+		"root": true
+	},
+	"barbarian_shockwave_r1": {
+		"x": 336,
+		"y": -240,
+		"definition": "barbarian_shockwave",
+		"root": true
+	},
+	"barbarian_devastator_4_r1": {
+		"x": 384,
+		"y": -288,
+		"definition": "barbarian_devastator_4",
+		"root": true
+	},
+	"barbarian_skull_crusher_r1": {
+		"x": 432,
+		"y": -48,
+		"definition": "barbarian_skull_crusher",
+		"root": true
+	},
+	"barbarian_lasting_dent_r1": {
+		"x": 480,
+		"y": -48,
+		"definition": "barbarian_lasting_dent",
+		"root": true
+	},
+	"barbarian_ringing_skull_r1": {
+		"x": 528,
+		"y": -48,
+		"definition": "barbarian_ringing_skull",
+		"root": true
+	},
+	"barbarian_ground_rupture_r1": {
+		"x": 432,
+		"y": -144,
+		"definition": "barbarian_ground_rupture",
+		"root": true
+	},
+	"barbarian_long_rupture_r1": {
+		"x": 480,
+		"y": -144,
+		"definition": "barbarian_long_rupture",
+		"root": true
+	},
+	"barbarian_jaws_of_earth_r1": {
+		"x": 528,
+		"y": -144,
+		"definition": "barbarian_jaws_of_earth",
+		"root": true
+	},
+	"barbarian_cataclysm_r1": {
+		"x": 432,
+		"y": -336,
+		"definition": "barbarian_cataclysm",
+		"root": true
+	},
+	"barbarian_crater_r1": {
+		"x": 480,
+		"y": -336,
+		"definition": "barbarian_crater",
+		"root": true
+	},
+	"barbarian_broken_world_r1": {
+		"x": 528,
+		"y": -336,
+		"definition": "barbarian_broken_world",
+		"root": true
+	},
+	"barbarian_second_impact_r1": {
+		"x": 480,
+		"y": -384,
+		"definition": "barbarian_second_impact",
+		"root": true
+	},
+	"barbarian_momentum_r1": {
+		"x": 288,
+		"y": -96,
+		"definition": "barbarian_momentum",
+		"root": true
+	},
+	"barbarian_rooted_stance_r1": {
+		"x": 288,
+		"y": -192,
+		"definition": "barbarian_rooted_stance",
+		"root": true
+	},
+	"barbarian_demolisher_r1": {
+		"x": 288,
+		"y": -288,
+		"definition": "barbarian_demolisher",
+		"root": true
+	},
+	"barbarian_rubble_skin_r1": {
+		"x": 240,
+		"y": -144,
+		"definition": "barbarian_rubble_skin",
+		"root": true
+	},
+	"barbarian_titan_r1": {
+		"x": 384,
+		"y": -336,
+		"definition": "barbarian_titan",
+		"root": true
+	},
+	"barbarian_crushing_end_r1": {
+		"x": 336,
+		"y": -336,
+		"definition": "barbarian_crushing_end",
+		"root": true
+	}
+}

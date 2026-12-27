@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PQP",
+    "Q Q",
+    "P P"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:rabbit_hide"
+    },
+    "Q": {
+      "item": "minecraft:black_wool"
+    }
+  },
+  "result": {
+    "id": "pathkindled:nightstalker_leggings",
+    "count": 1
+  }
+}

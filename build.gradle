@@ -1,0 +1,59 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+group = mod_group_id
+version = mod_version
+base { archivesName = "${mod_id}-neoforge-${minecraft_version}" }
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+repositories {
+    exclusiveContent {
+        forRepository { maven { url = 'https://cursemaven.com' } }
+        filter { includeGroup 'curse.maven' }
+    }
+}
+
+neoForge {
+    version = neo_version
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+    mods {
+        "${mod_id}" { sourceSet(sourceSets.main) }
+    }
+}
+
+// name-<CurseForge project>:<file>
+dependencies {
+    implementation 'curse.maven:better-combat-639842:8430183'
+    implementation 'curse.maven:playeranimator-658587:7389814'
+    implementation 'curse.maven:pufferfishs-skills-835091:9101377'
+    implementation 'curse.maven:curios-309927:6401872'
+
+    // Only for the runs. The Undying Crown is needed there as well, put its jar into run/mods.
+    runtimeOnly 'curse.maven:cloth-config-348521:10271212'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+processResources {
+    def values = [version: project.version]
+    inputs.properties values
+    filesMatching('META-INF/neoforge.mods.toml') { expand values }
+}
+
+jar {
+    manifest {
+        attributes('Implementation-Title': 'Pathkindled', 'Implementation-Version': project.version, 'Implementation-Vendor': 'Eygarxion')
+    }
+}

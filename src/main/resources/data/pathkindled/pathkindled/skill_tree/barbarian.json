@@ -1,0 +1,1103 @@
+{
+  "class": "barbarian",
+  "schema": 2,
+  "regions": [
+    {
+      "title": "skill.pathkindled.barbarian.region.savage",
+      "left": -552,
+      "right": -216,
+      "color": 15764028
+    },
+    {
+      "title": "skill.pathkindled.barbarian.region.bloodrager",
+      "left": -168,
+      "right": 168,
+      "color": 13774661
+    },
+    {
+      "title": "skill.pathkindled.barbarian.region.devastator",
+      "left": 216,
+      "right": 552,
+      "color": 13082730
+    }
+  ],
+  "skills": [
+    {
+      "id": "pathkindled:barbarian/thick_hide",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.thick_hide",
+      "description": "skill.pathkindled.barbarian.thick_hide.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/thick_hide.png",
+      "x": 0,
+      "y": 144,
+      "root": true,
+      "links": [
+        "pathkindled:barbarian/brute_force"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/brute_force",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.brute_force",
+      "description": "skill.pathkindled.barbarian.brute_force.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/brute_force.png",
+      "x": 0,
+      "y": 96,
+      "links": [
+        "pathkindled:barbarian/restless"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/restless",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.restless",
+      "description": "skill.pathkindled.barbarian.restless.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/restless.png",
+      "x": 0,
+      "y": 48,
+      "links": [
+        "pathkindled:barbarian/savage_1",
+        "pathkindled:barbarian/bloodrager_1",
+        "pathkindled:barbarian/devastator_1"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/savage_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.savage_1",
+      "description": "skill.pathkindled.barbarian.savage_1.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/savage_1.png",
+      "x": -384,
+      "y": 0,
+      "links": [
+        "pathkindled:barbarian/rising_fury",
+        "pathkindled:barbarian/frenzy"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/rising_fury",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.rising_fury",
+      "description": "skill.pathkindled.barbarian.rising_fury.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/rising_fury.png",
+      "x": -336,
+      "y": -48,
+      "links": [
+        "pathkindled:barbarian/savage_2",
+        "pathkindled:barbarian/adrenaline"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/savage_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.savage_2",
+      "description": "skill.pathkindled.barbarian.savage_2.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/savage_2.png",
+      "x": -384,
+      "y": -96,
+      "links": [
+        "pathkindled:barbarian/third_claw",
+        "pathkindled:barbarian/predators_rush"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/third_claw",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.third_claw",
+      "description": "skill.pathkindled.barbarian.third_claw.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/third_claw.png",
+      "x": -336,
+      "y": -144,
+      "links": [
+        "pathkindled:barbarian/savage_3",
+        "pathkindled:barbarian/raw_wounds"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/savage_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.savage_3",
+      "description": "skill.pathkindled.barbarian.savage_3.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/savage_3.png",
+      "x": -384,
+      "y": -192,
+      "links": [
+        "pathkindled:barbarian/scent_of_prey",
+        "pathkindled:barbarian/savage_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.movement_speed",
+            "value": 0.02,
+            "operation": "add_multiplied_base"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/scent_of_prey",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.scent_of_prey",
+      "description": "skill.pathkindled.barbarian.scent_of_prey.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/scent_of_prey.png",
+      "x": -336,
+      "y": -240,
+      "links": [
+        "pathkindled:barbarian/savage_4",
+        "pathkindled:barbarian/unstoppable"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/savage_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.savage_4",
+      "description": "skill.pathkindled.barbarian.savage_4.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/savage_4.png",
+      "x": -384,
+      "y": -288,
+      "links": [
+        "pathkindled:barbarian/rampage",
+        "pathkindled:barbarian/blood_rush",
+        "pathkindled:barbarian/throat_biter"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:max_resource",
+            "value": 6,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/frenzy",
+      "type": "active",
+      "title": "skill.pathkindled.barbarian.frenzy",
+      "description": "skill.pathkindled.barbarian.frenzy.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/frenzy.png",
+      "x": -432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:barbarian/savage_2",
+        "pathkindled:barbarian/endless_claws"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/endless_claws",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.endless_claws",
+      "description": "skill.pathkindled.barbarian.endless_claws.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/endless_claws.png",
+      "x": -480,
+      "y": -48,
+      "upgrade_of": "pathkindled:barbarian/frenzy",
+      "links": [
+        "pathkindled:barbarian/ragged_cuts"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/ragged_cuts",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.ragged_cuts",
+      "description": "skill.pathkindled.barbarian.ragged_cuts.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/ragged_cuts.png",
+      "x": -528,
+      "y": -48,
+      "upgrade_of": "pathkindled:barbarian/frenzy"
+    },
+    {
+      "id": "pathkindled:barbarian/predators_rush",
+      "type": "active",
+      "title": "skill.pathkindled.barbarian.predators_rush",
+      "description": "skill.pathkindled.barbarian.predators_rush.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/predators_rush.png",
+      "x": -432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:barbarian/savage_3",
+        "pathkindled:barbarian/hot_pursuit"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/hot_pursuit",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.hot_pursuit",
+      "description": "skill.pathkindled.barbarian.hot_pursuit.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/hot_pursuit.png",
+      "x": -480,
+      "y": -144,
+      "upgrade_of": "pathkindled:barbarian/predators_rush",
+      "links": [
+        "pathkindled:barbarian/on_the_hunt",
+        "pathkindled:barbarian/long_charge"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/on_the_hunt",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.on_the_hunt",
+      "description": "skill.pathkindled.barbarian.on_the_hunt.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/on_the_hunt.png",
+      "x": -528,
+      "y": -144,
+      "exclusive_group": "on_the_hunt_or_long_charge",
+      "upgrade_of": "pathkindled:barbarian/predators_rush"
+    },
+    {
+      "id": "pathkindled:barbarian/long_charge",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.long_charge",
+      "description": "skill.pathkindled.barbarian.long_charge.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/long_charge.png",
+      "x": -480,
+      "y": -192,
+      "exclusive_group": "on_the_hunt_or_long_charge",
+      "upgrade_of": "pathkindled:barbarian/predators_rush"
+    },
+    {
+      "id": "pathkindled:barbarian/rampage",
+      "type": "ultimate",
+      "title": "skill.pathkindled.barbarian.rampage",
+      "description": "skill.pathkindled.barbarian.rampage.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/rampage.png",
+      "x": -432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:barbarian/unending_rage"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/unending_rage",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.unending_rage",
+      "description": "skill.pathkindled.barbarian.unending_rage.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/unending_rage.png",
+      "x": -480,
+      "y": -336,
+      "upgrade_of": "pathkindled:barbarian/rampage",
+      "links": [
+        "pathkindled:barbarian/red_haze",
+        "pathkindled:barbarian/numb_to_pain"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/red_haze",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.red_haze",
+      "description": "skill.pathkindled.barbarian.red_haze.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/red_haze.png",
+      "x": -528,
+      "y": -336,
+      "exclusive_group": "red_haze_or_numb_to_pain",
+      "upgrade_of": "pathkindled:barbarian/rampage"
+    },
+    {
+      "id": "pathkindled:barbarian/numb_to_pain",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.numb_to_pain",
+      "description": "skill.pathkindled.barbarian.numb_to_pain.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/numb_to_pain.png",
+      "x": -480,
+      "y": -384,
+      "exclusive_group": "red_haze_or_numb_to_pain",
+      "upgrade_of": "pathkindled:barbarian/rampage"
+    },
+    {
+      "id": "pathkindled:barbarian/adrenaline",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.adrenaline",
+      "description": "skill.pathkindled.barbarian.adrenaline.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/adrenaline.png",
+      "x": -288,
+      "y": -96,
+      "links": [
+        "pathkindled:barbarian/third_claw",
+        "pathkindled:barbarian/bloodrager_2"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/raw_wounds",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.raw_wounds",
+      "description": "skill.pathkindled.barbarian.raw_wounds.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/raw_wounds.png",
+      "x": -288,
+      "y": -192,
+      "requires": {
+        "any": [
+          "pathkindled:barbarian/ragged_cuts",
+          "pathkindled:barbarian/gushing_wounds",
+          "pathkindled:barbarian/red_mist",
+          "pathkindled:barbarian/crimson_tide"
+        ]
+      },
+      "links": [
+        "pathkindled:barbarian/scent_of_prey"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/unstoppable",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.unstoppable",
+      "description": "skill.pathkindled.barbarian.unstoppable.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/unstoppable.png",
+      "x": -288,
+      "y": -288,
+      "links": [
+        "pathkindled:barbarian/throat_biter",
+        "pathkindled:barbarian/bloodrager_4"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/blood_rush",
+      "type": "specialization",
+      "title": "skill.pathkindled.barbarian.blood_rush",
+      "description": "skill.pathkindled.barbarian.blood_rush.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/blood_rush.png",
+      "x": -384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "blood_rush_or_throat_biter"
+    },
+    {
+      "id": "pathkindled:barbarian/throat_biter",
+      "type": "specialization",
+      "title": "skill.pathkindled.barbarian.throat_biter",
+      "description": "skill.pathkindled.barbarian.throat_biter.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/throat_biter.png",
+      "x": -336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "blood_rush_or_throat_biter"
+    },
+    {
+      "id": "pathkindled:barbarian/bloodrager_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.bloodrager_1",
+      "description": "skill.pathkindled.barbarian.bloodrager_1.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/bloodrager_1.png",
+      "x": 0,
+      "y": 0,
+      "links": [
+        "pathkindled:barbarian/pain_to_power",
+        "pathkindled:barbarian/blood_cleave"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/pain_to_power",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.pain_to_power",
+      "description": "skill.pathkindled.barbarian.pain_to_power.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/pain_to_power.png",
+      "x": 48,
+      "y": -48,
+      "links": [
+        "pathkindled:barbarian/bloodrager_2",
+        "pathkindled:barbarian/red_mist"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/bloodrager_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.bloodrager_2",
+      "description": "skill.pathkindled.barbarian.bloodrager_2.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/bloodrager_2.png",
+      "x": 0,
+      "y": -96,
+      "links": [
+        "pathkindled:barbarian/thick_blood",
+        "pathkindled:barbarian/blood_oath"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/thick_blood",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.thick_blood",
+      "description": "skill.pathkindled.barbarian.thick_blood.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/thick_blood.png",
+      "x": 48,
+      "y": -144,
+      "links": [
+        "pathkindled:barbarian/bloodrager_3",
+        "pathkindled:barbarian/boiling_blood"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/bloodrager_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.bloodrager_3",
+      "description": "skill.pathkindled.barbarian.bloodrager_3.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/bloodrager_3.png",
+      "x": 0,
+      "y": -192,
+      "links": [
+        "pathkindled:barbarian/thirst",
+        "pathkindled:barbarian/bloodrager_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "pathkindled:critical_damage",
+            "value": 0.04,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/thirst",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.thirst",
+      "description": "skill.pathkindled.barbarian.thirst.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/thirst.png",
+      "x": 48,
+      "y": -240,
+      "links": [
+        "pathkindled:barbarian/bloodrager_4",
+        "pathkindled:barbarian/last_stand"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/bloodrager_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.bloodrager_4",
+      "description": "skill.pathkindled.barbarian.bloodrager_4.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/bloodrager_4.png",
+      "x": 0,
+      "y": -288,
+      "links": [
+        "pathkindled:barbarian/crimson_harvest",
+        "pathkindled:barbarian/death_wish",
+        "pathkindled:barbarian/blood_feast"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/blood_cleave",
+      "type": "active",
+      "title": "skill.pathkindled.barbarian.blood_cleave",
+      "description": "skill.pathkindled.barbarian.blood_cleave.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/blood_cleave.png",
+      "x": -48,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:barbarian/bloodrager_2",
+        "pathkindled:barbarian/deeper_draught"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/deeper_draught",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.deeper_draught",
+      "description": "skill.pathkindled.barbarian.deeper_draught.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/deeper_draught.png",
+      "x": -96,
+      "y": -48,
+      "upgrade_of": "pathkindled:barbarian/blood_cleave",
+      "links": [
+        "pathkindled:barbarian/cull_the_weak",
+        "pathkindled:barbarian/gushing_wounds"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/cull_the_weak",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.cull_the_weak",
+      "description": "skill.pathkindled.barbarian.cull_the_weak.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/cull_the_weak.png",
+      "x": -144,
+      "y": -48,
+      "exclusive_group": "cull_the_weak_or_gushing_wounds",
+      "upgrade_of": "pathkindled:barbarian/blood_cleave"
+    },
+    {
+      "id": "pathkindled:barbarian/gushing_wounds",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.gushing_wounds",
+      "description": "skill.pathkindled.barbarian.gushing_wounds.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/gushing_wounds.png",
+      "x": -96,
+      "y": 0,
+      "exclusive_group": "cull_the_weak_or_gushing_wounds",
+      "upgrade_of": "pathkindled:barbarian/blood_cleave"
+    },
+    {
+      "id": "pathkindled:barbarian/blood_oath",
+      "type": "active",
+      "title": "skill.pathkindled.barbarian.blood_oath",
+      "description": "skill.pathkindled.barbarian.blood_oath.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/blood_oath.png",
+      "x": -48,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:barbarian/bloodrager_3",
+        "pathkindled:barbarian/heavier_price"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/heavier_price",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.heavier_price",
+      "description": "skill.pathkindled.barbarian.heavier_price.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/heavier_price.png",
+      "x": -96,
+      "y": -144,
+      "upgrade_of": "pathkindled:barbarian/blood_oath",
+      "links": [
+        "pathkindled:barbarian/blood_ward"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/blood_ward",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.blood_ward",
+      "description": "skill.pathkindled.barbarian.blood_ward.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/blood_ward.png",
+      "x": -144,
+      "y": -144,
+      "upgrade_of": "pathkindled:barbarian/blood_oath"
+    },
+    {
+      "id": "pathkindled:barbarian/crimson_harvest",
+      "type": "ultimate",
+      "title": "skill.pathkindled.barbarian.crimson_harvest",
+      "description": "skill.pathkindled.barbarian.crimson_harvest.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/crimson_harvest.png",
+      "x": -48,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:barbarian/red_horizon"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/red_horizon",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.red_horizon",
+      "description": "skill.pathkindled.barbarian.red_horizon.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/red_horizon.png",
+      "x": -96,
+      "y": -336,
+      "upgrade_of": "pathkindled:barbarian/crimson_harvest",
+      "links": [
+        "pathkindled:barbarian/feast",
+        "pathkindled:barbarian/crimson_tide"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/feast",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.feast",
+      "description": "skill.pathkindled.barbarian.feast.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/feast.png",
+      "x": -144,
+      "y": -336,
+      "exclusive_group": "feast_or_crimson_tide",
+      "upgrade_of": "pathkindled:barbarian/crimson_harvest"
+    },
+    {
+      "id": "pathkindled:barbarian/crimson_tide",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.crimson_tide",
+      "description": "skill.pathkindled.barbarian.crimson_tide.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/crimson_tide.png",
+      "x": -96,
+      "y": -384,
+      "exclusive_group": "feast_or_crimson_tide",
+      "upgrade_of": "pathkindled:barbarian/crimson_harvest"
+    },
+    {
+      "id": "pathkindled:barbarian/red_mist",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.red_mist",
+      "description": "skill.pathkindled.barbarian.red_mist.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/red_mist.png",
+      "x": 96,
+      "y": -96,
+      "links": [
+        "pathkindled:barbarian/thick_blood",
+        "pathkindled:barbarian/momentum"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/boiling_blood",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.boiling_blood",
+      "description": "skill.pathkindled.barbarian.boiling_blood.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/boiling_blood.png",
+      "x": 96,
+      "y": -192,
+      "links": [
+        "pathkindled:barbarian/thirst"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/last_stand",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.last_stand",
+      "description": "skill.pathkindled.barbarian.last_stand.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/last_stand.png",
+      "x": 96,
+      "y": -288,
+      "links": [
+        "pathkindled:barbarian/blood_feast",
+        "pathkindled:barbarian/demolisher"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/death_wish",
+      "type": "specialization",
+      "title": "skill.pathkindled.barbarian.death_wish",
+      "description": "skill.pathkindled.barbarian.death_wish.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/death_wish.png",
+      "x": 0,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "death_wish_or_blood_feast"
+    },
+    {
+      "id": "pathkindled:barbarian/blood_feast",
+      "type": "specialization",
+      "title": "skill.pathkindled.barbarian.blood_feast",
+      "description": "skill.pathkindled.barbarian.blood_feast.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/blood_feast.png",
+      "x": 48,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "death_wish_or_blood_feast"
+    },
+    {
+      "id": "pathkindled:barbarian/devastator_1",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.devastator_1",
+      "description": "skill.pathkindled.barbarian.devastator_1.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/devastator_1.png",
+      "x": 384,
+      "y": 0,
+      "links": [
+        "pathkindled:barbarian/heavy_hand",
+        "pathkindled:barbarian/skull_crusher"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/heavy_hand",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.heavy_hand",
+      "description": "skill.pathkindled.barbarian.heavy_hand.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/heavy_hand.png",
+      "x": 336,
+      "y": -48,
+      "links": [
+        "pathkindled:barbarian/devastator_2",
+        "pathkindled:barbarian/momentum"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/devastator_2",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.devastator_2",
+      "description": "skill.pathkindled.barbarian.devastator_2.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/devastator_2.png",
+      "x": 384,
+      "y": -96,
+      "links": [
+        "pathkindled:barbarian/crumbling_plates",
+        "pathkindled:barbarian/ground_rupture"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.armor",
+            "value": 1,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/crumbling_plates",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.crumbling_plates",
+      "description": "skill.pathkindled.barbarian.crumbling_plates.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/crumbling_plates.png",
+      "x": 336,
+      "y": -144,
+      "links": [
+        "pathkindled:barbarian/devastator_3",
+        "pathkindled:barbarian/rooted_stance"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/devastator_3",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.devastator_3",
+      "description": "skill.pathkindled.barbarian.devastator_3.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/devastator_3.png",
+      "x": 384,
+      "y": -192,
+      "links": [
+        "pathkindled:barbarian/shockwave",
+        "pathkindled:barbarian/devastator_4"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.max_health",
+            "value": 2,
+            "operation": "add_value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/shockwave",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.shockwave",
+      "description": "skill.pathkindled.barbarian.shockwave.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/shockwave.png",
+      "x": 336,
+      "y": -240,
+      "links": [
+        "pathkindled:barbarian/devastator_4",
+        "pathkindled:barbarian/demolisher"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/devastator_4",
+      "type": "attribute",
+      "title": "skill.pathkindled.barbarian.devastator_4",
+      "description": "skill.pathkindled.barbarian.devastator_4.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/devastator_4.png",
+      "x": 384,
+      "y": -288,
+      "links": [
+        "pathkindled:barbarian/cataclysm",
+        "pathkindled:barbarian/titan",
+        "pathkindled:barbarian/crushing_end"
+      ],
+      "rewards": [
+        {
+          "type": "puffish_skills:attribute",
+          "data": {
+            "attribute": "minecraft:generic.attack_damage",
+            "value": 0.02,
+            "operation": "add_multiplied_total"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/skull_crusher",
+      "type": "active",
+      "title": "skill.pathkindled.barbarian.skull_crusher",
+      "description": "skill.pathkindled.barbarian.skull_crusher.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/skull_crusher.png",
+      "x": 432,
+      "y": -48,
+      "slot": "primary",
+      "exclusive_group": "primary",
+      "links": [
+        "pathkindled:barbarian/devastator_2",
+        "pathkindled:barbarian/lasting_dent"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/lasting_dent",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.lasting_dent",
+      "description": "skill.pathkindled.barbarian.lasting_dent.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/lasting_dent.png",
+      "x": 480,
+      "y": -48,
+      "upgrade_of": "pathkindled:barbarian/skull_crusher",
+      "links": [
+        "pathkindled:barbarian/ringing_skull"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/ringing_skull",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.ringing_skull",
+      "description": "skill.pathkindled.barbarian.ringing_skull.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/ringing_skull.png",
+      "x": 528,
+      "y": -48,
+      "upgrade_of": "pathkindled:barbarian/skull_crusher"
+    },
+    {
+      "id": "pathkindled:barbarian/ground_rupture",
+      "type": "active",
+      "title": "skill.pathkindled.barbarian.ground_rupture",
+      "description": "skill.pathkindled.barbarian.ground_rupture.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/ground_rupture.png",
+      "x": 432,
+      "y": -144,
+      "min_level": 10,
+      "slot": "secondary",
+      "exclusive_group": "secondary",
+      "links": [
+        "pathkindled:barbarian/devastator_3",
+        "pathkindled:barbarian/long_rupture"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/long_rupture",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.long_rupture",
+      "description": "skill.pathkindled.barbarian.long_rupture.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/long_rupture.png",
+      "x": 480,
+      "y": -144,
+      "upgrade_of": "pathkindled:barbarian/ground_rupture",
+      "links": [
+        "pathkindled:barbarian/jaws_of_earth"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/jaws_of_earth",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.jaws_of_earth",
+      "description": "skill.pathkindled.barbarian.jaws_of_earth.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/jaws_of_earth.png",
+      "x": 528,
+      "y": -144,
+      "upgrade_of": "pathkindled:barbarian/ground_rupture"
+    },
+    {
+      "id": "pathkindled:barbarian/cataclysm",
+      "type": "ultimate",
+      "title": "skill.pathkindled.barbarian.cataclysm",
+      "description": "skill.pathkindled.barbarian.cataclysm.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/cataclysm.png",
+      "x": 432,
+      "y": -336,
+      "min_level": 30,
+      "slot": "ultimate",
+      "exclusive_group": "ultimate",
+      "links": [
+        "pathkindled:barbarian/crater"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/crater",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.crater",
+      "description": "skill.pathkindled.barbarian.crater.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/crater.png",
+      "x": 480,
+      "y": -336,
+      "upgrade_of": "pathkindled:barbarian/cataclysm",
+      "links": [
+        "pathkindled:barbarian/broken_world",
+        "pathkindled:barbarian/second_impact"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/broken_world",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.broken_world",
+      "description": "skill.pathkindled.barbarian.broken_world.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/broken_world.png",
+      "x": 528,
+      "y": -336,
+      "exclusive_group": "broken_world_or_second_impact",
+      "upgrade_of": "pathkindled:barbarian/cataclysm"
+    },
+    {
+      "id": "pathkindled:barbarian/second_impact",
+      "type": "upgrade",
+      "title": "skill.pathkindled.barbarian.second_impact",
+      "description": "skill.pathkindled.barbarian.second_impact.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/second_impact.png",
+      "x": 480,
+      "y": -384,
+      "exclusive_group": "broken_world_or_second_impact",
+      "upgrade_of": "pathkindled:barbarian/cataclysm"
+    },
+    {
+      "id": "pathkindled:barbarian/momentum",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.momentum",
+      "description": "skill.pathkindled.barbarian.momentum.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/momentum.png",
+      "x": 288,
+      "y": -96,
+      "links": [
+        "pathkindled:barbarian/crumbling_plates",
+        "pathkindled:barbarian/rubble_skin"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/rooted_stance",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.rooted_stance",
+      "description": "skill.pathkindled.barbarian.rooted_stance.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/rooted_stance.png",
+      "x": 288,
+      "y": -192,
+      "links": [
+        "pathkindled:barbarian/shockwave"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/demolisher",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.demolisher",
+      "description": "skill.pathkindled.barbarian.demolisher.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/demolisher.png",
+      "x": 288,
+      "y": -288,
+      "requires": {
+        "any": [
+          "pathkindled:barbarian/crumbling_plates",
+          "pathkindled:barbarian/skull_crusher"
+        ]
+      },
+      "links": [
+        "pathkindled:barbarian/crushing_end"
+      ]
+    },
+    {
+      "id": "pathkindled:barbarian/rubble_skin",
+      "type": "passive",
+      "title": "skill.pathkindled.barbarian.rubble_skin",
+      "description": "skill.pathkindled.barbarian.rubble_skin.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/rubble_skin.png",
+      "x": 240,
+      "y": -144
+    },
+    {
+      "id": "pathkindled:barbarian/titan",
+      "type": "specialization",
+      "title": "skill.pathkindled.barbarian.titan",
+      "description": "skill.pathkindled.barbarian.titan.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/titan.png",
+      "x": 384,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "titan_or_crushing_end"
+    },
+    {
+      "id": "pathkindled:barbarian/crushing_end",
+      "type": "specialization",
+      "title": "skill.pathkindled.barbarian.crushing_end",
+      "description": "skill.pathkindled.barbarian.crushing_end.description",
+      "icon": "pathkindled:textures/gui/skills/barbarian/crushing_end.png",
+      "x": 336,
+      "y": -336,
+      "min_level": 40,
+      "exclusive_group": "titan_or_crushing_end"
+    }
+  ]
+}

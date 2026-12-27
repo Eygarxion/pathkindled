@@ -1,0 +1,57 @@
+{
+  "values": [
+    "#c:bosses",
+    {
+      "id": "undying_crown:forgemaster",
+      "required": false
+    },
+    {
+      "id": "undying_crown:ironmaw",
+      "required": false
+    },
+    {
+      "id": "undying_crown:iron_warlord",
+      "required": false
+    },
+    {
+      "id": "undying_crown:bellkeeper",
+      "required": false
+    },
+    {
+      "id": "undying_crown:soul_devourer",
+      "required": false
+    },
+    {
+      "id": "undying_crown:undying_lord",
+      "required": false
+    },
+    {
+      "id": "undying_crown:thornmother",
+      "required": false
+    },
+    {
+      "id": "undying_crown:ancient_predator",
+      "required": false
+    },
+    {
+      "id": "undying_crown:wild_sovereign",
+      "required": false
+    },
+    {
+      "id": "undying_crown:arcane_construct",
+      "required": false
+    },
+    {
+      "id": "undying_crown:riftwalker",
+      "required": false
+    },
+    {
+      "id": "undying_crown:astral_lord",
+      "required": false
+    },
+    {
+      "id": "undying_crown:vaelthar",
+      "required": false
+    }
+  ]
+}

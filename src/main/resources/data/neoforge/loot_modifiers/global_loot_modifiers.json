@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "entries": [
+    "pathkindled:ancient_city",
+    "pathkindled:bastion_treasure",
+    "pathkindled:end_city_treasure",
+    "pathkindled:stronghold_library",
+    "pathkindled:woodland_mansion",
+    "pathkindled:trial_chambers_reward_ominous",
+    "pathkindled:gold_in_chests"
+  ]
+}
