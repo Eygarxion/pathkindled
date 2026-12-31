@@ -42,7 +42,7 @@ The story, the bosses and the places are in the second mod, [The Undying Crown](
 - 20 ultimate weapons that level up with what they kill, have a small tree of their own and belong to whoever made them.
 - 21 armor sets with set bonuses, rings and necklaces for every class, and 13 relics that only the bosses leave.
 - Helpers for the Summoner: a spirit wolf, a bear, a skeleton archer and a whole army of the dead.
-- Hand-made animations for every ability and weapon, also in first person.
+- Animations for every ability and weapon, also in first person.
 - Its own health and mana bars, short hints for new players and settings for how much of the effects is drawn. Works with shader packs.
 - English and Turkish.
 
@@ -107,7 +107,7 @@ Open an issue here and attach `logs/latest.log`, please.
 
 ## Credits
 
-Made with support from Claude (Anthropic). Some of the pictures were made with ChatGPT (OpenAI).
+Made with support from Claude (Anthropic), animations included. Some of the pictures were made with ChatGPT (OpenAI).
 
 ## License
 
