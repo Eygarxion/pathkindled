@@ -1498,7 +1498,7 @@ final class UltimateFx {
                     Math.min(35.9F, b.age),
                     at,
                     Brush.along(way),
-                    1.9F * (0.6F + 0.4F * up),
+                    1.37F * (0.6F + 0.4F * up),
                     WHITE,
                     0.85F * up * (1.0F - gone),
                     true);

@@ -123,7 +123,8 @@ public final class CombatHit {
         critical = true;
     }
 
+    // Above the largest number there is, a creature ends up with no health to speak of, neither dead nor alive.
     public void multiplyDamage(float factor) {
-        damage *= factor;
+        damage = (float) Math.min((double) damage * factor, Float.MAX_VALUE);
     }
 }

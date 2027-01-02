@@ -954,6 +954,7 @@ public final class UltimateArts implements WeaponAbility {
             .gesture("soul_drain", 6)
             .asks(player -> !Targeting.enemiesInCone(player, 18.0, 100).isEmpty())
             .does(use -> {
+                use.show(Fx.KING_RISES, 1.0, 36, 0);
                 tribute(use, 1.0);
                 if (use.first()) {
                     use.later(18, () -> tribute(use, 0.6));
@@ -961,7 +962,6 @@ public final class UltimateArts implements WeaponAbility {
             });
 
     private static void tribute(Use use, double factor) {
-        use.show(Fx.KING_RISES, 1.0, 36, 0);
         use.front(18.0 * use.reach(), 100).stream()
                 .sorted(Comparator.comparingDouble(use.player()::distanceToSqr))
                 .limit(5 + use.extra())
